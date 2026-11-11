@@ -10,7 +10,7 @@ Documento de planificación, sin compras aprobadas. Cantidades, longitudes y ref
 | Transporte del conjunto ofertado | 1 | QUO-01 | 10,00 € sin IVA |
 | Báscula | 1 | Comparar WGT-08/05; WGT-06 si apoyo ligero; WGT-07 de menor sensibilidad | [Escenarios económicos](scales_shortlist.md); máximo 300 € con IVA y conexión |
 | Interfaz/cable de báscula | Según modelo | Puede requerir adaptador adicional | TBD |
-| Panel backlight y controlador | 1 conjunto | Prueba difuso/semicollimado; considerar préstamo | [Paneles, masas y precios](../research/deep_dive_2026-11-04/lighting_candidates.md); fuente/accesorios aparte si no incluidos |
+| Panel backlight | 1 | Priorizar A3 de calco económico, por indicación del usuario del 2026-11-11 | **Objetivo 30–60 €**; TOHETO ~36 €, ARTDOT ~24 € según comparador Amazon, pendientes de precio final y validación. [Opciones y fuentes](../research/deep_dive_2026-11-04/lighting_candidates.md); alimentación aparte si falta |
 | Fuente de alimentación de iluminación | Según equipo | Confirmar si incluida | TBD |
 | Perfiles de columna y brazo | Longitud TBD | 20 × 20 / 40 × 40 por dimensionar | Referencias del PPT: 10/30 €/m |
 | Base, escuadras, uniones y tornillería | TBD | Diseño mecánico pendiente | TBD |

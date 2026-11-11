@@ -56,6 +56,7 @@ El objetivo metrológico no es una tolerancia de fabricación de la pieza. Los l
 - La báscula debe soportar la masa de la pieza más todos los elementos realmente apoyados en ella. La tara no elimina la carga física.
 - Soporte más backlight: el usuario estima unos 2 kg; hay que pesarlos. Estudiar tanto apilado como panel fijo fuera de la carga de pesaje.
 - Báscula: máximo **300 € con IVA y conexión al PC**. Presupuesto total de construcción no cerrado. Los 2.000–3.000 € del PowerPoint siguen siendo una estimación histórica.
+- **Actualización del usuario, 2026-11-11:** iluminación económica, objetivo **30–60 €**, buscar opciones Amazon; rechaza panel de unos 700 €. Priorizar mesa de luz de calco para el prototipo y comprobarla con cámara/piezas. No presupuestar iluminación industrial como necesaria sin evidencia.
 
 ## Condiciones para cerrar la especificación
 

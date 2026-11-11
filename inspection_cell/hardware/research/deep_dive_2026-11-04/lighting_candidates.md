@@ -2,6 +2,24 @@
 
 Consulta: 2026-11-04. Precios observados, no ofertas entregadas. El límite de 300 € se refiere a la báscula; el usuario no ha fijado presupuesto total de celda. No se ha comprado ni solicitado préstamo.
 
+## Prioridad de compra revisada — 2026-11-11
+
+El usuario rechaza gastar unos 700 € en la iluminación y solicita opciones Amazon de **30–60 €**. Este rango pasa a ser el objetivo del primer prototipo. Los paneles industriales siguientes quedan como referencias de comparación, no como compra recomendada. No se ha demostrado que sean necesarios para las piezas reales.
+
+| Opción | Enlace Amazon España identificado | Precio orientativo | Evidencia y encaje |
+| --- | --- | --- | --- |
+| **TOHETO A3 con cable, sin batería**, ASIN B0F1FSGHKK | [Amazon](https://www.amazon.es/dp/B0F1FSGHKK) | **35,99 €** | Primera opción económica propuesta: formato A3 y botones laterales anunciados; confirmar área realmente iluminada y alimentación de la variante. No confundir con variantes recargables o con bolsa |
+| **ARTDOT A3**, ASIN B089YFKJJ5 | [Amazon](https://www.amazon.es/dp/B089YFKJJ5) | **23,99 €** | Alternativa aún más barata. El [fabricante](https://www.artdot.com/products/a3-size-light-pad-for-diamond-painting) publica 420 × 308 mm exteriores, cable USB y brillo ajustable; no convertir dimensiones exteriores en área luminosa |
+| **HUION L4S A4**, ASIN B00J3NRAV2 | [Amazon](https://www.amazon.es/dp/B00J3NRAV2) | **39,99 €** | La [ficha regional de Huion](https://huion-polska.pl/en/produkt/huion-l4sled-light-pad-eng/) publica área activa 310 × 210 mm y exterior 360 × 270 × 5,1 mm. Para una envolvente de 200 mm quedan solo 5 mm por lado en el eje corto; para 150 mm hay más margen |
+| **B.K.Licht, opción del PowerPoint**, ASIN B08J3W21R2 | [Amazon](https://www.amazon.es/dp/B08J3W21R2) | **27 € históricos del PPT**, precio actual/IVA no revalidados | Diapositiva 8 revisada visualmente el 2026-11-11: 293 × 293 mm indicados, sin área emisora medida. Candidato económico a comparar; confirmar luz útil, control y alimentación |
+| **OSRAM SMART PANEL LED, opción del PowerPoint**, ASIN B0FNN8NQ9L | [Amazon](https://www.amazon.es/dp/B0FNN8NQ9L) | **69 € históricos del PPT**, precio actual/IVA no revalidados | Diapositiva 8: 300 × 300 mm indicados. Ligeramente por encima del rango de 30–60 €. No sustituir tamaño exterior por área útil |
+
+**Procedencia del precio:** [comparador FindTheDeal](https://es.findthedeal.org/tablet-de-luz-para-dibujar/), actualizado según la página el 2026-11-10, consultado 2026-11-11; sus tarjetas HTML relacionan ASIN, modelo y precio. El comparador declara IVA incluido. Amazon no devolvió páginas legibles (buscador y fichas; petición directa HTTP 503), y el navegador integrado no estaba disponible. **No se verificaron carrito, vendedor, stock, entrega ni precio final en Amazon.** Los importes son referencias de presupuesto, no ofertas entregadas. Sin pedidos ni cuentas creadas. Como alternativa fuera de Amazon, [Castro Electrónica](https://www.castroelectronica.es/es/product/caixa-de-luz-led-l4s-a4--huion) anuncia HUION L4S a 53,49 € con IVA; envío aparte por comprobar.
+
+Recomendación de ingeniería: comenzar con un A3 difuso y reservar 30–60 € para panel y, si falta, alimentación compatible. Buscar al menos 200 × 200 mm **útiles** con margen para la envolvente real. Una cara blanca amplia permite ensayar siluetas; el precio no determina la estabilidad metrológica. No se asume que «sin parpadeos» comercial garantice ausencia de bandas con la cámara. Mantener exposición/ganancia fijas, comparar una ráfaga de la misma pieza inmóvil y recolocaciones centro/esquinas, repetir a dos intensidades y a alturas representativas. Si las medidas son suficientemente repetibles, conservar el panel económico. Separar la pieza caliente mediante un apoyo transparente apropiado y evitar que el cable ejerza fuerza sobre la báscula. Estas pruebas están propuestas, no ejecutadas.
+
+Con los demás componentes de la recomendación comercial del 2026-11-11, sustituir los 859,10 € presupuestados para VA con IVA por un panel de 30–60 € reduce el subtotal orientativo a **1.605–1.655 €**, incluyendo la reserva de 40–60 € para conexión de báscula. No incluye estructura, apoyo, referencia de calibración, cable de cámara, alimentación adicional o envío que falten.
+
 ## Comparación útil
 
 | Panel / fuente | Área útil y exterior | Masa / potencia publicadas | Precio observado | Lectura para Machina |

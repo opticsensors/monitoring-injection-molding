@@ -2,6 +2,12 @@
 
 Consulta: **2026-11-04**. Límite del usuario: **300 € con IVA y conexión al PC**. Pieza estimada ≤100 g; posible precarga de unos 2 kg todavía sin medir. Prioridad: 0,01 g; 0,1 g se considera justo. Ninguna candidata está validada ni comprada.
 
+## Actualización comercial 2026-11-11 y opciones del PowerPoint
+
+- [PCE-BSK 1100](https://www.pce-instruments.com/espanol/balanza/balanza/balanza-de-precision-pce-instruments-balanza-de-precisi_n-pce-bsk-1100-det_5935470.htm): mantiene 151,90 € sin IVA; el adaptador anunciado pasa de los 32,90 € del escenario anterior a **34,90 €**. Con 8 € de transporte y 21 %: `(151,90 + 34,90 + 8) × 1,21 = 235,71 €`. Presupuesto estimado, compatibilidad/contenido y envío conjunto pendientes; sustituye para esta consulta los 233,29 € históricos.
+- [KERN, enlace TFKB 8K-4-B del PPT](https://www.kern-sohn.com/shop/es/productos/balanzas-industriales/balanzas-de-mesa/tfkb-8k-4-b/): la web lo titula actualmente **FKB 8K0.1**, 8 kg / 0,1 g, plato 340 × 240 mm, **360 € sin IVA**. [Interfaz KUP-03](https://www.kern-sohn.com/shop/en/products/accessories/balances/interface-module/tykup-03-b/): 75 € sin IVA. Escenario de ambos con 21 %: **526,35 €** antes de transporte. Fuera del límite del usuario.
+- [Adam Cruiser CKT 8H, enlace RS del PPT](https://es.rs-online.com/web/p/balanzas/0687298): se identifica el modelo exacto **CKT 8H**, 8 kg / 0,1 g, **540,41 € sin IVA / 653,90 € con IVA**; accesorios de conexión aparte. Fuera del límite del usuario. Se mantienen las cifras históricas del PPT en su resumen, sin reescribir el original.
+
 ## Comparativa
 
 | Modelo | Capacidad / división | Repetibilidad / linealidad publicadas | Plato | Precio observado / fiscalidad | Encaje |

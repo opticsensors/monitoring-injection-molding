@@ -28,6 +28,7 @@ Fecha inicial: 2026-11-04. Los estados indican intención de diseño, no validac
 | D-22 | Recomendación, no préstamo solicitado | Probar cámara/lente/backlight antes de cerrar compra | Programas públicos TPL/VA y protocolo preparado; condiciones pendientes |
 | D-23 | Recomendación de investigación, 2026-11-04 | Calibrar un mapa del plano con referencia caracterizada y estudiar intrínsecos como complemento | Checkerboard opcional; la escala y el plano reales no proceden de focal/FOV nominales. [Estudio](../hardware/research/calibration_2026-11-04/README.md) |
 | D-24 | Protocolo propuesto, no ejecutado, 2026-11-04 | Validar dimensiones con referencia independiente, alturas, recolocación y deriva | Un RMS pequeño o una ráfaga estable no demuestran exactitud. No usar la propia espiral nominal para ajustar escala. [Protocolo](../hardware/research/calibration_2026-11-04/recommended_protocol.md) |
+| D-25 | Restricción del usuario, 2026-11-11 | Iluminación objetivo 30–60 €; rechaza la recomendación de panel de unos 700 € y pide opciones Amazon | Priorizar un A3 de calco económico y validar imágenes. TOHETO A3 ~36 €, ARTDOT A3 ~24 €, HUION L4S ~40 € según comparador; precios finales Amazon no verificados. [Fuentes y alcance](../hardware/research/deep_dive_2026-11-04/lighting_candidates.md) |
 
 Evidencia: respuestas del usuario, [primera revisión](../hardware/research/2026-11-04_hardware_review.md) y [estudio ampliado](../hardware/research/deep_dive_2026-11-04/README.md). No se ha contactado a proveedores, comprado ni ensayado equipos.
 
