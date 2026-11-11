@@ -40,6 +40,59 @@ try {
     await db.exec(fs.readFileSync('iot/postgres/002_ingestion_recovery.sql','utf8')); // safe migration rerun
     await db.exec(fs.readFileSync('iot/postgres/003_history_reader.sql','utf8'));
     await db.exec(fs.readFileSync('iot/postgres/004_cycle_review.sql','utf8'));
+    // New captures omit only invalid Futaba fields, including an entirely invalid
+    // channel. Exercise the actual registration/retry path without polluting fixtures.
+    const filtered = structuredClone(payload);
+    Object.assign(filtered.capture, {session_id:'futaba-filter',sample_count:4,
+        first_time_ns:c.base_time_ns,last_time_ns:String(BigInt(c.base_time_ns)+3000000n),
+        trigger_end_ns:String(BigInt(c.base_time_ns)+4000000n),
+        config_snapshot:{field_names:['CH0_T_futaba','CH1_T_futaba','CH2_P_kistler'],futaba_range_c:[60,430]},
+        signal_peaks:{CH0_T_futaba:430,CH1_T_futaba:null,CH2_P_kistler:999}});
+    filtered.samples = [59.9,60,430,430.1].map((temperature,i)=>({
+        timestamp_ns:String(BigInt(c.base_time_ns)+BigInt(i)*1000000n),time_s:i/1000,sample_index:i,
+        CH0_T_futaba:temperature,CH1_T_futaba:i%2?500:20,CH2_P_kistler:[-20,0,500,999][i]}));
+    const filteredMsg = fn('nodered_function.js',{payload:structuredClone(filtered)})[0];
+    const filteredLines = filteredMsg.lineProtocol.split('\n');
+    assert.equal(filteredLines.length,4);
+    for(const [i,line] of filteredLines.entries()) {
+        assert.equal(line.includes('CH0_T_futaba='),i===1||i===2);
+        if(i===1||i===2) assert(line.includes(`CH0_T_futaba=${filtered.samples[i].CH0_T_futaba}`));
+        assert(!line.includes('CH1_T_futaba='));
+        assert(line.includes(`CH2_P_kistler=${filtered.samples[i].CH2_P_kistler}`));
+        assert(line.includes(`cycle_num=3,t_ms=${i},sample_index=${i}i`));
+        assert(line.endsWith(' '+filtered.samples[i].timestamp_ns));
+        assert(!/NaN|null|Infinity/.test(line));
+    }
+    // An all-invalid temperature-only capture still has its timing/index fields.
+    const emptyTemperature = structuredClone(payload);
+    emptyTemperature.capture.config_snapshot.futaba_range_c=[60,430];
+    emptyTemperature.capture.signal_peaks={CH0_T_futaba:null};
+    const timingOnly=fn('nodered_function.js',{payload:emptyTemperature})[0].lineProtocol;
+    assert(!timingOnly.includes('CH0_T_futaba='));
+    assert.equal(timingOnly.split('\n').length,2);
+    for(const mutate of [
+        p=>{p.capture.signal_peaks.CH0_T_futaba=430.1;},
+        p=>{p.capture.signal_peaks.CH2_P_kistler=null;},
+        p=>{p.capture.config_snapshot.futaba_range_c=[60,460];},
+        p=>{p.samples[0].CH0_T_futaba=null;},
+        p=>{p.samples[0].CH0_T_futaba=NaN;}
+    ]) {
+        const bad=structuredClone(filtered); mutate(bad);
+        assert.equal(fn('nodered_function.js',{payload:bad}),null);
+    }
+    await db.exec('BEGIN');
+    const filteredReceipt=(await db.query(filteredMsg.query,filteredMsg.params)).rows[0].fingerprint;
+    await db.query('SELECT monitoring.mark_stored($1,$2,$3,$4)',
+        [c.machine_id,'futaba-filter',c.cycle_id,filteredReceipt]);
+    const filteredRetry=fn('nodered_function.js',{payload:structuredClone(filtered)})[0];
+    assert.equal((await db.query(filteredRetry.query,filteredRetry.params)).rows[0].fingerprint,filteredReceipt);
+    assert.equal((await db.query("SELECT capture FROM monitoring.cycles WHERE session_id='futaba-filter'"))
+        .rows[0].capture.signal_peaks.CH1_T_futaba,null);
+    await db.exec('ROLLBACK');
+    // A pre-filter queued message must keep exactly its original line protocol/hash.
+    assert.equal(fn('nodered_function.js',{payload:structuredClone(payload)})[0].lineProtocol,
+        payload.samples.map((s,i)=>`sensor_data,machine_id=${c.machine_id},session_id=test-session `+
+            `cycle_num=3,t_ms=${s.time_s*1000},sample_index=${i}i,CH0_T_futaba=${s.CH0_T_futaba} ${s.timestamp_ns}`).join('\n'));
     const upgraded=(await db.query("SELECT capture,waveform_status FROM monitoring.cycles WHERE session_id='before-upgrade'")).rows[0];
     assert.deepEqual(upgraded.capture,beforeUpgrade);
     assert.equal(upgraded.waveform_status,'stored');

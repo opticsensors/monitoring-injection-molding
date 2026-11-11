@@ -74,6 +74,38 @@ def capture(session, cycle, base, count, machine='55t'):
         measurements=dict(revision=0, update_id=uuid4().hex, weight_g=None, length_mm=None), samples=samples)
 
 
+def check_futaba_filter(session, base):
+    from cycle_metadata import finish_capture, operator_settings
+    snapshot = operator_settings('55t')
+    snapshot['config_snapshot'] = {
+        'field_names': ['CH0_T_futaba', 'CH1_T_futaba', 'CH2_P_kistler'],
+        'saved_indices': [0, 1, 2]}
+    _, message = finish_capture(snapshot, session + '_futaba', 1, 1, base, 0, .004,
+        [0, .001, .002, .003], [[59.9, 20, -20], [60, 20, 0], [430, 500, 500], [430.1, 500, 999]])
+    where = f"session_id='{session}_futaba'"
+    publish(message)
+    wait_for(lambda: sql(f"SELECT waveform_status FROM monitoring.cycles WHERE {where}") == 'stored',
+             'filtered Futaba capture stored')
+    wait_for(queue_empty, 'filtered Futaba capture drained')
+    query = ('SELECT "t_ms","sample_index","cycle_num","CH0_T_futaba","CH1_T_futaba","CH2_P_kistler" '
+             f'FROM "autogen"."sensor_data" WHERE {where} ORDER BY time ASC')
+    points = influx(query)
+    assert len(points) == 4, points
+    assert [p.get('CH0_T_futaba') for p in points] == [None, 60, 430, None], points
+    assert [p.get('CH1_T_futaba') for p in points] == [None] * 4, points
+    assert [p['CH2_P_kistler'] for p in points] == [-20, 0, 500, 999], points
+    assert [p['t_ms'] for p in points] == [0, 1, 2, 3], points
+    assert [p['sample_index'] for p in points] == [0, 1, 2, 3], points
+    assert all(p['cycle_num'] == 1 for p in points), points
+    receipt = sql(f"SELECT waveform_stored_at::text FROM monitoring.cycles WHERE {where}")
+    publish(message)
+    wait_for(lambda: sql(f"SELECT waveform_stored_at::text FROM monitoring.cycles WHERE {where}") != receipt,
+             'filtered Futaba replay acknowledged')
+    wait_for(queue_empty, 'filtered Futaba replay drained')
+    assert influx(query) == points
+    print('PASS: Futaba boundaries, missing fields, preserved pressure/timing and replay in real Influx', flush=True)
+
+
 def check_grafana_updates():
     # The Compose project exposes only its test Grafana on this loopback port.
     # Use a separate, unprovisioned datasource so the real update API is tested.
@@ -193,6 +225,7 @@ def main():
         wait_for(lambda: sql("SELECT waveform_status FROM monitoring.cycles WHERE session_id='"+
                  message['capture']['session_id']+"'") == 'stored', service+' outage and Node-RED restart recovered')
         wait_for(queue_empty, service+' recovery drained')
+    check_futaba_filter(session, base)
     print('PASS: isolated real Node-RED/PostgreSQL/Influx/MQTT integration. Test session:',session)
     print('Now check Grafana at localhost:13000: latest cycle count, numeric legends and automatic refresh.')
 

@@ -1,5 +1,11 @@
 # Server setup: one command
 
+**Pending deployment, 2026-11-11:** Futaba filtering is implemented locally, but
+the live server has not been updated. See the [next-session checklist](../TODO.md#next-session-deploy-futaba-temperature-filtering-2026-11-11).
+Deploy before recording/uploading with the updated desktop; then restart the
+desktop on each recording PC. The updated app's filtered peaks may be rejected
+by the old server's waveform validator.
+
 Stop recording and finish sending old queued uploads first. Keep manual CSV
 exports. Run this in **PowerShell from the repository**:
 
@@ -13,6 +19,10 @@ your SSH password and Grafana login when prompted; Node-RED login is requested
 only if its editor requires one. New database passwords are generated and
 configured automatically. Existing database passwords are requested if needed.
 No Grafana or Node-RED GUI import is needed.
+
+The checked-in `iot/nodered_flows.json` already includes the temperature filter.
+After editing its JavaScript sources, regenerate it locally before deploying:
+`py -3.11 scripts/generate_nodered_flow.py`.
 
 Already connected to the server? Upload from PowerShell without opening another
 deployment session:
@@ -54,6 +64,26 @@ checks existing state and repeats safe migrations/backfill. It does not upgrade
 container images, delete waveform history or reset existing admin passwords.
 Old upload directories are left untouched; each upload uses a fresh directory
 and fixes Windows archive permissions before starting the installer.
+
+### Futaba temperature storage
+
+For new captures from the updated desktop, Node-RED writes only Futaba readings
+within **60-430 degrees C inclusive**. It omits each invalid `CH<n>_T_futaba`
+field; every sample still retains `t_ms`, `sample_index`, `cycle_num` and other
+sensors. It never writes NaN, null, zero or a string as a replacement temperature.
+Peaks use only valid readings; if none are valid, that channel's peak is JSON null
+in the existing capture metadata. No new database column or migration is required.
+
+The policy is frozen in `capture.config_snapshot.futaba_range_c=[60,430]`.
+Pre-filter captures without that key retain their exact original writes and hashes
+for safe retries. Thus installing the server alone does not filter an old desktop's
+uploads: update/restart each desktop too. MQTT samples, local raw acquisition and
+waveform CSVs retain the original finite readings. Existing database history is
+not cleaned or masked by this change.
+
+The History API returns omitted readings as null at the original sample positions;
+desktop comparison plots show gaps. The deployment test verifies real Influx field
+omission and replay in isolated containers. Check Grafana visually after deployment.
 
 Backups and installer state are private under
 `~/.local/state/injection-monitoring/`. Influx backups use the existing persistent

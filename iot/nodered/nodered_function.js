@@ -62,9 +62,16 @@ try {
     const fields = c.config_snapshot && c.config_snapshot.field_names;
     assert(Array.isArray(fields) && fields.length > 0 && new Set(fields).size === fields.length, "Invalid channel list");
     assert(fields.every(f => /^CH[0-9]+_[A-Za-z0-9_]+$/.test(f)), "Invalid channel field name");
+    // The frozen policy preserves byte-identical writes for pre-filter retries.
+    const range = c.config_snapshot.futaba_range_c;
+    assert(range === undefined || (Array.isArray(range) && range.length === 2 &&
+        range[0] === 60 && range[1] === 430), "Unsupported Futaba temperature range");
+    const filteredTemperature = field => range !== undefined && field.endsWith("_T_futaba");
+    const inRange = (field, value) => !filteredTemperature(field) || (value >= range[0] && value <= range[1]);
     if (c.signal_peaks !== undefined) {
         assert(c.signal_peaks && Object.keys(c.signal_peaks).length === fields.length &&
-            fields.every(f => finite(c.signal_peaks[f])), "Invalid signal peaks");
+            fields.every(f => finite(c.signal_peaks[f]) ||
+                (filteredTemperature(f) && c.signal_peaks[f] === null)), "Invalid signal peaks");
     }
     assert(Array.isArray(data.samples) && data.samples.length > 0 && c.sample_count === data.samples.length, "Sample count mismatch");
     const first = ns(c.first_time_ns), last = ns(c.last_time_ns), base = ns(c.base_time_ns);
@@ -87,6 +94,9 @@ try {
         const values = [`cycle_num=${c.cycle_id}`, `t_ms=${r.time_s * 1000}`, `sample_index=${index}i`];
         for (const field of [...fields].sort()) {
             assert(finite(r[field]), `Missing/non-finite channel ${field}`);
+            // InfluxDB 1.8 cannot store NaN/null floats. Omit just this field;
+            // timing/index and other sensors still retain the complete sample.
+            if (!inRange(field, r[field])) continue;
             values.push(`${field}=${r[field]}`);
         }
         return prefix + values.join(",") + " " + r.timestamp_ns;
@@ -95,8 +105,12 @@ try {
            data.samples[data.samples.length-1].timestamp_ns === c.last_time_ns, "Manifest bounds mismatch");
     if (c.signal_peaks) {
         for (const field of fields) {
-            let peak = -Infinity;
-            for (const sample of data.samples) peak = Math.max(peak, sample[field]);
+            let peak = null;
+            for (const sample of data.samples) {
+                if (inRange(field, sample[field])) {
+                    peak = peak === null ? sample[field] : Math.max(peak, sample[field]);
+                }
+            }
             assert(peak === c.signal_peaks[field], "Signal peak does not match waveform");
         }
     }

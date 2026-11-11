@@ -1,5 +1,41 @@
 # Implementation status and remaining deployment work
 
+## Next session: deploy Futaba temperature filtering (2026-11-11)
+
+**Implemented and checked locally; NOT deployed. The live server is unchanged.**
+
+- [x] New captures accept Futaba temperatures from **60 to 430 degrees C inclusive**.
+  Node-RED omits only out-of-range temperature fields from InfluxDB; timestamps,
+  sample counts and all other sensors remain. No quality columns or numeric sentinels.
+- [x] Temperature peaks use only valid readings; an all-invalid channel has a null
+  metadata peak. Local checks cover boundaries, other sensors, upload retries,
+  missing values in the History API and gaps in desktop comparison plots.
+- [ ] **Before recording/uploading with the updated desktop, deploy the server.**
+  Finish any old pending uploads first. From PowerShell in the repository, run:
+
+  ```powershell
+  py -3.11 scripts/generate_nodered_flow.py
+  powershell -ExecutionPolicy Bypass -File .\scripts\deploy.ps1
+  ```
+
+  The generated flow is already updated in this checkout. Regenerating is safe.
+  The installer also deploys the previously pending History/correction changes
+  through migration 005; no additional SQL migration is needed for this filter.
+  Its isolated server test now checks actual Influx missing fields and replay.
+- [ ] After successful deployment, restart/update the desktop on each recording PC.
+  Confirm a new capture arrives, valid temperatures are shown, missing readings
+  appear as gaps in History/Grafana, and pressure/time/sample counts are retained.
+- [ ] Tick off deployment only after the installer succeeds and a new capture is checked.
+
+Scope: existing database values are **not rewritten or cleaned**. Raw acquisition,
+local waveform CSV and MQTT sample numbers remain unchanged; filtering happens at
+the server write. New captures freeze `config_snapshot.futaba_range_c=[60,430]` in
+their existing JSON metadata. Older captures without it keep their original writes
+and hashes, so queued retries remain compatible. Both updated server and desktop
+are needed to activate the filter. See [server instructions](iot/SERVER_SETUP.md).
+
+## Earlier implementation status
+
 Updated 2026-10-27 after implementing the agreed desktop/server changes. Checked items are
 implemented/locally verified unless server evidence is stated below. The server
 installer completed and the user confirms Grafana works. Hardware and backup

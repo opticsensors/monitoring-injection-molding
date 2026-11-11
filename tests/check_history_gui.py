@@ -213,6 +213,23 @@ def check():
         assert window.deltaTLabel.text() == "Δt: --"
         window.reset_Data_n_Plot_Vars()
         assert all(k in window._waveforms for k in keys)
+        # Missing Influx temperatures survive the cache and comparison plot as
+        # gaps, including a completely missing second temperature channel.
+        cached = window._waveforms[keys[0]]
+        values = {field: list(series) for field, series in cached['values'].items()}
+        temperatures = [field for field in cached['fields'] if field.endswith('_T_futaba')]
+        values[temperatures[0]] = [60, None, 430]
+        for field in temperatures[1:]:
+            values[field] = [None, None, None]
+        window.remember_waveform(keys[0], {'time_s': x, 'fields': cached['fields'], 'values': values})
+        window.plot_history_cycles(keys[:1])
+        sparse_review = window.workspaceTabs.currentWidget()
+        for index, field in enumerate(cached['fields']):
+            plotted = sparse_review._prepared[0][1][index]
+            assert np.array_equal(plotted, np.asarray(values[field], dtype=float), equal_nan=True)
+        assert all(line.opts['connect'] == 'finite' for line in sparse_review._review_lines[0])
+        window.close_workspace_tab(window.workspaceTabs.currentIndex())
+        app.processEvents()
         # A blocked server reader works on a QThread; the GUI still processes events.
         class Reader:
             def get(self, path, params):

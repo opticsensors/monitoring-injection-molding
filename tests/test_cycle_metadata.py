@@ -48,9 +48,31 @@ class MetadataTests(unittest.TestCase):
         for invalid in ('nan', -2, True):
             with self.assertRaises(ValueError):
                 meta.operator_settings('55t', injection_speed_mm_s=invalid)
-        self.assertEqual(self.entry['capture']['signal_peaks'], {'CH0_T_futaba': 31})
+        self.assertEqual(self.entry['capture']['signal_peaks'], {'CH0_T_futaba': None})
         self.assertAlmostEqual(self.entry['capture']['recorded_duration_s'], .99)
         self.assertNotIn('signal_peaks', self.message['samples'][0])
+
+    def test_futaba_boundaries_and_other_channels(self):
+        self.snapshot['config_snapshot'] = {
+            'field_names': ['CH0_T_futaba', 'CH1_T_futaba', 'CH2_P_kistler'],
+            'saved_indices': [0, 1, 2]}
+        rows = [[59.9, 20, -1], [60, 50, 0], [430, 430.1, 500], [430.1, 900, 700]]
+        entry, message = meta.finish_capture(self.snapshot, 'range-test', 1, 124,
+            1785838969691369500, 0, .04, [0, .01, .02, .03], rows)
+        self.assertEqual(entry['capture']['signal_peaks'],
+            {'CH0_T_futaba': 430, 'CH1_T_futaba': None, 'CH2_P_kistler': 700})
+        self.assertEqual(entry['capture']['config_snapshot']['futaba_range_c'], [60, 430])
+        self.assertNotIn('futaba_range_c', self.snapshot['config_snapshot'])
+        self.assertEqual([s['CH0_T_futaba'] for s in message['samples']], [r[0] for r in rows])
+        # Null peaks are JSON metadata; waveform samples never contain NaN/null.
+        json.dumps(message, allow_nan=False)
+
+    def test_single_valid_futaba_boundary_is_a_peak(self):
+        for value, expected in ((59.9, None), (60, 60), (430, 430), (430.1, None)):
+            with self.subTest(value=value):
+                entry, _ = meta.finish_capture(self.snapshot, 'boundary', 1, 124,
+                    1785838969691369500, 0, .01, [0], [[value]])
+                self.assertEqual(entry['capture']['signal_peaks']['CH0_T_futaba'], expected)
 
     def test_reject_invalid_numbers_and_machine_topics(self):
         for value in ('nan', 'inf', '-1', True):

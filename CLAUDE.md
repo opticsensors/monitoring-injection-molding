@@ -108,6 +108,15 @@ The cycle-metadata implementation is in `cycle_metadata.py`,
 message/storage behavior are in [iot/SERVER_SETUP.md](iot/SERVER_SETUP.md).
 Repository implementation does not imply that the live server is updated.
 
+2026-11-11: Futaba filtering is implemented locally, **not deployed**. The prominent
+next-session checklist is in TODO.md. Deploy server first, then restart/update the
+desktop before new uploads. New captures freeze `config_snapshot.futaba_range_c`
+as `[60,430]`; Node-RED omits only temperatures outside that inclusive range and
+validates filtered peaks (null when none are valid). All timestamps/other sensors
+remain; MQTT samples and local waveform CSV stay unchanged. No new column/migration.
+Old captures lacking the range keep their original writes/hashes for retry
+compatibility; existing history is not cleaned. Both desktop/server must update.
+
 Deployment entry points: `scripts/deploy.ps1` packages/uploads curated files and
 runs `iot/deploy.sh`; the latter invokes the stdlib `scripts/deploy_server.py` on
 the Docker host. Each upload extracts into a fresh directory under

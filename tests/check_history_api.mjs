@@ -69,6 +69,17 @@ try {
         assert(influxQueries.at(-1).includes('time >= '+c.first_time_ns));
         assert(influxQueries.at(-1).includes("\"session_id\" = 'history\\'\\\\test'"));
     }
+    // Influx nulls retain their positions; missing temperatures never become zeros.
+    const waveQuery={machine_id:entries[1].machine_id,session_id:entries[1].session_id,cycle_id:'2'};
+    samples.splice(0,3,60,null,430);
+    let gaps=await request('/monitoring/waveform',waveQuery);
+    assert.equal(gaps.status,200);
+    assert.deepEqual(gaps.body.time_s,[0,.01,.02]);
+    assert.deepEqual(gaps.body.values.CH0_T_futaba,[60,null,430]);
+    samples.fill(null);
+    gaps=await request('/monitoring/waveform',waveQuery);
+    assert.equal(gaps.status,200);
+    assert.deepEqual(gaps.body.values.CH0_T_futaba,[null,null,null]);
     mismatch=true;
     assert.equal((await request('/monitoring/waveform',
         {machine_id:'55t',session_id:"history'\\test",cycle_id:'1'})).status,409);

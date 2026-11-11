@@ -13,6 +13,7 @@ import time
 from uuid import uuid4
 
 SCHEMA_VERSION = 1
+FUTABA_RANGE_C = (60.0, 430.0)
 # Add pressure settings here; keys are stable identifiers, labels can change.
 PRESSURE_SETTINGS = (("limit", "Limit pressure (bar)"),)
 SETTINGS_FILE = Path(__file__).parent / "data" / "run_setup.json"
@@ -175,6 +176,9 @@ def samples_for(capture, xdata, rows):
 def finish_capture(snapshot, session_id, session_cycle, cycle_id, session_ns,
                    start_s, end_s, xdata, rows, status="complete", reason="trigger"):
     snapshot = deepcopy(snapshot)
+    # Freeze the write policy with the capture so old queued uploads/retries keep
+    # their original waveform hash. MQTT samples remain finite, unchanged numbers.
+    snapshot["config_snapshot"]["futaba_range_c"] = list(FUTABA_RANGE_C)
     capture = {"machine_id": snapshot.pop("machine_id"), "session_id": session_id,
                "cycle_id": int(cycle_id), "session_cycle": int(session_cycle),
                "mode": "cycle" if cycle_id else "continuous", "status": status,
@@ -186,7 +190,10 @@ def finish_capture(snapshot, session_id, session_cycle, cycle_id, session_ns,
     samples = samples_for(capture, xdata, rows)
     capture.update(first_time_ns=samples[0]["timestamp_ns"],
                    last_time_ns=samples[-1]["timestamp_ns"], sample_count=len(samples))
-    capture["signal_peaks"] = {name: max(s[name] for s in samples)
+    capture["signal_peaks"] = {name: max((s[name] for s in samples
+                                        if not name.endswith("_T_futaba") or
+                                        FUTABA_RANGE_C[0] <= s[name] <= FUTABA_RANGE_C[1]),
+                                       default=None)
                                for name in capture["config_snapshot"]["field_names"]}
     capture["recorded_duration_s"] = (int(capture["last_time_ns"]) -
                                      int(capture["first_time_ns"])) / 1e9
