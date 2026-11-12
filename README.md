@@ -1,16 +1,6 @@
 # `monitoring-injection-molding`
 Integration of temperature and pressure sensors inside the cavity of an injection mold with real-time monitoring. Automatic cycle detection via an inductive proximity sensor or machine trigger. The machine signals (injection pressure, screw speed and screw position) are read on the same DAQ scan as the in-mold sensors, so each detected cycle is saved with all channels time-aligned.
 
-**Next session: deploy the Futaba temperature filter before using updated desktop
-uploads.** It is implemented locally; deployment remains pending. Commands and
-verification steps are at the top of [TODO.md](TODO.md).
-
-The planned [inspection cell](inspection_cell/README.md) has its own hardware,
-software and validation workspace in this repository. It documents automatic
-spiral length/diameter measurement and weighing, including the initial Machina
-proposal and source files. The cell is still in design; acquisition software is
-not yet implemented there.
-
 # Hardware
 
 UPDATE photos: added new connector for machine outputs and rewired 
@@ -57,11 +47,6 @@ Every channel is read as a raw ADC count and first scaled to volts. The DAQ inpu
 
 `V = raw × 10 / 32768`
 
-**This application requires ±10 V on every acquired analog channel. Do not change
-the input range.** The GUI displays a fixed range and the app enforces it, including
-when loading configuration files. The shared `daq_connectivity` library continues
-to support other ranges for other applications.
-
 That voltage is then converted per channel type. The values below are the defaults in `config/daq_config_defaults.json`. For the machine signals, `R` is the resolution given by the machine (mV per unit) and `initial` the value at 0 V.
 
 | Signal | Conversion | Default |
@@ -74,63 +59,22 @@ That voltage is then converted per channel type. The values below are the defaul
 
 # Software
 
-UPDATE demo and software (leave that as a reminder for me)
+<img src="./figures/software.png" alt="Monitor with simulated cycle data" width="100%"/>
 
-![Demo](figures/monitoring.gif)
-
-<img src="./figures/integration.jpg" alt="Circuit schematic" width="100%"/>
+<img src="./figures/integration.jpg" alt="Monitoring setup on the injection molding machine" width="100%"/>
 
 
-Run the application with `py -3.11 main.py`.
+How to run: `py -3.11 main.py`
+Offline demo: `py -3.11 scripts/preview_layouts.py`
 
-- **Setup:** embedded DAQ, Mold sensors, Machine data and Display tabs. Connect/Disconnect controls the single DAQ. Save configuration stages changes for the next recording; Display includes Automatic upload.
-- **Monitor:** Start/Stop, New session, Save/Send and plot tools share one toolbar. Enter Machine/Material/Mold/Melt/Speed before Start; they stay fixed for that session. New session focuses these inputs without clearing the stopped recording. Start begins the next session.
-- **Part measurements:** Weight/Spiral save automatically after a short pause, Enter or focus change. Monitor follows trigger starts; a field being edited stays attached to its original cycle until you leave it.
-- **History:** edit Machine or Material through Spiral directly in a cell. One load icon fetches pages of 10, then refreshes loaded identities and the newest page. Check/select rows to Plot, Exclude, Restore or Send edits.
-- **Plots:** each comparison opens in its own closable tab. Its tools and selected-cycle calculations stay independent of Monitor.
-- **Offline edits:** pending corrections survive restarts. They send with automatic upload or explicit Send edits; History readback confirms synchronization. Original captures and waveforms remain intact.
-- **Save:** exports waveform `.csv`, cycle summary `.cycles.csv`, and `.metadata.json`. Summaries show corrected settings; excluded cycles remain marked in the export. Save again after edits.
 
-MQTT and History share a commissioning `.env` (see [.env.example](.env.example)).
-For a OneDrive checkout it lives at `%LOCALAPPDATA%\InjectionMonitoring\.env`;
-otherwise the default is the repository's `.env`. `MONITORING_ENV_FILE` overrides
-the location for both services. Keep the actual file outside OneDrive and Git.
-Set `HISTORY_URL` and `HISTORY_TOKEN` once using the [server guide](iot/SERVER_SETUP.md#desktop-history).
-Connection messages appear in the bottom log. Online History and machine corrections require the [server update](iot/SERVER_SETUP.md#desktop-history).
+| Tab | Main actions |
+|---|---|
+| **Setup** | Connect the DAQ and configure sensors, machine signals and automatic upload. |
+| **Monitor** | Set session parameters, start recording and enter part weight / spiral length. |
+| **History** | Load recorded cycles, correct values, exclude cycles and send edits. |
+| **Plots** | Compare selected cycles in separate tabs. |
 
-The approved Full inspector layout is shared by `main.py` and the offline demo:
-`py -3.11 scripts/preview_layouts.py`. The demo uses synthetic acquisition, a
-25-cycle in-memory server and disposable settings; it never opens the DAQ or a
-network connection. To render review images, add
-`--screenshots data/previews/inspector`.
-
-The inspector defaults to 250 px. Session settings appear only in Monitor;
-Setup and History use the full width. Trigger sits below DAQ settings and Machine
-variables fills the same width as the other groups. Icons have short tooltips;
-their source and license are in `assets/preview/lucide/`.
-Analog and digital tables fit their contents without a blank bottom strip;
-machine conversion values are centered in their numeric cells.
-
-Measurements entered during an active cycle are saved separately in
-`data/active_part_measurements.json`, then transferred to its completed record.
-Unfinished measurements after a restart, or measurements from discarded trigger
-noise, are retained in that file for recovery and never attached to a new cycle.
-Waveforms still require explicit Save or server storage.
-
-## Machine validation
-
-Follow [MACHINE_TEST.md](MACHINE_TEST.md) for a supervised injection test, scan-loss
-diagnostics, local exports and server checks. Launch the normal GUI with scan
-accounting using `py -3.11 scripts/validate_acquisition.py`.
-
-Use a known-working trigger source. **Machine mold position has an accepted
-hardware limitation:** with the documented relay wiring it can keep the Kistler
-amplifiers in reset during injection. Software inversion cannot recover that
-pressure signal. Repair is deferred; the other working trigger methods remain
-available for testing and recording.
-
-The **Sampling divisor (srate)** field is the existing DAQ command parameter,
-not a frequency in Hz. Its value, decimation and hardware commands are unchanged.
 
 # IoT
 
@@ -140,7 +84,6 @@ Deploy/update the server from **PowerShell in this repository**:
 powershell -ExecutionPolicy Bypass -File .\scripts\deploy.ps1
 ```
 
-Includes Node-RED and Grafana setup. [Server guide and troubleshooting](iot/SERVER_SETUP.md).
 
 Connect to the server:
 
@@ -154,8 +97,6 @@ ssh -l 'eduard.almar@local.eurecat.org' 172.20.48.28
 | Node-RED | http://172.20.48.28:1880/ |
 
 Grafana shows the latest cycles from **55t and 160t combined** (max 100).
-This release requires database migrations through **005**, Node-RED and the dashboard together.
-Use the deployment command above before using the new desktop's correction features.
 
 Query/export InfluxDB waveforms from a local **WSL/Linux terminal**:
 

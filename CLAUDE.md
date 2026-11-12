@@ -3,6 +3,12 @@
 Project context for Claude Code. Keep this current when structure, commands, or
 key conventions change.
 
+## README editing policy
+
+**Do not modify `README.md` unless the user explicitly requests a README edit.**
+Do not add implementation details, release notes, deployment reminders or routine
+documentation updates to it. Keep those in the relevant guides or `TODO.md`.
+
 ## Local reference notes
 
 When present, start with `docs/INDEX.md` for the detailed code map, behavior,
