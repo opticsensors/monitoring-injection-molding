@@ -154,10 +154,13 @@ Find Device -> DaqThread -> external Daq_serial -> serial DATAQ DI-4108
 | `config/daq_config_defaults.json` | Hand-maintained operational defaults. |
 | `run.bat` | Changes to repo directory, launches Python from a hardcoded LABPCP user's Python311 path, then pauses. |
 | `requirements.txt` | Unpinned runtime and offline plotting dependencies; driver installation is a separate command. |
-| `README.md` | Hardware/setup photos, conversion overview, server access/deployment context. |
-| `CLAUDE.md` | Compact agent context and conventions; now points to this optional ignored reference. |
-| `TODO.md` | Informal historical task record, with one open long-capture lag concern; not a reliable current spec. |
-| `figures/` | README diagrams, photographs and demo GIF; not runtime plot assets. |
+| `README.md` | Hardware/setup photos, conversion overview, short software/IoT summary (simplified 2026-11-12; edit only on explicit request). |
+| `CLAUDE.md` | Compact agent context and conventions; points to this versioned reference. |
+| `TODO.md` | Task record; holds the pending Futaba-filter deployment checklist (2026-11-11). |
+| `figures/` | README diagrams, photographs, demo GIF and `software.png` screenshot; not runtime plot assets. |
+| `docs/` | This reference (versioned since 2026-12-04) and `datasheets/` vendor PDFs. |
+| `prototypes/presion_engel/` | Temporary standalone Engel pressure → DAQ bench tool; never imported by the app; deletable. |
+| `inspection_cell/` | Planned spiral inspection cell: research, hardware and validation docs, simulator; no runtime; outside these notes' scope. |
 
 ## Thread and signal ownership
 

@@ -111,6 +111,49 @@ history_controller.py	9	history_client	HistoryClient
 history_controller.py	9	history_client	HistoryJob	
 history_controller.py	232	cycle_review	CycleReview	
 history_controller.py	236	cycle_metadata	effective_settings	
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	10	pathlib	Path	
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	11	numpy		np
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	12	matplotlib.pyplot		plt
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	13	matplotlib.patheffects		pe
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	14	matplotlib.lines	Line2D	
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	15	matplotlib.patches	Circle	
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	15	matplotlib.patches	Wedge	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	8	pathlib	Path	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	9	json		
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	10	platform		
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	12	cv2		
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	13	matplotlib		
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	15	matplotlib.pyplot		plt
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	16	numpy		np
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	17	scipy.interpolate	RBFInterpolator	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	18	scipy		
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	8	pathlib	Path	
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	9	json		
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	10	math		
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	165	matplotlib		
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	167	matplotlib.pyplot		plt
+inspection_cell/hardware/research/optics_tradeoffs.py	8	json		
+inspection_cell/hardware/research/optics_tradeoffs.py	9	math		
+inspection_cell/hardware/research/spiral_simulator/audit.py	6	json		
+inspection_cell/hardware/research/spiral_simulator/audit.py	7	math		
+inspection_cell/hardware/research/spiral_simulator/audit.py	8	pathlib	Path	
+inspection_cell/hardware/research/spiral_simulator/audit.py	10	cv2		
+inspection_cell/hardware/research/spiral_simulator/audit.py	11	numpy		np
+inspection_cell/hardware/research/spiral_simulator/audit.py	12	scipy		
+inspection_cell/hardware/research/spiral_simulator/audit.py	13	scipy.integrate	quad	
+inspection_cell/hardware/research/spiral_simulator/audit.py	14	scipy.spatial.transform	Rotation	
+inspection_cell/hardware/research/spiral_simulator/audit.py	16	model	ARCS	
+inspection_cell/hardware/research/spiral_simulator/audit.py	16	model	DEFAULTS	
+inspection_cell/hardware/research/spiral_simulator/audit.py	16	model	DEFAULT_STEP_MM	
+inspection_cell/hardware/research/spiral_simulator/audit.py	16	model	NOMINAL	
+inspection_cell/hardware/research/spiral_simulator/audit.py	16	model	SENSOR	
+inspection_cell/hardware/research/spiral_simulator/audit.py	16	model	scenarios	
+inspection_cell/hardware/research/spiral_simulator/audit.py	16	model	simulate	
+inspection_cell/hardware/research/spiral_simulator/model.py	6	__future__	annotations	
+inspection_cell/hardware/research/spiral_simulator/model.py	8	argparse		
+inspection_cell/hardware/research/spiral_simulator/model.py	9	json		
+inspection_cell/hardware/research/spiral_simulator/model.py	10	math		
+inspection_cell/hardware/research/spiral_simulator/model.py	11	pathlib	Path	
 main.py	9	PyQt5	QtCore	
 main.py	9	PyQt5	QtGui	
 main.py	9	PyQt5	QtWidgets	
@@ -204,6 +247,17 @@ plot_view.py	7	plot_tools	PassThroughViewBox
 plot_view.py	7	plot_tools	ToolViewBox	
 plot_view.py	8	rheology	apparent_viscosity	
 plot_view.py	8	rheology	cross_section_mm2	
+prototypes/presion_engel/pruebas_presion.py	15	json		
+prototypes/presion_engel/pruebas_presion.py	16	sys		
+prototypes/presion_engel/pruebas_presion.py	17	time		
+prototypes/presion_engel/pruebas_presion.py	18	datetime	datetime	
+prototypes/presion_engel/pruebas_presion.py	19	pathlib	Path	
+prototypes/presion_engel/pruebas_presion.py	21	numpy		np
+prototypes/presion_engel/pruebas_presion.py	22	pyqtgraph		pg
+prototypes/presion_engel/pruebas_presion.py	23	PyQt5	QtCore	
+prototypes/presion_engel/pruebas_presion.py	23	PyQt5	QtGui	
+prototypes/presion_engel/pruebas_presion.py	23	PyQt5	QtWidgets	
+prototypes/presion_engel/pruebas_presion.py	103	daq_connectivity	Daq_serial	
 rheology.py	30	math		
 rheology.py	31	collections	namedtuple	
 scripts/build_legacy_catalog.py	6	argparse		
@@ -441,6 +495,8 @@ tests/check_stack.py	19	scripts.diagnose_influxdb	response_rows
 tests/check_stack.py	20	scripts.deploy_server	API	
 tests/check_stack.py	20	scripts.deploy_server	POSTGRES_CONNECTION_CHECK	
 tests/check_stack.py	20	scripts.deploy_server	configure_postgres_datasource	
+tests/check_stack.py	78	cycle_metadata	finish_capture	
+tests/check_stack.py	78	cycle_metadata	operator_settings	
 tests/test_acquisition_audit.py	2	json		
 tests/test_acquisition_audit.py	3	itertools	count	
 tests/test_acquisition_audit.py	4	pathlib	Path	
@@ -476,7 +532,7 @@ tests/test_cycle_metadata.py	14	build_legacy_catalog	build_sql
 tests/test_cycle_metadata.py	14	build_legacy_catalog	timestamp_ns	
 tests/test_cycle_metadata.py	15	dashboard_metadata	selection_sql	
 tests/test_cycle_metadata.py	15	dashboard_metadata	variables	
-tests/test_cycle_metadata.py	106	mqtt_publisher		
+tests/test_cycle_metadata.py	128	mqtt_publisher		
 tests/test_cycle_review.py	1	copy	deepcopy	
 tests/test_cycle_review.py	2	csv		
 tests/test_cycle_review.py	3	pathlib	Path	

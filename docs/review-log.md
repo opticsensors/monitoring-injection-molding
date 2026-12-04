@@ -1,5 +1,22 @@
 # Review scope and verification record
 
+## 2026-12-04: notes brought up to date and versioned
+
+Earlier, `reference_index.py --check` had reported source changes since the
+2026-10-28 snapshot. These were reviewed from the commit diffs:
+
+- `36f0f25` Futaba 60–430 °C filter. Reviewed `cycle_metadata.py`, the Node-RED
+  function, the generated flow, `SERVER_SETUP.md` and the tests. Documented in
+  data-contracts and cloud-pipeline.
+- `c4606ed` README simplification and `software.png`.
+- `723d4b5` `prototypes/presion_engel/`.
+- `inspection_cell/`: inventoried only. It is a separate, self-documented scope.
+
+`docs/` became versioned and `docs/datasheets/` was added. The Kistler Range I/II
+note in configuration-and-hardware was written from the 5159A/6182D datasheets
+and `figures/circuit3.png`. No application code, server or hardware was touched,
+and nothing was deployed. Indexes refreshed after this prose update.
+
 ## 2026-10-28: approved layout promoted to main
 
 Reviewed the shared desktop layout/controller, production DAQ Start/rearm and

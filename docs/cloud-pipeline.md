@@ -1,5 +1,19 @@
 # Cloud publication and dashboard maintenance
 
+## Futaba temperature filter (2026-11-11)
+
+`iot/nodered/nodered_function.js` validates `config_snapshot.futaba_range_c`.
+It may be absent, or exactly `[60, 430]`; anything else is rejected. When the key
+is present, out-of-range `*_T_futaba` fields are skipped per sample in the Influx
+line protocol, and peaks are checked against in-range values only, with null
+allowed. The generated `iot/nodered_flows.json` already contains this change.
+After editing the JS, regenerate it with `py -3.11 scripts/generate_nodered_flow.py`.
+The desktop publisher still sends the full, unfiltered samples. Server deployment
+is **pending**; deploy the server first, then restart the desktops. Full contract:
+[data-contracts.md](data-contracts.md#futaba-temperature-filter-2026-11-11).
+Regression coverage was added in `tests/check_ingestion.mjs`, `check_stack.py`,
+`check_history_api.mjs`, `check_history_gui.py` and `test_cycle_metadata.py`.
+
 ## Correction synchronization (2026-10-27)
 
 Migration 004 and MQTT kind=review implement latest setting corrections and

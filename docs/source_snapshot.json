@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "generated_utc": "2026-10-28T14:27:25.643902+00:00",
+  "generated_utc": "2026-12-04T13:55:13.773492+00:00",
   "note": "Mechanical source snapshot only. Human review dates/scope live in review-log.md.",
-  "application_head": "c0bd1bb6f4059e2a08d531e12d60f57e7d3b8d46",
+  "application_head": "cffa37a5d90530c834a8e90ccfd0f8a3ef07f128",
   "driver_head": "c5287a87969f0969c609c78e6290ee8ccf34021b",
   "hash_algorithm": "SHA-256 of exact file bytes (including line endings)",
   "scope": "Git-visible repository files except private/runtime/docs paths; three explicit sibling driver boundary files. No .env contents.",
@@ -18,17 +18,17 @@
       "path": ".gitignore",
       "scope": "repository",
       "exists": true,
-      "bytes": 475,
-      "sha256": "ed179bc6acd30e86f058c6183a1d7d4fa18563704fce25f9ff28b595925b25ec",
+      "bytes": 568,
+      "sha256": "c1630c9ef04b6766fe2cf78834c61377cc16aff063c672270c48b745b4895d4e",
       "lines": 24
     },
     {
       "path": "CLAUDE.md",
       "scope": "repository",
       "exists": true,
-      "bytes": 24739,
-      "sha256": "45164386b8b53e79d56bcf2f70799b53f952387bf83ea978e2c2ee3380174be1",
-      "lines": 399
+      "bytes": 26256,
+      "sha256": "7c27cf969d1409215d8e03aa84abf9c1c7ef3d8266bb43752ce366787d4176aa",
+      "lines": 421
     },
     {
       "path": "MACHINE_TEST.md",
@@ -50,17 +50,17 @@
       "path": "README.md",
       "scope": "repository",
       "exists": true,
-      "bytes": 10884,
-      "sha256": "3fae0f8b8a96271ad9df28394d22205a0dc2a6aa49d214e6b0a3d4426fd36f01",
-      "lines": 183
+      "bytes": 6785,
+      "sha256": "d2b2705e9c2b6d804d379eefc22a59f038c06219108e5f37dfcffc06cfcabc7d",
+      "lines": 134
     },
     {
       "path": "TODO.md",
       "scope": "repository",
       "exists": true,
-      "bytes": 23733,
-      "sha256": "378c4edf7d5d272d7d0b275ac13fb41aa0f87380f3252a3d98da9a92dcd0effa",
-      "lines": 332
+      "bytes": 25888,
+      "sha256": "461ad1913e294430b1783f2f694f328de7941e01f278c73a5ea180ffe753f2cd",
+      "lines": 368
     },
     {
       "path": "app_logging.py",
@@ -240,9 +240,9 @@
       "path": "cycle_metadata.py",
       "scope": "repository",
       "exists": true,
-      "bytes": 14389,
-      "sha256": "3594c7b064cdbb0baf85c1a398011e6922408098e4f83ca46407c1af9d61da2f",
-      "lines": 283
+      "bytes": 14880,
+      "sha256": "b8ae82f7abf3c6a1424b5c3d9f4df8fe9d75f9d6d019e6f4f0822d1de431cced",
+      "lines": 290
     },
     {
       "path": "cycle_review.py",
@@ -389,6 +389,13 @@
       "sha256": "0006d791ca06e53ca6fbd451b887eea3c9ae2dc93cd3d901729f531e4e80b228"
     },
     {
+      "path": "figures/software.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 76131,
+      "sha256": "07328e114777eb433a78be4f748bb8a4e6d733ff6dc590d3697465e7ec5c17bc"
+    },
+    {
       "path": "graphswidget.py",
       "scope": "repository",
       "exists": true,
@@ -421,12 +428,1550 @@
       "lines": 257
     },
     {
+      "path": "inspection_cell/AGENTS.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1840,
+      "sha256": "9c18bad6d0ef41cc841946a75c40e45468780f11e63f53ea9afe63868f8fea28",
+      "lines": 14
+    },
+    {
+      "path": "inspection_cell/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4936,
+      "sha256": "e3234823b5c685969a088e85140084a733d0d3817e955d1e38388f4bade37bc5",
+      "lines": 67
+    },
+    {
+      "path": "inspection_cell/docs/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1453,
+      "sha256": "b86cb55081f105626b08c698b79baf22a02b538016467672f97ac83939383682",
+      "lines": 18
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 849,
+      "sha256": "e29a36e5871c7b5f7068c0516c35471e1fac5a3839dbeadd56357ee02e6e4f44",
+      "lines": 8
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image1.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1568003,
+      "sha256": "ec69833967f45fefb68383fbb0a30f7844a467d5b2bc20b41225ebb4ef8db58c"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image10.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 97461,
+      "sha256": "47d5890860164de29e2e9415383799a660c4a64b2098998170b033ee7fc1873e"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image11.jpeg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 8040,
+      "sha256": "8f793c41676778b225bd30fe811a2ba428a2c287eb63cd1b865bc4a78bf0e5be"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image12.jpeg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 16765,
+      "sha256": "041bd500de2f32257236129028d1120c560ed068aa8db811c385342ff302e5d7"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image13.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 90451,
+      "sha256": "17437d2f4c809e4185e64beb570e6d127a8b8af1a0a8cb63d1a2c4db0e2b4e80"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image14.jpeg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 38710,
+      "sha256": "478570b7d1bceb8688bf32ef87fd49e5c3ac726c337aefc66350d065949b0ac3"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image15.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 62270,
+      "sha256": "7512c7419f7e26a641c85c01c25125b86a8b92b7c18bee10b8a313ccb90fb6c4"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image16.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 829854,
+      "sha256": "e4d3031723c97f85d901d786c439afee95946e2efb22dfab872e08ee0450a0ed"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image17.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 72748,
+      "sha256": "48caab303fb57fc0a116f28f45bf7d0ad6b5b22411d6abbf6581d31d962a0107"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image18.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 39991,
+      "sha256": "e5b716f4b61a33efbf328e0387501586380090e45beee59619f5a888dde52a14"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image19.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 594186,
+      "sha256": "8c9513979f3d40cb2b8c7e10d2dae30eaea7c6227679f248bc69d60f380e49c1"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image2.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1600164,
+      "sha256": "ac59ef054bb638cc5599cc4f832dec813372187e5fddb5590be0f18446a8ef33"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image20.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 101080,
+      "sha256": "9851e3fa5ee7aa70f0de594be86a2e50c366b1f4f219359fc09481c08eab4d12"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image3.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 81464,
+      "sha256": "904666c05322b665b1905d07bc5c1413f7d5d27ed9980db1e747771e3d695115"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image4.jpeg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1182862,
+      "sha256": "04f9aa3fa5a9557fdad07aaaa67d97fa1b0ec23d151389fabb9873bc88ccf4c1"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image5.jpeg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1032264,
+      "sha256": "9ef48edbb2130e86638b0c03a297b378520a95b6c187dd048151e04d1404c918"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image6.jpeg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2670411,
+      "sha256": "61e6d5362683e12eccf5dc310b45f372768141fe4d8101ffbc21b07bbb52720c"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image7.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 57612,
+      "sha256": "3f965049c644bda8a2d5534e1f6c90b342da9f0d61eb8e0cb086f82b2130afe6"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image8.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 74548,
+      "sha256": "6bdc9c167170553991008324baf5bab921ef6050138acd0e06a46e4999f7c8fa"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/media/image9.jpeg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 50015,
+      "sha256": "c2d9860e88adea371a1a1d78138b67cedf9c0060aa4cdcc3311384d9fc8f6162"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-01.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 86633,
+      "sha256": "9d995c2373c567a26f44ec724fa609bf7c9bfebfc27a1a73503d9362918eb49d"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-02.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 61239,
+      "sha256": "c35d1f619cd2cd3e420513b076d8915efab7fb28cc4d8858c9ba99f45ec5d30c"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-03.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 108628,
+      "sha256": "902ce9912c3aa2db51fc4b9b977408cee7104826e85ff5bce6c4c4e95c524720"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-04.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1417943,
+      "sha256": "f84fb3986d20f6731e83625de723eac9655cf038bb2ea26f6e5e8d4c1833b5e2"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-05.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 212129,
+      "sha256": "4038362855be783ed9e09cb15ac264008585226158eefa7d33b02416628f669a"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-06.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 244535,
+      "sha256": "49ca38bbc76c4140234dd989876ce8cb70303473137ce54048804b0c9bca7796"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-07.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 290254,
+      "sha256": "621ad44578b3051555b1105f1fd8db0ea5ea205dd628ba3c922858a1ede35a88"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-08.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 301315,
+      "sha256": "c391579acacd0dd5a0a6bb809c08d674134d9a8574d4b68acbed351841d4dc7a"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-09.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 306981,
+      "sha256": "dcd862d40cfbc33e0535bd46c74a1ea7ccf6e8bde9086a2e9e58df24747d96cd"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-10.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 310681,
+      "sha256": "ee3b0de43c1a03624ef3a758289a1cd5e80853789c1f896b65fb227db9e5aa10"
+    },
+    {
+      "path": "inspection_cell/docs/assets/presentation/slides/slide-11.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6630,
+      "sha256": "5b3b8c0f192e35b1f8a33c66a004d64590e0b24fdbe11f28c112c97e40be8311"
+    },
+    {
+      "path": "inspection_cell/docs/decisions.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5761,
+      "sha256": "af8a00738b388f18edfda631c318f8e9c23a25c36ad00d407c93aa1f605996d7",
+      "lines": 37
+    },
+    {
+      "path": "inspection_cell/docs/geometry_reference.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3342,
+      "sha256": "770f065b0db9a63853c83ece0ea98ef9ae12087ea24fe38c87c4b00b6cc453e3",
+      "lines": 49
+    },
+    {
+      "path": "inspection_cell/docs/measurement_definition.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5245,
+      "sha256": "c375b589ad333293f005eab24fd57b09959d6a19a8e72fc2cecb07917e86081f",
+      "lines": 43
+    },
+    {
+      "path": "inspection_cell/docs/open_questions.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4049,
+      "sha256": "c202df729709d3664cc36ac8a5e9c4464d2022e451d1f8538f55d981b038ad97",
+      "lines": 38
+    },
+    {
+      "path": "inspection_cell/docs/overview.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2906,
+      "sha256": "af3c08cfb05154320ea504c5110bd5ee64786da91f9826bb339d4b2717738038",
+      "lines": 31
+    },
+    {
+      "path": "inspection_cell/docs/presentation_summary.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 8183,
+      "sha256": "3e7e95863683469d57748509540b19030758c684e77f857907a48c072b667686",
+      "lines": 114
+    },
+    {
+      "path": "inspection_cell/docs/references/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 589,
+      "sha256": "aeee5b974a53289ff2906d212e7e507f31798c63fb847ebc00fd0bd38e526619",
+      "lines": 7
+    },
+    {
+      "path": "inspection_cell/docs/references/Solucion_control_calidad_Machina.pptx",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10338627,
+      "sha256": "ba3c811b29500a81595c0daf2866393d0b57f74bbd429e7b6123660e3dc37172"
+    },
+    {
+      "path": "inspection_cell/docs/references/presentation_index.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5663,
+      "sha256": "6e9077ad37b6c0afe8142e215e42bbbd8de413bbaccf546d2e5afc4a93b28e19",
+      "lines": 255
+    },
+    {
+      "path": "inspection_cell/docs/references/research_2026-11-04_manifest.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4025,
+      "sha256": "010a0dd37b4b09bbf65ede430cbe6fce4881b9c19a90f61bc4db386db5cb4084",
+      "lines": 86
+    },
+    {
+      "path": "inspection_cell/docs/references/source_manifest.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 11919,
+      "sha256": "d62e57e9e653dbe57a9b485dda8932fd336fe7d6f7fb2c9f6388d27a88c8a18e",
+      "lines": 242
+    },
+    {
+      "path": "inspection_cell/docs/requirements.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7464,
+      "sha256": "bbb157ae9f6c81c1a0870dd426c5bcf74cc794dc9f37d8a7a5da460ecbf8b505",
+      "lines": 65
+    },
+    {
+      "path": "inspection_cell/docs/research_status.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 11703,
+      "sha256": "cb1c4f9ad0db0f3fecf46f5792ede86e4cdd194a3fd96b6763fa7fa47e70611a",
+      "lines": 68
+    },
+    {
+      "path": "inspection_cell/docs/sources.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6042,
+      "sha256": "bc87ff333bb1d87cdf89b97b7a9ba06157b5bf65dc94804d41454f6209dfac89",
+      "lines": 53
+    },
+    {
+      "path": "inspection_cell/docs/workflow.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3354,
+      "sha256": "14cc52edb73587e7d9601ff33deba9616f366b19841a76b941a5eddecbcfd46b",
+      "lines": 38
+    },
+    {
+      "path": "inspection_cell/hardware/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1366,
+      "sha256": "c61bfd5a136c007adc5d0b67613ce54d69377219c7b7eedb36e24b924d8edfe1",
+      "lines": 22
+    },
+    {
+      "path": "inspection_cell/hardware/components/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 782,
+      "sha256": "408d8211428cc471d6a2dcc82ea0f5c6f2a207e4ba8909f5fa70e7abe7432b4a",
+      "lines": 9
+    },
+    {
+      "path": "inspection_cell/hardware/components/bom.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2838,
+      "sha256": "3de27dfade0cc6544e374cabe04ccdecd3aec3c7641272e5e44300cd20e996de",
+      "lines": 25
+    },
+    {
+      "path": "inspection_cell/hardware/components/camera_bfs_u3_200s6.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5602,
+      "sha256": "1f1d7964848819a74a7da2095ed046050c55b18ceea93b44b2535a5e4abbf3df",
+      "lines": 73
+    },
+    {
+      "path": "inspection_cell/hardware/components/candidates.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5561,
+      "sha256": "95432f3dae877e1081b9cf4d58e1dcbca060cd75c612c24e0d6a56d67815afcb",
+      "lines": 38
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/BFS-U3-200S6-Datasheet.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 522406,
+      "sha256": "278b7c241ce998d49d4675d7d199b516e25c2a56e3e21e2f219b1045b2daccdb"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/Computar_MPZ_series.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1759773,
+      "sha256": "938e6d55b70602366353a3d24d8189c1eba97e27a3904b16d212430f252fdd56"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/PCE-BSK_5100_datasheet_ES.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3236209,
+      "sha256": "6994dc3eac71f7b464d9ebf8cff618fc9cb390462dab3c412c0bd19f4f6ca316"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/PCE-BSK_series_ES.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 674186,
+      "sha256": "8c1ede879325fb66fe29257a5643e2bd52b123491acb4601308ae397156ce0c7"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/PCE-BSK_series_IT.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 527174,
+      "sha256": "c9f2b3cd0e4200f700530c90635b57c14c98eeb161a9f24c64bebe68c795bd00"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/PLEXIGLAS_GS_XT.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 664539,
+      "sha256": "b06ecf90ccf0dc56496d9d96ebb5932c5acf636a151300dcad5cac76242f3fea"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4465,
+      "sha256": "fee8ddf642dfdfc150325602d3d1b0d9d7e73541efee37182aaa099a6f93488e",
+      "lines": 41
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/SBS-LW-1030_manual.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1668570,
+      "sha256": "0f3ed9882837ddab26562c57a132e2b862bf3ab3712da620ac37bdb6471eed0c"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/V3522-MPZ.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 95555,
+      "sha256": "d6c5157852a42f5f4cf84be206174ac5ead9f1263da187a2671590d26e413aeb"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/V5024-MPZ.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 92673,
+      "sha256": "e0ff6097f334486344d8d9b6af6b9101d23e80560fe93dd55f83bd169b8e49d6"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/V7531-MPZ.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 125375,
+      "sha256": "c72a3a495778fe0834ef81d25fd56001ba792ea893e90559d1cce46424ac136e"
+    },
+    {
+      "path": "inspection_cell/hardware/components/datasheets/VIBRA_weighing_manual.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1913990,
+      "sha256": "4363a963e219d75d6572cab024daea44e8c6c03b194d23256683406677bd80ae"
+    },
+    {
+      "path": "inspection_cell/hardware/components/lens_v7531_mpz.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3725,
+      "sha256": "696090ebff91dbd640db2b9881594f5eb7743870c6c6ed840e2db10d0ff2919d",
+      "lines": 51
+    },
+    {
+      "path": "inspection_cell/hardware/components/quotes/IN26-1893.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 193384,
+      "sha256": "3e37b10ef890568c75d3db86cb182bd28707a536c6954f8d2ffdb31b94f0cdcc"
+    },
+    {
+      "path": "inspection_cell/hardware/components/quotes/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 606,
+      "sha256": "e7792ea60b19cc9dca4b6a37f7e0c9ffd39717cc5ef03e48ba5f76b7cbb0b99a",
+      "lines": 11
+    },
+    {
+      "path": "inspection_cell/hardware/components/scales_shortlist.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9617,
+      "sha256": "99e9aaf76158c899606525ae1db5285e912c236835daf8827ad44d3388da98ea",
+      "lines": 65
+    },
+    {
+      "path": "inspection_cell/hardware/electrical/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1423,
+      "sha256": "11df4b21b4850a59c9b5e2a4733b81abfa25774384356f8d9261356cd345031c",
+      "lines": 16
+    },
+    {
+      "path": "inspection_cell/hardware/electrical/acquisition_feasibility.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4046,
+      "sha256": "2de3b5b2a04bb5e1582968053a196f5855f3f9c6e7aaf7f5b9db66379aa7896f",
+      "lines": 33
+    },
+    {
+      "path": "inspection_cell/hardware/electrical/wiring/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 597,
+      "sha256": "caf432178ebd8f6018c3a7d90c09bff7d1b1c38031280eb9e5558af2c841cba9",
+      "lines": 7
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1490,
+      "sha256": "df6f1d3101643b7ea19c86c5f3900852d6907aa9be6016d480eec930dcabd44d",
+      "lines": 16
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 526,
+      "sha256": "130096726ea5d30bca9cf935cc7b9019bf69c7771ca3ad85a52469d6e9ade4dc",
+      "lines": 5
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/20260812_B_SELECTOR PASO MATERIAL EXPULSION 510 mm.SLDPRT",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 40285,
+      "sha256": "b26016eb7d9af60223fda9cc2db67821bf81fe28a553c8475b4cb1f96d908da8"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/20260812_B_SELECTOR PASO MATERIAL INYECCION 510 mm.SLDPRT",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 40036,
+      "sha256": "588024224ba6c89103a95d234cd02f49e07bda70bbb70c5a73db3de0caaacc29"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/20260812_PLACA FIGURA EXPULSION SELECTOR PASO MATERIAL 510 mm.SLDPRT",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 169028,
+      "sha256": "45e6922f49cfea330f577b1a2b62e7c61d95995e1065e693e5e16467ed63138c"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/20260812_PLACA FIGURA REFRIGERACION INYECCION SELECTOR PASO MATERIAL 510 mm.SLDPRT",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 81032,
+      "sha256": "c6dd237b2ee89e0789fd314670ec28e6fae0beff41981d8d72f5a407bb84c515"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/20261019_RDI 300 ASSEMBY MOLDE ESPIRAL+ SENSORICA + SELECTOR DE PASO MATERIAL.x_t",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1104856,
+      "sha256": "0a1aa71615b3d9ab280cd3d0aa8c7df43811e078ba648b014041a3dc8605bdc2"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/20261019_V2 RDI 300_PIEZA ESPIRAL.SLDPRT",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 50460,
+      "sha256": "e9cffbf3f4b4c578ad1ab994f9c26e2161cb4697a91f823c9c3140646ea22cea"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/E_1530_3_2x9_7_compressed_to_length_7.SLDPRT",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 117477,
+      "sha256": "67151cf857e2b0ab96d2582a86b1d2af70b6c67887e9c3546c426f27cb3f28bd"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 871,
+      "sha256": "ff4240cc7f1ed721a4d5b3c96b314e9d59ca65d24489e68d69265f784065eef8",
+      "lines": 7
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/dim espiral.SLDASM",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1715623,
+      "sha256": "04f6cf7845499dc21d579c7c5d5db551fd31cc9416d5ab29f7256b334186dd52"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/cad/reference/socket head cap screw_din(DIN 912 M3 x 10 --- 10S).SLDPRT",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 38573,
+      "sha256": "d7210f031e17d7e8a1c089e76181781ad22250911b9986835e9cddc420a37bb8"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/fixtures/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 801,
+      "sha256": "fdc1bf5686cdb23e2e89afb51c239ab7ee633afc2e65db003a7103da30ee9861",
+      "lines": 7
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/frame/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1177,
+      "sha256": "a8154fee705cfe10d9efa7c0318f496a9df20ebe64589d3f9449a58ab22d1a5b",
+      "lines": 11
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/geometry/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1307,
+      "sha256": "c16f0ba1a6ed9055f4c1d653c1f521003e7b86a820ab88efa28b496b83f7951d",
+      "lines": 22
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/geometry/spiral_sensors.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 332875,
+      "sha256": "8e29348cc6aa0ae1424f0a8e07de68df8cc44b98f30611bf7403aa012aed4b25"
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/geometry/spiral_sensors.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 8179,
+      "sha256": "33e66f5c04c364950c275ba638ace2d513ab7cdd43be2e6f8e4a65fef07cd693",
+      "lines": 212
+    },
+    {
+      "path": "inspection_cell/hardware/mechanical/geometry/spiral_sensors.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 23994,
+      "sha256": "de71e445012e5953bdc64061a94cf84be65fd5636f40fe1ad8689e3a45028f38"
+    },
+    {
+      "path": "inspection_cell/hardware/research/2026-11-04_hardware_review.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 17248,
+      "sha256": "5e860c78b777d243ad0aacb5cd2dbc682f1f1eccb7d5b4a35d50e21dae5b8c59",
+      "lines": 136
+    },
+    {
+      "path": "inspection_cell/hardware/research/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2426,
+      "sha256": "87a0f10ddc6dc44a7c4d4ce07ad86ae4d4f38cb22692894a896f19a741cdacab",
+      "lines": 20
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5728,
+      "sha256": "e7bbb28bc3129e065bc3a04581d4f23f901606cf8da9c471a86fc92a137760dc",
+      "lines": 50
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2305,
+      "sha256": "4ce90f3058ef707fcdb2b3da1e8827f87accb3d4d992827ca6fe7ed8698c7848",
+      "lines": 93
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 576170,
+      "sha256": "0717c1bca9f441bf9d81704b052c6096accfdd1c8495d99cc4d95fef9a94a806"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6626,
+      "sha256": "219ac075ceabc49f1c13398d4b10eb216a77a69dbf2d5d9eba6e62c192677dd0",
+      "lines": 145
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/evidence_index.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6225,
+      "sha256": "c0f84e3ff43980f611b8d86977e88d16bf84c3e63ea6bd039b271ed97c28740b",
+      "lines": 172
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/flir_computar.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7724,
+      "sha256": "3976696ae7facd16b4fdfd0de14bd2c1f02dd35cac228b631a7f739c3a69497f",
+      "lines": 72
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/literature_review.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 14508,
+      "sha256": "951b40972791398f3d59df51d166fc0c5cbdf2943feabe8eaa42158003689ac0",
+      "lines": 71
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/pixel_to_mm.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6734,
+      "sha256": "7460dccc6a30e391c71df63c7963040a6031dcd983b2f6a5fd0af2bf477cca56",
+      "lines": 73
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/recommended_protocol.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10219,
+      "sha256": "f9b14fe1cffadc434f1a641691970cd87aa8894f8c69894b0c9614ce5178cd84",
+      "lines": 85
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/repeatability_uncertainty.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7106,
+      "sha256": "3a6553b18978e53895e6673dd970f90fe5eed251823def4c54664d616a6c74cb",
+      "lines": 63
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/review_log.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4905,
+      "sha256": "736c18cbcf1f334ba1ce7f17e433f208219cd564f1c01db6335b11f872a2859a",
+      "lines": 38
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/simulation_notes.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3135,
+      "sha256": "fce2ec221fc46d552f4a6a0c2d4e6d4d1b94b65a7fb0afd89b14127aae4552ca",
+      "lines": 40
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Barazzetti_2011_targetless_calibration.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1803223,
+      "sha256": "010aaca200f6f178133a66a4aba70868cef65babac164c956853c2f3bf42732a"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Duda_Frese_2018_checkerboard_corners.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3677469,
+      "sha256": "5fcb0624f67d4ed802433541c006180f81401524e2ee56861de3708ab2d407b7"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/EMVA1288_General_4_0_2021.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2667827,
+      "sha256": "aa71d6ae87494da6c53b012dff1fffe2b363e08588575466667355487201bd64"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Hagemann_2021_bias_uncertainty_arxiv.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 22863683,
+      "sha256": "1d3e5c43b7896cb8d4cd43ff1f19b61769ac0a42af66673ea4fbb898489e54b5"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Hartley_Zisserman_2004_introduction_sample.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 782891,
+      "sha256": "444fa7f18431546156255e6357040df23893512eaed6c3f9692859235653bd17"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/MVTec_3D_Vision_guide.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 16795374,
+      "sha256": "f2747b3fa68a2452cb6daa5edf97027803f54c19b517cbcd5cc9c0f1841b7e04"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/NISTIR7197_2005_inspection_workstation.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1503757,
+      "sha256": "516c6b9de64fd92404bba02560a6d973c6a83a6811a74bcdfb02dc43059f17d2"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/NIST_TN1297_1994.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 435960,
+      "sha256": "f2c8e6026d5589a63d492f192b72cd905f554b477a6049532256170aec477e92"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/NIST_checkerboard_tool_guide.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 913344,
+      "sha256": "cb2ca45714a5e64cf4ca54d1e10559831b4c702383a9165d994873a470bbe866"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/NPL_GPG39_2014_vision_dimensional.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1848139,
+      "sha256": "d4812c854a8e8c540464f564e968fca31f1f874a72931c3882c21843a67fa74d"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Rosenberger_2016_radiometry_geometry.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 790606,
+      "sha256": "4a3a0c58f5219af1abbab10704579880248a141e3ea6f2142e163e59b1a64ea4"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Stamatopoulos_2010_long_focal_length.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 328728,
+      "sha256": "8c4d595da94be0a1995bbcc3345a37ca1104335c61a1e3c8fd953efa8dd88ad0"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Steger_1998_subpixel_performance.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 615652,
+      "sha256": "068507f4a8c7776edac66089c439db4e17a633599ab6a83761b6134a0ec6d20d"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Strobl_2009_narrow_angular_field.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1318810,
+      "sha256": "4fb9c5b23f617442043e5d4dcf2ddd9a4fcdbea32acdab569a36a060fdf9d738"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Strobl_2011_imperfect_planar_target.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2244842,
+      "sha256": "442b308fe16004cf1dab3d2565a3743b08fc038c576aa4d9f668e0c4be827d53"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Tang_2012_calibration_harp.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1444319,
+      "sha256": "a8bb4561e704fa836b20c41e545ef7da921c78f1ea7ae7d439c8bd961bda8c79"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/Zhang_MSR_TR98_71_2008revision.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1014432,
+      "sha256": "b550996ade9c8cea7131a0be6059ce4ffd248e0f0562381abb94b76ca2d83bba"
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/sources/download_manifest.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7063,
+      "sha256": "bc4a2c1cfcb772e569acd840855ca8efd28f0f27a536b44de79da0f2a7f0523f",
+      "lines": 176
+    },
+    {
+      "path": "inspection_cell/hardware/research/calibration_2026-11-04/targets_and_alternatives.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6792,
+      "sha256": "a39879a82bb970caa4065450c3f4ce99e9a1c988b63c31c118d5f595c40390b2",
+      "lines": 46
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4716,
+      "sha256": "862d77f307c84e7c87e73ad78358c72ada5faf2009eb2aefd74f56ed4869601f",
+      "lines": 48
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/calculation_notes.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7467,
+      "sha256": "d09ea0594154bd4829ef947e18257445c10e98fe3b08b68341555f0efb2e72fb",
+      "lines": 94
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/calibration_references.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5809,
+      "sha256": "837ae8341780d172a8afd975af883d5a4b9513ad808bd4be18bed82afc4370b0",
+      "lines": 45
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/detectable_variation.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4914,
+      "sha256": "950e77ecd5f81622e829a37cb6d203909acb6b33546c1607718c793795775c10",
+      "lines": 41
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/evidence_index.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 46456,
+      "sha256": "feefd7b3e25bb42351999939b651c190db8455d23ee05fa7a7fd1a6a6efea0fe",
+      "lines": 1082
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/existing_solutions.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7232,
+      "sha256": "b406fa2518899b4e12880702e3b97516de086ad593404caefbe02494390e2514",
+      "lines": 44
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/feasibility.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9007,
+      "sha256": "d950f077f063a2ddf6fbcb56f673b64e59c218ad7eb748b44355ed6a040c5f99",
+      "lines": 59
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/field_reports.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6619,
+      "sha256": "aac27aad1a15fd70dbcc0824d552cd11a8c8dce18fbb4b0af42bceea3743fc39",
+      "lines": 33
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/fixture_and_materials.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 8049,
+      "sha256": "f67cc273fdfecc0e57321a48100ee6fde06cf33a3c5285ac4e740e8aff7a5e4d",
+      "lines": 89
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9633,
+      "sha256": "b213d2221a1bb8598e8dd2df4e25bc7d180050dab42e2d2537b30290b6099a17",
+      "lines": 300
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 118948,
+      "sha256": "dae589b4187ffaae3089c1d386a4834ac202e22f72fad5e16516da32ef7c8a79"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 8409,
+      "sha256": "3afc7ef6e55b148551221be1ca6af14848e57035e6790efb8a74c54a1e2c1450",
+      "lines": 191
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/lens_alternatives.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5359,
+      "sha256": "87208becf62fead5a5f42cc76fe8992eb9f072a84e7ad2c233d55d2064f2950b",
+      "lines": 30
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/lighting_candidates.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10189,
+      "sha256": "b8e1a932586299517c749683682691823f1072ecc4fd60d9e56babc607342ae5",
+      "lines": 59
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/mechanical_frame.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4093,
+      "sha256": "645ff0ae711722c344d9e4d45786d3b54c6aaed8959f4b63f3eb68ad90557bfb",
+      "lines": 36
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/optics_and_lighting.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9055,
+      "sha256": "801bc78e69d07ae4e1934afa6db1a92e69b7a3565538685005675d1ec757f4c2",
+      "lines": 61
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/review_log.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4150,
+      "sha256": "7f8d2d299fe1a8fcdae2ab6978eda0f666a1c5dfd093cd8f369327c8f2962d3b",
+      "lines": 41
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/AD4212D_system_weighing_manual.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3704981,
+      "sha256": "0e3cb30a9f6a585b6f09db9428f7b0ad7656c33d4814e5af9a5b94bd668ad095"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Aminabadi_2022_inline_3D_moulded_parts.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6869297,
+      "sha256": "0e2227408c07a2939b8bdf81807f8b108cdeb234c455df8ea7ffcf936cb4a82c"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Calib_Alu_LDPE_2025.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4512918,
+      "sha256": "199cd648004407bd2cb00f07f4fd8b0c0093bfdb9bdc43d8c61e460e6a1d082a"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Calib_Ceramic_2025.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1961529,
+      "sha256": "cc9a10d5818532453617c43187c0630d58eadf0ecde7557acfb028f62ee2136a"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Calib_Print_Lithography_2025.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7053702,
+      "sha256": "2f9038f49ac52f622f3bd53226baab3e012af0e245d1ca0e4fab374f591b4350"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Harmatys_2021_backlight_uncertainty.xml",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 96152,
+      "sha256": "6f60df189f4ac473626d8385d301912e7f93bef0428472bd7ed127fb5ebfe4d8"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/ITEM_profile_20x20.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 422373,
+      "sha256": "435d6e54e806c546859dd87ba6da9f215724b37ed12c8f37290a13e4b4f56b97"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/ITEM_profile_40x40.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 309515,
+      "sha256": "ef0142ab368e41e9667111db4fe25b2b6bdb44e27a1bd858115e8b07c1040be4"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/ITEM_profile_deflection.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1204948,
+      "sha256": "914fe9be9cc161110cdca4707bdfa8dfbd2e3368c5cde631e0d076b20e295346"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Jones_2011_spiral_flatbed_scanner.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 789657,
+      "sha256": "2c40ecf976cfbbcf553febb2828db4bb5f0d03fbae9524b77183f337f839c82d"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/MVTec_1D_Measuring_26_05.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2907744,
+      "sha256": "2c086cff542559b896a67b5a8cf1d29fc205bb60b9aee71ab46e0c5fa1de0425"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Micro_spiral_process_fingerprints_2019.xml",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 68651,
+      "sha256": "f279b961b320ad6bd32ab8518cd67a603924628b1c117cde4b596c04cb6c9c04"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/NISTIR_6969_2014_rev2015.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 985962,
+      "sha256": "74df83121db4669be2f4ec98306765f5086dcbe2b0a22abc465406931cd3a3c5"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Nahita_5173_datasheet.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1367186,
+      "sha256": "97d686a96f8d019fd885ec1c775dc82b9421b6efebefa790050e414818615d16"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Nahita_5173_manual.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 265060,
+      "sha256": "964fd1dccf28ed8e4e6f41e7129b7eb3bd16bce0204923e539d2a9c30659e519"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/Nimura_2022_camera_thermal_test_stand.xml",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 78164,
+      "sha256": "8aa05644805a5cb91b20d709c56b01c2b14092dafad5c77a303b01b824abb8d9"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6485,
+      "sha256": "675318168a43ffab893e489df33ccb152a79a30c4a9ff3b5ad5f9635c4d43b72",
+      "lines": 45
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/SCHOTT_BOROFLOAT33_technical_data.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 211474,
+      "sha256": "52591e4aaf8bb75ade427c6e2df5a17317883ca69bee8d197cefaadc110291b7"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/TPL_CSBACK_Product_Profile_EN.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2419340,
+      "sha256": "66bd79b433f1a2ca6f364ce29155aec996850fd158ba0f4d2727822c2be7fa63"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/USS_DBS28_30_manual_community_mirror.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9029314,
+      "sha256": "eb65fd0f86890010a31887ea282e1602cd9a409bffe76be1587e2028e781f727"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/USS_DBS28_61_51_5kg_manual.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 718722,
+      "sha256": "e3d7dfd49f1825aa64873d2c31c8e2df8fa30d7adb4a3260ce2de584f872170e"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/USS_DBS28_manual.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9134883,
+      "sha256": "015f667fda201d3f5dcf421fdf29c2ba7b50aaee5eba738a85c328f8aae5363c"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/USS_DBS46_300g_manual.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 934222,
+      "sha256": "05e9a9605c764392172760f02dfb817413ad267de04c1824c72efb214bfb7dc2"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/VA_BLBL2_collimated_datasheet.pdf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 362753,
+      "sha256": "6ec78fe807c1cbffe27a28d7b931cdd6e7f66e5bd43a3a745f709ca65b3e65c0"
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/sources/download_manifest.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10050,
+      "sha256": "702dacf2ddf5129ee3b828646d0e1ecaecf350aef0f5c155d03b74eeeb5ba4c3",
+      "lines": 248
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/supplier_questions.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5597,
+      "sha256": "3e84e1044a8f3299d336d79ca88446a1dc22f87a06cce7bbf77d50279d4e0d83",
+      "lines": 41
+    },
+    {
+      "path": "inspection_cell/hardware/research/deep_dive_2026-11-04/weighing.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 14155,
+      "sha256": "848f34dd75b955fe9ce5ce8fdb703bf498173d4aea8891b7b023b0a828181587",
+      "lines": 86
+    },
+    {
+      "path": "inspection_cell/hardware/research/handling.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2069,
+      "sha256": "6c455d27256435cc7d291ddaa1df3b06e6d08119112a3d1fc7565dc91f0bc0e4",
+      "lines": 25
+    },
+    {
+      "path": "inspection_cell/hardware/research/lighting.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2092,
+      "sha256": "586c99e8c2de1afcce03e302038d1200b9fecbcd10fea8b69706c091cce94c79",
+      "lines": 27
+    },
+    {
+      "path": "inspection_cell/hardware/research/metrology.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5376,
+      "sha256": "74089af54fc411b541561e84b3b93f178b225507199d34401da2347c9bebffa9",
+      "lines": 63
+    },
+    {
+      "path": "inspection_cell/hardware/research/optics_tradeoffs.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2384,
+      "sha256": "5bf47e4394055fe128cd6d10cab634afee7a121b3aea74771d2a0555d0dd68f5",
+      "lines": 60
+    },
+    {
+      "path": "inspection_cell/hardware/research/sources_2026-11-04.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6926,
+      "sha256": "c9e38b2f9b081dd41c1148a9c0e65ce8663a812b7f2eeba76a6ab6001c1a1284",
+      "lines": 46
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/.gitignore",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 31,
+      "sha256": "7747cae969c1f99bb4ad106a5b1c45aefedccc07e7298a053b818a78b63fa6fd",
+      "lines": 3
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 24221,
+      "sha256": "0aab595a3fcfdaeed63eca777a7ebfd2c707f7b8f2a022b5cc20a7e7cb71411f",
+      "lines": 184
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/THIRD_PARTY_LICENSES.txt",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1146,
+      "sha256": "642790ac2813a99d926dc9050fc989a3b32c8369790e9b898d911b52471e2245",
+      "lines": 23
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/app.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 18628,
+      "sha256": "0d3c52efca5fd12f6a606ee562d5bc0c253331395a37f9732269af07e8fcd5b4",
+      "lines": 127
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/audit.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 11451,
+      "sha256": "4e0007f40fce9cb72f2be2e4c92c7c95ec6a5f808b45f7c614a39d43e6fb441a",
+      "lines": 208
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/audit_results.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 18037,
+      "sha256": "ddac925e24fb39b0061f9f7f85e31b224c492793aa4d2d3548ec3105a4a5c173",
+      "lines": 504
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/browser_checks.mjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9706,
+      "sha256": "17f154f0c468209b935630de9693e7f294565b41974a0cad48e5e7ba373df163"
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/build.mjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 910,
+      "sha256": "f1b51fe4cbf2f0568b44d5f712cdced7ec98229cf1f249dba7bb5d89490a1c28"
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/checks.mjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6734,
+      "sha256": "468361d2d90ef89fca159675f33578b6fef5c4dce7250d9c6b86454b2609587b"
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/index.template.html",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 14709,
+      "sha256": "c96508bf3a89976c27d7afd1244c2c5d67779046ec50f8b75c452ed2d814146b"
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/model.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9393,
+      "sha256": "1bfdad790d3dc568419ce0b41500bd6dcedb1050af566a6e3ce61451e3f2c2c8",
+      "lines": 103
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/model.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 13088,
+      "sha256": "1e34071ad98113198690444dc8c8337debf750ffc67f1346467ae6246347c494",
+      "lines": 260
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/package-lock.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 14741,
+      "sha256": "aacfb4409b90127d570bb5e87a8193d9849f19268b6742c18fb3e6aa88522209",
+      "lines": 503
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/package.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 341,
+      "sha256": "7d154869ebb0bcad102560329dc82e844d3894e5322512f057520c96b30b1c40",
+      "lines": 16
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/scenarios.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 34422,
+      "sha256": "7693450d4e293208d7bf358468e13a519d13bf240b3fe1c8af6e4baa6f1d7d4b",
+      "lines": 965
+    },
+    {
+      "path": "inspection_cell/hardware/research/spiral_simulator/simulador.html",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 563998,
+      "sha256": "d981d01031c126fd5a8df4dc1d79238eee9d63c5af50a83a3f9d075725c010bb"
+    },
+    {
+      "path": "inspection_cell/hardware/research/vision.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5090,
+      "sha256": "8bf5a44c38934a04fb8fd549b8b4ba9ee846c96a16668000a34b599e5263e21f",
+      "lines": 62
+    },
+    {
+      "path": "inspection_cell/hardware/research/weighing.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2645,
+      "sha256": "27ec05e068e32e66658bacb807d91640cc7f12ddd32972b0bf222a69c0131e7c",
+      "lines": 29
+    },
+    {
+      "path": "inspection_cell/software/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1363,
+      "sha256": "65474801f8ef383c9c06b4444e1771333ade8cc36b678cb54b894e2dcde2ca1d",
+      "lines": 17
+    },
+    {
+      "path": "inspection_cell/software/architecture.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3965,
+      "sha256": "54b0f55fe7adc7645fd507bb0df28ceb277d82ef69858dc70193590450d7a0bd",
+      "lines": 51
+    },
+    {
+      "path": "inspection_cell/software/config/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 875,
+      "sha256": "ddf2f55ddd211bd9a74d1092d4536c350bfb8d13c5de478800e9a2bdc941a657",
+      "lines": 13
+    },
+    {
+      "path": "inspection_cell/software/src/inspection_cell/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 678,
+      "sha256": "1b26b1620ad48925d274762513a70c3d194f3c13aaa2738beb4881548dd31b24",
+      "lines": 7
+    },
+    {
+      "path": "inspection_cell/software/tests/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 859,
+      "sha256": "2040b54b507d51328bc823fe8d5710cfae77206c4146a07a4642206af545fbd7",
+      "lines": 13
+    },
+    {
+      "path": "inspection_cell/software/tools/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 608,
+      "sha256": "6c816d5c36dadb2199a62bde380b4cd0888e5c06ad4077c7dbf88aba5eb97d2d",
+      "lines": 7
+    },
+    {
+      "path": "inspection_cell/validation/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1476,
+      "sha256": "418535a85bb6242d89759d1e2674d4d55a54aa9cad590374c8978dce9edd4132",
+      "lines": 16
+    },
+    {
+      "path": "inspection_cell/validation/protocols/dimensional_accuracy.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2365,
+      "sha256": "2a73328abd5890bacd14ba30db979d9c5d081addbea3c9c9f4911d041892a506",
+      "lines": 26
+    },
+    {
+      "path": "inspection_cell/validation/protocols/first_lab_checks.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9291,
+      "sha256": "c22bf891d97d5c286728c2310ab1eb59bb560ec3e0b458dc98fbe840b483a158",
+      "lines": 68
+    },
+    {
+      "path": "inspection_cell/validation/protocols/integration.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1659,
+      "sha256": "f80dc98759051b47bba271d3656ca1d179ebd7dd554126080c88711b8c71827f",
+      "lines": 24
+    },
+    {
+      "path": "inspection_cell/validation/protocols/weighing_and_trigger.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1996,
+      "sha256": "f6bb005b44b2af55d4aa4e241932b5a43215a68fffd3aed1070867ae88145cd4",
+      "lines": 22
+    },
+    {
+      "path": "inspection_cell/validation/reports/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 694,
+      "sha256": "5fe4a354e2697a48585aa3a9966f9e71d3390e2d343f0db76b63578d663a39eb",
+      "lines": 7
+    },
+    {
+      "path": "inspection_cell/validation/templates/bench_record.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1541,
+      "sha256": "69fef3ff08303f838fe9e7951c875c33bd5fc76386f2ce4c88941382b7c51157",
+      "lines": 30
+    },
+    {
       "path": "iot/SERVER_SETUP.md",
       "scope": "repository",
       "exists": true,
-      "bytes": 10161,
-      "sha256": "c4fa712718caf7ba12d670a25119231678eaffd145abb1d2cac7ee5a9ad17c3d",
-      "lines": 171
+      "bytes": 12033,
+      "sha256": "8f7607716f76f8107b87de12c0c236fe35c86e4d18aeb2d2a8a031f17dea491a",
+      "lines": 201
     },
     {
       "path": "iot/deploy.sh",
@@ -485,9 +2030,9 @@
       "path": "iot/nodered/nodered_function.js",
       "scope": "repository",
       "exists": true,
-      "bytes": 7408,
-      "sha256": "f63fce80d8cf1295ca0a37851d2cb4b443cc2de1b52e93c9d20f4b1fb0cb56e4",
-      "lines": 113
+      "bytes": 8334,
+      "sha256": "68bee570e51e55f17b5e5734c4e7dadead002522d790807aff2bf668a2758d64",
+      "lines": 127
     },
     {
       "path": "iot/nodered/nodered_history.js",
@@ -533,8 +2078,8 @@
       "path": "iot/nodered_flows.json",
       "scope": "repository",
       "exists": true,
-      "bytes": 21278,
-      "sha256": "c757cafa23a084132e83a6d9a190263fe8e463582dc959bb256b74ab848cec1c",
+      "bytes": 22222,
+      "sha256": "88ac1e1c918a3e9132ff0a784c3d1eb1fb10fbb7302ed3c8fb026a63052542a0",
       "lines": 466
     },
     {
@@ -685,6 +2230,30 @@
       "bytes": 43212,
       "sha256": "b54912e87602f9c09f53c6fd8c3137b1f1e47bd8a6dac988cca658e8d0a95973",
       "lines": 955
+    },
+    {
+      "path": "prototypes/presion_engel/README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1252,
+      "sha256": "6d38b4428c7c59f9d68f947ae9cc5b388b01bb1d9efdcf67548f198b5b7c8a2b",
+      "lines": 23
+    },
+    {
+      "path": "prototypes/presion_engel/abrir_pruebas.bat",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 219,
+      "sha256": "7be7547ee9f79e3940f7e80d80b5d607e53a7fa9753100abc2a914ebd9e80065",
+      "lines": 5
+    },
+    {
+      "path": "prototypes/presion_engel/pruebas_presion.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 36197,
+      "sha256": "7175627915a1fdf86cd1390c76df49413c056fada3ce8954137fe1783764c01e",
+      "lines": 816
     },
     {
       "path": "requirements.txt",
@@ -893,16 +2462,16 @@
       "path": "tests/check_history_api.mjs",
       "scope": "repository",
       "exists": true,
-      "bytes": 5068,
-      "sha256": "f23af816244ede2ca86af27b1386dde52a5f7ccbc7367fbfe31e6ffa3c64edd6"
+      "bytes": 5695,
+      "sha256": "5b39351fddc072003d7c611f4b6a0bfe45f851b81520bff6d51196141a9fc726"
     },
     {
       "path": "tests/check_history_gui.py",
       "scope": "repository",
       "exists": true,
-      "bytes": 12754,
-      "sha256": "ef4d421c25eef52178ba312357b998e53052ae5ba6e96417fdab04e8126ef395",
-      "lines": 239
+      "bytes": 13885,
+      "sha256": "e0c3fbcf7f6b4e523b1eee396d2f8314e5b2c3d527167a2d22dc30fb5b723b97",
+      "lines": 256
     },
     {
       "path": "tests/check_history_loading.py",
@@ -916,8 +2485,8 @@
       "path": "tests/check_ingestion.mjs",
       "scope": "repository",
       "exists": true,
-      "bytes": 14611,
-      "sha256": "e97ce7a73ac188dee65f1a2947ce495853fab1088dbfc0c11d5acef578e239be"
+      "bytes": 18241,
+      "sha256": "bca998d365cc87bff57b5b22b8849e29a50daa37f949484eebfcce104cd38b9d"
     },
     {
       "path": "tests/check_layout_previews.py",
@@ -946,9 +2515,9 @@
       "path": "tests/check_stack.py",
       "scope": "repository",
       "exists": true,
-      "bytes": 10986,
-      "sha256": "e5a19aec92676942a5b94c81b7b705502c7523c88e5e7b658fb22c36f7c1819a",
-      "lines": 201
+      "bytes": 12937,
+      "sha256": "7a1c82e05fd398222d98f386ef4cd30981b9293567250cc3ec7d755b071f6802",
+      "lines": 234
     },
     {
       "path": "tests/test_acquisition_audit.py",
@@ -970,9 +2539,9 @@
       "path": "tests/test_cycle_metadata.py",
       "scope": "repository",
       "exists": true,
-      "bytes": 6238,
-      "sha256": "9eb4346d00c1145b28555c14640f8c2e4e38822c169e47d0fbb4ec6ce592e8a4",
-      "lines": 124
+      "bytes": 7649,
+      "sha256": "9abd91ccffb8a9972a7b5751fd2caa5b13f49360aa7cff5c33262caeca4acc48",
+      "lines": 146
     },
     {
       "path": "tests/test_cycle_review.py",

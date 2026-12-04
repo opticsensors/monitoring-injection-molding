@@ -1,4 +1,23 @@
-# Local engineering reference
+# Engineering reference
+
+**2026-12-04 review (commits since 2026-10-28):**
+
+- **Futaba temperature filter** (`36f0f25`). New captures freeze
+  `config_snapshot.futaba_range_c = [60, 430]`. Node-RED omits each `CH<n>_T_futaba`
+  value outside that range from the Influx write. Peaks use only valid readings,
+  or are null when none are valid. Local CSV, MQTT samples and other sensors are
+  unchanged. **Server deployment is pending** per TODO.md. See
+  [data-contracts.md](data-contracts.md#futaba-temperature-filter-2026-11-11) and
+  [cloud-pipeline.md](cloud-pipeline.md#futaba-temperature-filter-2026-11-11).
+- **README simplified** (`c4606ed`). README edits now need an explicit request;
+  see CLAUDE.md.
+- **New `prototypes/presion_engel/`** (`723d4b5`). This is a temporary,
+  standalone bench tool for the Engel pressure → DAQ diagnosis. The app never
+  imports it.
+- **New `inspection_cell/` subproject** (`c9dffbc`, `fbadd4c`, `05e1bb0`). It is
+  a planned spiral inspection cell with only research and design so far, and no
+  runtime. It has its own README/AGENTS and docs. These notes do not cover it.
+- **`docs/` is now versioned**, and `docs/datasheets/` holds the vendor PDFs.
 
 **2026-10-28:** The approved Full inspector is now the production layout.
 `desktop_widgets.py` and `desktop_controller.py` are shared with the isolated
@@ -88,6 +107,8 @@ dependency is needed.
 | Confirmed server versions, services, ports, mounts, shared network and planning constraints | [Server inventory supplied 2026-10-14](operations-and-maintenance.md#server-inventory-supplied-on-2026-10-14) |
 | Current server data: collect a diagnostic before architecture changes | [Standalone diagnostic script](../scripts/diagnose_influxdb.py) (`--help`) |
 | Supplied database evidence and historical proposals (see superseding notice) | [2026-10-13 database assessment](database-assessment-2026-10-13.md) |
+| Planned spiral inspection cell (research/design only, separate scope) | [inspection_cell/README.md](../inspection_cell/README.md) |
+| Temporary Engel pressure → DAQ bench tool (standalone, deletable) | [prototypes/presion_engel/README.md](../prototypes/presion_engel/README.md) |
 | Confirmed limitations, stale comments, concerns to investigate | [review-findings.md](review-findings.md) |
 | Scope and results of this review | [review-log.md](review-log.md) |
 | File inventory with sizes, line counts and exact source hashes | [source_snapshot.json](source_snapshot.json) |

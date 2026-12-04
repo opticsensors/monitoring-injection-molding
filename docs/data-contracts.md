@@ -1,5 +1,33 @@
 # Data contracts and identity
 
+## Futaba temperature filter (2026-11-11)
+
+The EPT-001 amplifier is only valid between **60 and 430 °C** (see
+[datasheet](datasheets/futaba_EPT-001_amplifier_instruction_manual.pdf) p3/p13).
+Outside that range it outputs meaningless values, including 0 V when its
+protection trips. The filter therefore applies only to the cloud write:
+
+- `cycle_metadata.FUTABA_RANGE_C = (60.0, 430.0)`. `finish_capture()` copies it
+  into `capture.config_snapshot.futaba_range_c` as `[60, 430]`. This freezes the
+  policy with each capture, so retries keep their original waveform hash.
+- `signal_peaks` for `*_T_futaba` fields uses only in-range samples. It is
+  **null** if a channel has none; other channels are unchanged.
+- Node-RED (`iot/nodered/nodered_function.js`) rejects any other range value.
+  For captures carrying the key, it **omits** each out-of-range `CH<n>_T_futaba`
+  field from that sample's Influx point. It writes no NaN, null or 0 instead.
+  `t_ms`, `sample_index`, `cycle_num` and other sensors stay. It recomputes peaks
+  the same way and rejects a mismatch.
+- Captures without the key, from older desktops, are written exactly as before.
+  Existing Influx history is not cleaned.
+- **Unchanged:** local raw acquisition, waveform CSV, MQTT `samples` and the
+  desktop live plots all keep the original readings. The History API returns
+  omitted readings as null at their sample position, and comparison plots show
+  gaps.
+- **Deployment:** the server must be updated before desktops record with this
+  version, because the old validator rejects null peaks. Then restart each
+  desktop. It is pending per [TODO.md](../TODO.md) and
+  [SERVER_SETUP.md](../iot/SERVER_SETUP.md). No migration or new column is needed.
+
 ## Correction/exclusion contract (2026-10-27)
 
 Captures add nullable `melt_temperature_c`, a manual setpoint. A separate MQTT v1

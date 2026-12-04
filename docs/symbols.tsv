@@ -25,27 +25,27 @@ config_window.py	DaqConfigWindow._warn	function	537	538
 config_window.py	DaqConfigWindow.accept_config	function	540	638	
 connection_settings.py	read_env_file	function	18	29	
 connection_settings.py	history_settings	function	32	37	
-cycle_metadata.py	optional_number	function	23	34	
-cycle_metadata.py	operator_settings	function	37	51	
-cycle_metadata.py	load_preferences	function	54	59	
-cycle_metadata.py	write_json	function	62	69	Atomic replacement for preferences and explicitly requested exports.
-cycle_metadata.py	identity	function	72	73	
-cycle_metadata.py	new_measurements	function	76	78	
-cycle_metadata.py	edit_measurements	function	81	86	
-cycle_metadata.py	new_review	function	89	91	
-cycle_metadata.py	validate_review	function	94	111	
-cycle_metadata.py	edit_review	function	114	124	
-cycle_metadata.py	effective_settings	function	127	128	
-cycle_metadata.py	review_message	function	131	135	
-cycle_metadata.py	save_pending_edits	function	138	141	Persist edited metadata only, before reporting success to the operator.
-cycle_metadata.py	load_pending_edits	function	144	146	
-cycle_metadata.py	samples_for	function	149	172	
-cycle_metadata.py	finish_capture	function	175	194	
-cycle_metadata.py	capture_message	function	197	200	
-cycle_metadata.py	measurement_message	function	203	207	
-cycle_metadata.py	export_metadata	function	210	212	
-cycle_metadata.py	export_cycle_summary	function	215	243	Write effective settings and measurements; preserve excluded rows with a flag.
-cycle_metadata.py	read_metadata	function	246	283	
+cycle_metadata.py	optional_number	function	24	35	
+cycle_metadata.py	operator_settings	function	38	52	
+cycle_metadata.py	load_preferences	function	55	60	
+cycle_metadata.py	write_json	function	63	70	Atomic replacement for preferences and explicitly requested exports.
+cycle_metadata.py	identity	function	73	74	
+cycle_metadata.py	new_measurements	function	77	79	
+cycle_metadata.py	edit_measurements	function	82	87	
+cycle_metadata.py	new_review	function	90	92	
+cycle_metadata.py	validate_review	function	95	112	
+cycle_metadata.py	edit_review	function	115	125	
+cycle_metadata.py	effective_settings	function	128	129	
+cycle_metadata.py	review_message	function	132	136	
+cycle_metadata.py	save_pending_edits	function	139	142	Persist edited metadata only, before reporting success to the operator.
+cycle_metadata.py	load_pending_edits	function	145	147	
+cycle_metadata.py	samples_for	function	150	173	
+cycle_metadata.py	finish_capture	function	176	201	
+cycle_metadata.py	capture_message	function	204	207	
+cycle_metadata.py	measurement_message	function	210	214	
+cycle_metadata.py	export_metadata	function	217	219	
+cycle_metadata.py	export_cycle_summary	function	222	250	Write effective settings and measurements; preserve excluded rows with a flag.
+cycle_metadata.py	read_metadata	function	253	290	
 cycle_review.py	CycleReview	class	12	153	
 cycle_review.py	CycleReview.__init__	function	13	116	
 cycle_review.py	CycleReview._focus_cycle	function	118	130	
@@ -181,6 +181,37 @@ history_controller.py	HistoryController.plot_history_cycles	function	208	229
 history_controller.py	HistoryController.plot_history_cycles.received	function	220	226	
 history_controller.py	HistoryController._open_comparison	function	231	248	
 history_controller.py	HistoryController.close_workspace_tab	function	250	257	
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	arc_length	function	60	63	Length of one circular arc, in mm.
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	point_at_length	function	66	82	Return x, y, arc radius at an exact distance along the centerline.
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	draw_dimension	function	85	106	Draw the radius line, arrow and label in the arc's own color.
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	draw_spiral_arc	function	109	122	Draw a filled band of exactly SPIRAL_WIDTH_MM around its centerline.
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	draw_end_caps	function	125	134	Round only the two open ends; adjacent arc bands already join tangentially.
+inspection_cell/hardware/mechanical/geometry/spiral_sensors.py	main	function	137	208	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	grid	function	35	37	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	project	function	40	42	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	apply_h	function	45	47	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	stats	function	50	52	
+inspection_cell/hardware/research/calibration_2026-11-04/calibration_sensitivity.py	main	function	55	141	
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	sample	function	19	33	
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	length	function	36	37	
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	cases	function	40	55	
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	measurements	function	58	76	
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	digital_chain	function	79	100	8-neighbour chain of quantized curve; not skeletonization of an image.
+inspection_cell/hardware/research/deep_dive_2026-11-04/geometry_sensitivity.py	main	function	103	187	
+inspection_cell/hardware/research/optics_tradeoffs.py	estimates	function	12	56	
+inspection_cell/hardware/research/spiral_simulator/audit.py	optics	function	22	34	Intrínsecos ideales y pose cenital según la convención de OpenCV.
+inspection_cell/hardware/research/spiral_simulator/audit.py	project	function	37	41	
+inspection_cell/hardware/research/spiral_simulator/audit.py	unproject	function	44	46	
+inspection_cell/hardware/research/spiral_simulator/audit.py	matrix_check	function	49	78	
+inspection_cell/hardware/research/spiral_simulator/audit.py	continuous_lengths	function	81	133	Curva analítica XY nominal; integración de la derivada proyectada.
+inspection_cell/hardware/research/spiral_simulator/audit.py	continuous_lengths.integrand	function	101	124	
+inspection_cell/hardware/research/spiral_simulator/audit.py	run	function	136	198	
+inspection_cell/hardware/research/spiral_simulator/model.py	distort_local	function	26	32	Brown k1; porcentaje radial en esquina. Extensión monótona fuera de 2R.
+inspection_cell/hardware/research/spiral_simulator/model.py	nominal_points	function	35	47	
+inspection_cell/hardware/research/spiral_simulator/model.py	path_length	function	50	51	
+inspection_cell/hardware/research/spiral_simulator/model.py	clip_segment	function	54	71	Liang–Barsky: fracción visible de un segmento en el plano calibrado.
+inspection_cell/hardware/research/spiral_simulator/model.py	simulate	function	74	225	
+inspection_cell/hardware/research/spiral_simulator/model.py	scenarios	function	228	246	
 main.py	load_cycle_id	function	44	49	Last retained cycle number for this installation (0 if none yet).
 main.py	save_cycle_id	function	52	60	Write atomically (tmp + replace) so a power cut cannot truncate the file.
 main.py	MainWindow	class	69	1022	Main window of the GUI:
@@ -402,6 +433,72 @@ plot_view.py	PlotViewMixin._add_tool_plot	function	737	743	addPlot wrapper: ever
 plot_view.py	PlotViewMixin._setup_mold_plots	function	746	829	
 plot_view.py	PlotViewMixin._setup_machine_plots	function	832	939	
 plot_view.py	PlotViewMixin._add_cycle_labels	function	942	953	Initialise the cycle-number readout in the toolbar box.
+prototypes/presion_engel/pruebas_presion.py	num	function	64	69	Número escrito con coma o punto; None si está vacío o no es número.
+prototypes/presion_engel/pruebas_presion.py	fmt	function	72	73	
+prototypes/presion_engel/pruebas_presion.py	borne_label	function	76	77	
+prototypes/presion_engel/pruebas_presion.py	colored	function	80	81	
+prototypes/presion_engel/pruebas_presion.py	DaqReader	class	85	179	Lee el DAQ en segundo plano y emite bloques de voltios (n_scans x 8).
+prototypes/presion_engel/pruebas_presion.py	DaqReader.__init__	function	90	93	
+prototypes/presion_engel/pruebas_presion.py	DaqReader.stop	function	95	96	
+prototypes/presion_engel/pruebas_presion.py	DaqReader.run	function	98	143	
+prototypes/presion_engel/pruebas_presion.py	DaqReader.run.OneShotDaq	class	108	112	
+prototypes/presion_engel/pruebas_presion.py	DaqReader.run.OneShotDaq.discovery	function	109	112	
+prototypes/presion_engel/pruebas_presion.py	DaqReader._close	function	146	153	
+prototypes/presion_engel/pruebas_presion.py	DaqReader._run_simulation	function	155	179	Ciclo de 20 s parecido al real, con el fallo observado en el borne 6.
+prototypes/presion_engel/pruebas_presion.py	Buffer	class	182	198	Últimos BUFFER_S segundos de voltios de los 8 bornes.
+prototypes/presion_engel/pruebas_presion.py	Buffer.__init__	function	185	188	
+prototypes/presion_engel/pruebas_presion.py	Buffer.add	function	190	198	
+prototypes/presion_engel/pruebas_presion.py	LivePanel	class	202	320	Lectura en directo de un borne: voltios, valor convertido, pico y gráfica.
+prototypes/presion_engel/pruebas_presion.py	LivePanel.__init__	function	205	262	
+prototypes/presion_engel/pruebas_presion.py	LivePanel.to_units	function	265	270	
+prototypes/presion_engel/pruebas_presion.py	LivePanel.ch	function	272	273	
+prototypes/presion_engel/pruebas_presion.py	LivePanel.borne	function	275	276	
+prototypes/presion_engel/pruebas_presion.py	LivePanel.reset_peak	function	278	280	
+prototypes/presion_engel/pruebas_presion.py	LivePanel.ingest	function	282	286	
+prototypes/presion_engel/pruebas_presion.py	LivePanel.mean_last	function	288	293	
+prototypes/presion_engel/pruebas_presion.py	LivePanel.refresh	function	295	311	
+prototypes/presion_engel/pruebas_presion.py	LivePanel._on_mouse	function	313	320	
+prototypes/presion_engel/pruebas_presion.py	Page	class	324	414	Una prueba. Guarda lo anotado en window.results[key].
+prototypes/presion_engel/pruebas_presion.py	Page.__init__	function	328	340	
+prototypes/presion_engel/pruebas_presion.py	Page.text	function	342	348	
+prototypes/presion_engel/pruebas_presion.py	Page.panel	function	350	354	
+prototypes/presion_engel/pruebas_presion.py	Page.field	function	356	363	
+prototypes/presion_engel/pruebas_presion.py	Page.capture_button	function	365	377	
+prototypes/presion_engel/pruebas_presion.py	Page.capture_button.grab	function	369	375	
+prototypes/presion_engel/pruebas_presion.py	Page.grid	function	379	403	rows: [(etiqueta, [widget o None, ...])]
+prototypes/presion_engel/pruebas_presion.py	Page.finish	function	405	408	
+prototypes/presion_engel/pruebas_presion.py	Page.evaluate	function	410	411	
+prototypes/presion_engel/pruebas_presion.py	Page.r	function	413	414	
+prototypes/presion_engel/pruebas_presion.py	PrepPage	class	417	436	
+prototypes/presion_engel/pruebas_presion.py	PrepPage.__init__	function	420	436	
+prototypes/presion_engel/pruebas_presion.py	Test1Page	class	439	499	
+prototypes/presion_engel/pruebas_presion.py	Test1Page.__init__	function	442	469	
+prototypes/presion_engel/pruebas_presion.py	Test1Page.evaluate	function	471	499	
+prototypes/presion_engel/pruebas_presion.py	Test2Page	class	502	529	
+prototypes/presion_engel/pruebas_presion.py	Test2Page.__init__	function	505	515	
+prototypes/presion_engel/pruebas_presion.py	Test2Page.evaluate	function	517	529	
+prototypes/presion_engel/pruebas_presion.py	Test3Page	class	532	587	
+prototypes/presion_engel/pruebas_presion.py	Test3Page.__init__	function	535	560	
+prototypes/presion_engel/pruebas_presion.py	Test3Page.evaluate	function	562	587	
+prototypes/presion_engel/pruebas_presion.py	Test3Page.evaluate.ok	function	563	565	
+prototypes/presion_engel/pruebas_presion.py	Test4Page	class	590	630	
+prototypes/presion_engel/pruebas_presion.py	Test4Page.__init__	function	593	608	
+prototypes/presion_engel/pruebas_presion.py	Test4Page.evaluate	function	610	630	
+prototypes/presion_engel/pruebas_presion.py	SummaryPage	class	633	658	
+prototypes/presion_engel/pruebas_presion.py	SummaryPage.__init__	function	636	649	
+prototypes/presion_engel/pruebas_presion.py	SummaryPage.showEvent	function	651	653	
+prototypes/presion_engel/pruebas_presion.py	SummaryPage.save_txt	function	655	658	
+prototypes/presion_engel/pruebas_presion.py	Window	class	662	804	
+prototypes/presion_engel/pruebas_presion.py	Window.__init__	function	663	730	
+prototypes/presion_engel/pruebas_presion.py	Window.toggle_daq	function	733	745	
+prototypes/presion_engel/pruebas_presion.py	Window.on_status	function	747	752	
+prototypes/presion_engel/pruebas_presion.py	Window.on_block	function	754	758	
+prototypes/presion_engel/pruebas_presion.py	Window.refresh	function	760	763	
+prototypes/presion_engel/pruebas_presion.py	Window.set_result	function	766	768	
+prototypes/presion_engel/pruebas_presion.py	Window.save_json	function	770	774	
+prototypes/presion_engel/pruebas_presion.py	Window.summary_text	function	776	796	
+prototypes/presion_engel/pruebas_presion.py	Window.closeEvent	function	798	804	
+prototypes/presion_engel/pruebas_presion.py	main	function	807	812	
 rheology.py	cross_section_mm2	function	39	45	Runner cross-section A = π Rc² [mm²].
 rheology.py	apparent_viscosity	function	48	72	Q, τ, γ̇a and η from the cursor Δt (s) and ΔP (bar).
 scripts/build_legacy_catalog.py	timestamp_ns	function	21	26	
@@ -554,10 +651,10 @@ tests/check_desktop_main.py	Device.config_daq	function	35	36
 tests/check_desktop_main.py	Device.collect_data	function	38	39	
 tests/check_desktop_main.py	Device.close_serial	function	41	42	
 tests/check_desktop_main.py	check	function	45	170	
-tests/check_history_gui.py	check	function	20	235	
+tests/check_history_gui.py	check	function	20	252	
 tests/check_history_gui.py	check.capture_error	function	28	30	
-tests/check_history_gui.py	check.Reader	class	217	220	
-tests/check_history_gui.py	check.Reader.get	function	218	220	
+tests/check_history_gui.py	check.Reader	class	234	237	
+tests/check_history_gui.py	check.Reader.get	function	235	237	
 tests/check_history_loading.py	check	function	19	210	
 tests/check_history_loading.py	check.capture_error	function	23	25	
 tests/check_history_loading.py	check.Reader	class	55	86	
@@ -579,9 +676,10 @@ tests/check_stack.py	wait_for	function	42	52
 tests/check_stack.py	publish	function	55	57	
 tests/check_stack.py	queue_empty	function	60	61	
 tests/check_stack.py	capture	function	64	74	
-tests/check_stack.py	check_grafana_updates	function	77	91	
-tests/check_stack.py	check_history_api	function	93	121	
-tests/check_stack.py	main	function	124	197	
+tests/check_stack.py	check_futaba_filter	function	77	106	
+tests/check_stack.py	check_grafana_updates	function	109	123	
+tests/check_stack.py	check_history_api	function	125	153	
+tests/check_stack.py	main	function	156	230	
 tests/test_acquisition_audit.py	SerialBytes	class	23	33	
 tests/test_acquisition_audit.py	SerialBytes.__init__	function	24	25	
 tests/test_acquisition_audit.py	SerialBytes.in_waiting	function	28	29	
@@ -608,17 +706,19 @@ tests/test_backfill_recovery.py	BackfillRecoveryTests.test_repeat_with_fresh_cat
 tests/test_backfill_recovery.py	BackfillRecoveryTests.test_native_capture_requires_matching_catalog	function	43	52	
 tests/test_backfill_recovery.py	BackfillRecoveryTests.test_resets_and_mixed_formats_are_rejected	function	54	63	
 tests/test_backfill_recovery.py	BackfillRecoveryTests.test_server_export_provenance	function	65	73	
-tests/test_cycle_metadata.py	MetadataTests	class	18	120	
+tests/test_cycle_metadata.py	MetadataTests	class	18	142	
 tests/test_cycle_metadata.py	MetadataTests.setUp	function	19	23	
 tests/test_cycle_metadata.py	MetadataTests.test_exact_times_and_independent_snapshot	function	25	30	
 tests/test_cycle_metadata.py	MetadataTests.test_measurement_edit_clear_and_capture_retry	function	32	41	
 tests/test_cycle_metadata.py	MetadataTests.test_speed_and_peaks_are_capture_metadata_not_waveform_fields	function	43	53	
-tests/test_cycle_metadata.py	MetadataTests.test_reject_invalid_numbers_and_machine_topics	function	55	61	
-tests/test_cycle_metadata.py	MetadataTests.test_reject_duplicate_missing_and_reversed_samples	function	63	66	
-tests/test_cycle_metadata.py	MetadataTests.test_scoped_identity_and_explicit_export	function	68	81	
-tests/test_cycle_metadata.py	MetadataTests.test_legacy_precision_and_sql_literal_safety	function	83	87	
-tests/test_cycle_metadata.py	MetadataTests.test_dashboard_selection_scopes_and_escapes	function	89	103	
-tests/test_cycle_metadata.py	MetadataTests.test_existing_spool_accepts_both_formats_and_deletes_only_on_broker_ack	function	105	120	
+tests/test_cycle_metadata.py	MetadataTests.test_futaba_boundaries_and_other_channels	function	55	68	
+tests/test_cycle_metadata.py	MetadataTests.test_single_valid_futaba_boundary_is_a_peak	function	70	75	
+tests/test_cycle_metadata.py	MetadataTests.test_reject_invalid_numbers_and_machine_topics	function	77	83	
+tests/test_cycle_metadata.py	MetadataTests.test_reject_duplicate_missing_and_reversed_samples	function	85	88	
+tests/test_cycle_metadata.py	MetadataTests.test_scoped_identity_and_explicit_export	function	90	103	
+tests/test_cycle_metadata.py	MetadataTests.test_legacy_precision_and_sql_literal_safety	function	105	109	
+tests/test_cycle_metadata.py	MetadataTests.test_dashboard_selection_scopes_and_escapes	function	111	125	
+tests/test_cycle_metadata.py	MetadataTests.test_existing_spool_accepts_both_formats_and_deletes_only_on_broker_ack	function	127	142	
 tests/test_cycle_review.py	CycleReviewTests	class	14	102	
 tests/test_cycle_review.py	CycleReviewTests.setUp	function	15	19	
 tests/test_cycle_review.py	CycleReviewTests.test_melt_preferences_bounds_and_old_settings	function	21	31	
