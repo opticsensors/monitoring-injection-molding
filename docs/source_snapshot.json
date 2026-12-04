@@ -1,0 +1,1026 @@
+{
+  "format_version": 1,
+  "generated_utc": "2026-10-28T14:27:25.643902+00:00",
+  "note": "Mechanical source snapshot only. Human review dates/scope live in review-log.md.",
+  "application_head": "c0bd1bb6f4059e2a08d531e12d60f57e7d3b8d46",
+  "driver_head": "c5287a87969f0969c609c78e6290ee8ccf34021b",
+  "hash_algorithm": "SHA-256 of exact file bytes (including line endings)",
+  "scope": "Git-visible repository files except private/runtime/docs paths; three explicit sibling driver boundary files. No .env contents.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 17,
+      "sha256": "1d5d71dcc6ccd28ab46a335349ecc74742ca4b81f4fcad212f8d134f70f1f13e"
+    },
+    {
+      "path": ".gitignore",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 475,
+      "sha256": "ed179bc6acd30e86f058c6183a1d7d4fa18563704fce25f9ff28b595925b25ec",
+      "lines": 24
+    },
+    {
+      "path": "CLAUDE.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 24739,
+      "sha256": "45164386b8b53e79d56bcf2f70799b53f952387bf83ea978e2c2ee3380174be1",
+      "lines": 399
+    },
+    {
+      "path": "MACHINE_TEST.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6146,
+      "sha256": "b20b0a0f1f98b0dc1e4d5b73536ff77d8fe3d5fe14fdc491ed0a6ec731f8345f",
+      "lines": 104
+    },
+    {
+      "path": "MainWindow.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 18284,
+      "sha256": "37212b3db420a1bd92805ac24de3abd30a19124f04def1cad16c027148778f15",
+      "lines": 298
+    },
+    {
+      "path": "README.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10884,
+      "sha256": "3fae0f8b8a96271ad9df28394d22205a0dc2a6aa49d214e6b0a3d4426fd36f01",
+      "lines": 183
+    },
+    {
+      "path": "TODO.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 23733,
+      "sha256": "378c4edf7d5d272d7d0b275ac13fb41aa0f87380f3252a3d98da9a92dcd0effa",
+      "lines": 332
+    },
+    {
+      "path": "app_logging.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1808,
+      "sha256": "9ee6e403eb2c4b18da78cf4cf638619b102e433b68143a0528ca0b50ad4c2832",
+      "lines": 46
+    },
+    {
+      "path": "assets/preview/lucide/LICENSE",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+    },
+    {
+      "path": "assets/preview/lucide/SOURCE.txt",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 146,
+      "sha256": "804d8ff57bf29691a51cea42337f9f206fd88a600d2a73b9507f93abb18aa9f5",
+      "lines": 4
+    },
+    {
+      "path": "assets/preview/lucide/ban.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 285,
+      "sha256": "2eba67f86d70bbd5d22e4211d44d7dda86c3397410f714765a12c3cd3ca0ebe3"
+    },
+    {
+      "path": "assets/preview/lucide/chart-no-axes-combined.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 432,
+      "sha256": "2f8a708c357488cfde7428d9b055b9bb4a99c08dc71e9296da03ecc19291c4ab"
+    },
+    {
+      "path": "assets/preview/lucide/check.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 239,
+      "sha256": "7f33acc9a77a61659531044525fc008edebe215bf4dcf1c789c8674ad3277db0"
+    },
+    {
+      "path": "assets/preview/lucide/cloud-upload.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 333,
+      "sha256": "4cb6854172915c18500063301a19787d2facf7cc2d0a429e33dfdc9fb90c7d90"
+    },
+    {
+      "path": "assets/preview/lucide/eye.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 360,
+      "sha256": "5bf90197dd7629cad64a2e48d1186a71559deb6121207d10e3dc5b19ebaffdcf"
+    },
+    {
+      "path": "assets/preview/lucide/house.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 383,
+      "sha256": "28216c479005731ef5e382e7d8627eda2b129b019eb1f3d9de9f5915576d448e"
+    },
+    {
+      "path": "assets/preview/lucide/move.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 371,
+      "sha256": "915074a1292f72d59165339b8b93f8d440c8d55b7116b52fca240b9ded5af74d"
+    },
+    {
+      "path": "assets/preview/lucide/panel-right-close.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 313,
+      "sha256": "48b9f4f84d55f99d6e4b7dc9e31937f687bc6aca223c003d7f3bd8bab6526c0b"
+    },
+    {
+      "path": "assets/preview/lucide/panel-right-open.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 315,
+      "sha256": "7cea098473914c767e3a17561626df816a886de878cc943da79ae95bf726c9f0"
+    },
+    {
+      "path": "assets/preview/lucide/play.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 306,
+      "sha256": "d7c34786135922a92b6896f6c2384ceeb0346afbf6041dc79982011411409833"
+    },
+    {
+      "path": "assets/preview/lucide/refresh-cw.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 392,
+      "sha256": "2e10dd403c85a24f163d59fc6151aa21147fe9402e1305dfc8979208caee8944"
+    },
+    {
+      "path": "assets/preview/lucide/save.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 417,
+      "sha256": "ee9d56a7fec4b20dd6689546d41f68219ea8cbd67f99bd17a1bdaff5be6edb53"
+    },
+    {
+      "path": "assets/preview/lucide/skip-forward.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 333,
+      "sha256": "f6bdc4b8d453332bafcf1366a48d5ece4bd4f15eced97c85c3676bd22c5cadf9"
+    },
+    {
+      "path": "assets/preview/lucide/square.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 261,
+      "sha256": "bd979354f0ab184b95cecf03eedefe40c2dc65830ac6d7e60017b2b25a354acb"
+    },
+    {
+      "path": "assets/preview/lucide/undo-2.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 309,
+      "sha256": "efad2edbbd2be6038cc23fd64df2d012fad5cc6460dfbf227cfa3d990e9e897f"
+    },
+    {
+      "path": "assets/preview/lucide/x.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 260,
+      "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117"
+    },
+    {
+      "path": "assets/preview/lucide/zoom-in.svg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 376,
+      "sha256": "91206ae20013e2c84f2f5d09db5a7200f11698a84fc4e857b06fab2ce7c933f1"
+    },
+    {
+      "path": "config.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3520,
+      "sha256": "964ecdaa5c63c7ea641d503f04aec5ff3d27b841302e68abff5d8c2e4cb17616",
+      "lines": 80
+    },
+    {
+      "path": "config/daq_config_defaults.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1140,
+      "sha256": "0f2632b6f7ac0f8e9c452cc7275e65c12f4aa5fb7c49335500c81961981b2147",
+      "lines": 28
+    },
+    {
+      "path": "config_window.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 31952,
+      "sha256": "8682ea443bf2ee21ed9c6e9ac276d0fe6421580e9a379bd4f27d63ff593b7fe1",
+      "lines": 638
+    },
+    {
+      "path": "connection_settings.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1441,
+      "sha256": "3beb451ed364c01f31dde0c5df3bc4032b593ee2b41440abe887ada83dd63e3d",
+      "lines": 37
+    },
+    {
+      "path": "cycle_metadata.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 14389,
+      "sha256": "3594c7b064cdbb0baf85c1a398011e6922408098e4f83ca46407c1af9d61da2f",
+      "lines": 283
+    },
+    {
+      "path": "cycle_review.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7850,
+      "sha256": "dc37bb9f4be5503ba929da1550aeb7504ff96275a839f5e7ce5b1605f01b10da",
+      "lines": 153
+    },
+    {
+      "path": "desktop_controller.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9752,
+      "sha256": "85cfc09d0af7fba5690a2e851ba60cc4ebddcf3592f63f6815bbb5138d99a96a",
+      "lines": 219
+    },
+    {
+      "path": "desktop_widgets.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 37546,
+      "sha256": "00a329171d57bc3e9229ad6aaf7672b3f5ba9853172d75c85226548c0381618b",
+      "lines": 764
+    },
+    {
+      "path": "edit_controller.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7073,
+      "sha256": "2ab47f77e393787014a02c87ce6356cc82327503bacb893cf3d8ef012860daea",
+      "lines": 133
+    },
+    {
+      "path": "figures/Final result.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3595247,
+      "sha256": "62e181434d795441de201621b30e5c3b2d412cdfcb319b9c3a2b1cd8fd164389"
+    },
+    {
+      "path": "figures/Futaba calibration.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2062065,
+      "sha256": "e3e994759ba58934e4ce540427d2d2147a2e74d229044253ae85c4b5d0b1cb2c"
+    },
+    {
+      "path": "figures/Futaba inputs.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2479131,
+      "sha256": "6c01151a50402ede9a861e9b9b1f7269543956c405c827e95f05b82ebe962d3a"
+    },
+    {
+      "path": "figures/Futaba preamplifiers installation 2.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2267929,
+      "sha256": "3bcdb3cd03bc5d2de28eb7d79ab5cfdd86780ee4302db1e1ece12b8b778af996"
+    },
+    {
+      "path": "figures/Futaba preamplifiers installation.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2764857,
+      "sha256": "2906c405e527a7b7f838bb3cbb82f042164958e9d8ad1d48bc1dcda78ba70912"
+    },
+    {
+      "path": "figures/Kistler inputs.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2141093,
+      "sha256": "956f5052714b5a52aef681694468cfe27ea74949f2d9c3993949f87fc700f652"
+    },
+    {
+      "path": "figures/Mold pressure outputs.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2233341,
+      "sha256": "717ce1a2247b42a142cabef409ed7e85385ad003113b514bc67ca9014a7c7703"
+    },
+    {
+      "path": "figures/circuit3.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 714382,
+      "sha256": "c7ebb7b734b9e7f122f95d0927d3740faeecbdebd52bef7b7fda103a949e294f"
+    },
+    {
+      "path": "figures/circuit5.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 189938,
+      "sha256": "fca05d4619ea38d41b781b6411b8ff8e4fe38be18bde3e0439b0b79bd6da94a6"
+    },
+    {
+      "path": "figures/futaba ir.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 200527,
+      "sha256": "09bed6dfa7db5d39dc06593d9e944a212c048ba66fcb1a3bc7939e44c4da4cfb"
+    },
+    {
+      "path": "figures/hardware.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1177611,
+      "sha256": "9bbbd9241395152db2a167becc9111eea4a86e613b551bb672206f6c85a08210"
+    },
+    {
+      "path": "figures/inductive.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 15415,
+      "sha256": "63cce70bb60c7795fe0ad8d11133c0bffdafdd5a34ec7d1a2bf993ed410df950"
+    },
+    {
+      "path": "figures/integration.jpg",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 199592,
+      "sha256": "7a0425641972144d26b0a2c18063f28aa3afa5f34111b105c3341cb025502027"
+    },
+    {
+      "path": "figures/kistler temp.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 160976,
+      "sha256": "757eab08a4bb61dc790afc32ff13735bb5406766bcbb852fcd525b54bc0b10db"
+    },
+    {
+      "path": "figures/monitoring.gif",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2478240,
+      "sha256": "054dc009a0256794a40127d688a3a0072bff8fc4346e3014860170ca0b985b5f"
+    },
+    {
+      "path": "figures/pressure.png",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 154765,
+      "sha256": "0006d791ca06e53ca6fbd451b887eea3c9ae2dc93cd3d901729f531e4e80b228"
+    },
+    {
+      "path": "graphswidget.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 435,
+      "sha256": "aae722bf0c8f51368fc9a2df8c86c404f57381aa69a35eee74b91cdd1daf9d1d",
+      "lines": 15
+    },
+    {
+      "path": "gui_preview.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 14171,
+      "sha256": "99718f25d1ed58dbd6cea400512825e0f06674929f15b664e9925af77c6f98e9",
+      "lines": 306
+    },
+    {
+      "path": "history_client.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5812,
+      "sha256": "b08b67d750122a984a0300950c2547ebfd4cb241bd15cbd322eacb87916e15fe",
+      "lines": 106
+    },
+    {
+      "path": "history_controller.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 13208,
+      "sha256": "60f18fdd2a9090ad1dded167b0766f67d9d54f04321d500f526aa8f32c7af80d",
+      "lines": 257
+    },
+    {
+      "path": "iot/SERVER_SETUP.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10161,
+      "sha256": "c4fa712718caf7ba12d670a25119231678eaffd145abb1d2cac7ee5a9ad17c3d",
+      "lines": 171
+    },
+    {
+      "path": "iot/deploy.sh",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 254,
+      "sha256": "7f0b7e23512afcc0413bae2210a8a5a85751cede7979ebf41658a7b2bfd6de37"
+    },
+    {
+      "path": "iot/grafana_dashboard.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 34618,
+      "sha256": "3d32fc0c6bf617f845d0d5b9bad2d64633f865909155892cbd141ae0429a88c5",
+      "lines": 1340
+    },
+    {
+      "path": "iot/maintenance/MANUAL_SETUP.md",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 19324,
+      "sha256": "17ab474d9a9a17a009011fe2e0237343707e93a3235c7d05eab52fffdff11a9e",
+      "lines": 387
+    },
+    {
+      "path": "iot/nodered/capture_queue.cjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9183,
+      "sha256": "44c6d9b92bd1ee094bfbc404e0a74972afe5b142091d95cd265268db96fc13ae"
+    },
+    {
+      "path": "iot/nodered/history_api.cjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 11480,
+      "sha256": "7ea37add08e4752693e28c934c40b4f0c3690b8b9f0470518d60c34f2bfb88f8"
+    },
+    {
+      "path": "iot/nodered/nodered_claim.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 167,
+      "sha256": "a5d5fcd9660ea71f950d970b42e1bb55a334a67805438470e9aafa01c0cf90d8",
+      "lines": 6
+    },
+    {
+      "path": "iot/nodered/nodered_enqueue.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 389,
+      "sha256": "78b42ac62c0700b6e0aa70c38b43371b1c4500325bdc69548cea943938812885",
+      "lines": 9
+    },
+    {
+      "path": "iot/nodered/nodered_function.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7408,
+      "sha256": "f63fce80d8cf1295ca0a37851d2cb4b443cc2de1b52e93c9d20f4b1fb0cb56e4",
+      "lines": 113
+    },
+    {
+      "path": "iot/nodered/nodered_history.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 600,
+      "sha256": "745db977f911f2eb4e411bb55958608c7e6191b6b86b6623603705f01eae4cd6",
+      "lines": 14
+    },
+    {
+      "path": "iot/nodered/nodered_prepare_write.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 700,
+      "sha256": "e6bbfe2aa7172658bc9e8edba008aebc488b7d571e2595561115644fca09acbc",
+      "lines": 17
+    },
+    {
+      "path": "iot/nodered/nodered_queue_complete.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 646,
+      "sha256": "1bf3200baa3ae263c0ddb8938b8658975c5e0fd1a2dae8446a59343945b594bf",
+      "lines": 15
+    },
+    {
+      "path": "iot/nodered/nodered_queue_error.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 645,
+      "sha256": "6afdd06f2feb7214908906d99df2759cb1d7c61e72243cc6e55a6a4355fb84b1",
+      "lines": 11
+    },
+    {
+      "path": "iot/nodered/nodered_store_complete.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 970,
+      "sha256": "351279b426f213a2b84c52946507e57e8ea545dc8cfc23e484714cd09b2ba98c",
+      "lines": 22
+    },
+    {
+      "path": "iot/nodered_flows.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 21278,
+      "sha256": "c757cafa23a084132e83a6d9a190263fe8e463582dc959bb256b74ab848cec1c",
+      "lines": 466
+    },
+    {
+      "path": "iot/postgres/001_cycle_metadata.sql",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10216,
+      "sha256": "93458bb79791dd4a48d6b2402d221a644b1d9c8af2ae0837022729b735b139f5"
+    },
+    {
+      "path": "iot/postgres/002_ingestion_recovery.sql",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 11196,
+      "sha256": "33971b165ade80d021ada6d5852106b5a72e09d8cf3bba042a94d5165966557a"
+    },
+    {
+      "path": "iot/postgres/003_history_reader.sql",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 760,
+      "sha256": "64ace00864612c2e56d7d272a8b14bfafa44bb5592530f68a9d09458f7c7435e"
+    },
+    {
+      "path": "iot/postgres/004_cycle_review.sql",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7110,
+      "sha256": "484e40f449d64fe48c94eb8eb97739ca0f17310357025ce40fd707034c7ac1b5"
+    },
+    {
+      "path": "iot/postgres/005_machine_correction.sql",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6025,
+      "sha256": "86b64f1d27a0034cd35f32dabc3184ad994dcc97cb0b9f8aec016f6f84eb68a6"
+    },
+    {
+      "path": "iot/postgres/export_metadata.sql",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 796,
+      "sha256": "d76053582d4e6b1f741471261abe271f9e5badc971bed9a4e7565b56b13b14d8"
+    },
+    {
+      "path": "iot/validation/Dockerfile",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 205,
+      "sha256": "2a54719935b3c90056a0701e3691afbbd31ed5ac405cc2449e965ee76af8031c"
+    },
+    {
+      "path": "iot/validation/compose.yaml",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2929,
+      "sha256": "3bf2401d8c9171b9a6958d33769f9e55671c15319c2b73b6c86bcbd350fabea1"
+    },
+    {
+      "path": "iot/validation/dashboards.yaml",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 124,
+      "sha256": "6f7d7aa5f8195fcf0d943938ae741b96bc4235cc646ced961b28a3f315bd616f"
+    },
+    {
+      "path": "iot/validation/history-access.json",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 188,
+      "sha256": "cde9320f857f53771897ff323b7a5459c6c2badb09dff62882349cdd1899dccf",
+      "lines": 9
+    },
+    {
+      "path": "iot/validation/mosquitto.conf",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 274,
+      "sha256": "651c179ac046ee1e3acc758b6e03237ee209c971659adc7020c60151d8aacd90"
+    },
+    {
+      "path": "iot/validation/settings.js",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 372,
+      "sha256": "23d3e6f3c2df65e4f5119148299ce412704f7f18e5b98855f593b752ae4563df",
+      "lines": 10
+    },
+    {
+      "path": "iot/validation/test-roles.sql",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 179,
+      "sha256": "6d7db4c126fb274bf2bb0b31da8e52126c6a24b33a9bffe2b091e0b52e9897c0"
+    },
+    {
+      "path": "main.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 88819,
+      "sha256": "442ba42318552123452d0e6f3c204705cd7dbfcd9300ed30e09530ff53a7cde2",
+      "lines": 1773
+    },
+    {
+      "path": "metadata_controller.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 21087,
+      "sha256": "b57e72de57699d465c924fd9cee44bcf1a126daad16efa7a0b0a7597dd60af97",
+      "lines": 397
+    },
+    {
+      "path": "metadata_widgets.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 22424,
+      "sha256": "f05b925d3ad6fbdc786e76eaff4d10d7c379a0b446292baca83c6949b8ae585e",
+      "lines": 442
+    },
+    {
+      "path": "mqtt_publisher.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 15026,
+      "sha256": "d606a806d7bcc6863d3b5af7c3b222e86cc34945c6b9391c89a635a1dd649393",
+      "lines": 354
+    },
+    {
+      "path": "plot_icons.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10007,
+      "sha256": "d28f72a28da1cc1f8166fc325f1fe67b1ea81ff5fe2b74f39eedf54d71944801",
+      "lines": 263
+    },
+    {
+      "path": "plot_tools.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4171,
+      "sha256": "481e3a831cdb3dabc27fb8a4ca44f03f4cb27f90d7d14e04190dfe43b86c3aac",
+      "lines": 99
+    },
+    {
+      "path": "plot_view.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 43212,
+      "sha256": "b54912e87602f9c09f53c6fd8c3137b1f1e47bd8a6dac988cca658e8d0a95973",
+      "lines": 955
+    },
+    {
+      "path": "requirements.txt",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 324,
+      "sha256": "c4c0cd2440eab91631c535382bbb7be4d1921d55ff07bda8ee9fcd165e653b26",
+      "lines": 15
+    },
+    {
+      "path": "rheology.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2948,
+      "sha256": "8709a8da57d31be290bef20f09d214ce4995e7ad9aedc638681feee07a292ee5",
+      "lines": 72
+    },
+    {
+      "path": "run.bat",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 109,
+      "sha256": "5207a7ab3664b7d983a3e7b3b6959aaf3a9409a739745623b08c3d56ee57950e",
+      "lines": 4
+    },
+    {
+      "path": "scripts/apply_server_migrations.sh",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2068,
+      "sha256": "15d8ed4aabdb1daf83b44962ce7fc384052c5b170045fd71caaa4f43f596b914"
+    },
+    {
+      "path": "scripts/backup_server_metadata.sh",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 980,
+      "sha256": "2add60e4cc2d9e17edb48473ee925f0c49292ddd259e4ae2fcd8b6b41900732d"
+    },
+    {
+      "path": "scripts/build_legacy_catalog.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5791,
+      "sha256": "bfb4f2b58599dc52bf5d174a4e0d8dcc7e4f87208f59369d75c53216021edb79",
+      "lines": 111
+    },
+    {
+      "path": "scripts/check_server_ingestion.sh",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 739,
+      "sha256": "4fdb39301e23edf78bed1d57066585e0b53fdc6225ba15e2e43cebdf5431d09e"
+    },
+    {
+      "path": "scripts/daq_diagnose.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7738,
+      "sha256": "e444ea62d15f18390389d0a1b549c17312e6eae7efc116285a9164b3fb5ab261",
+      "lines": 186
+    },
+    {
+      "path": "scripts/dashboard_metadata.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 1849,
+      "sha256": "5a9e093855a42dab8e7ebd8f922f31415c16673365ec8e34a9da4a6fe0d673d7",
+      "lines": 32
+    },
+    {
+      "path": "scripts/debug_trigger.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10809,
+      "sha256": "b976b3047b1bce6badd63da7df5363d6ca9a7504890bb749c78004bed2f32a4c",
+      "lines": 270
+    },
+    {
+      "path": "scripts/deploy.ps1",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2643,
+      "sha256": "651e84399fa2e2b72380eb7b16a482101c566851f8963a6beb0542bb0f51ba4d"
+    },
+    {
+      "path": "scripts/deploy_server.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 48141,
+      "sha256": "40162cf2a6a29423b47779fb685532c996e9a11cdd9424254253cd36b1ba938f",
+      "lines": 829
+    },
+    {
+      "path": "scripts/diagnose_influxdb.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 43248,
+      "sha256": "eb23146915de83a9098ff436b16e18f0b74c6f72567181997dcc53f06d9d322a",
+      "lines": 733
+    },
+    {
+      "path": "scripts/generate_grafana_dashboard.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 11093,
+      "sha256": "6397663fccaaf0a8a9d3952312ab69f4c1548f56eb901bf0add4753414480670",
+      "lines": 253
+    },
+    {
+      "path": "scripts/generate_nodered_flow.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5317,
+      "sha256": "4157779f3018a65b7cde198c5095adcd0f7221b3501627cc0389ec9077230118",
+      "lines": 87
+    },
+    {
+      "path": "scripts/plot_csv_raw.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4762,
+      "sha256": "fcf0fa24436c6b449a95912fd5e28c7fae3a1f934287a67d46ad56c6d0b8721e",
+      "lines": 144
+    },
+    {
+      "path": "scripts/prepare_stack_test.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 2898,
+      "sha256": "0694ce78cddffaf06b7457599b52f184c5573eda0ffecd0996eae4f20f4a1bb6",
+      "lines": 51
+    },
+    {
+      "path": "scripts/preview_gui.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 477,
+      "sha256": "993c2217433f40653de8e009e7ed90c695c2b709f0064d04dd174f20175daa22",
+      "lines": 18
+    },
+    {
+      "path": "scripts/preview_layouts.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 4848,
+      "sha256": "9c9459640ef79f80af9357f849d73987074422b0da44fc196b8cbd7801b72b69",
+      "lines": 128
+    },
+    {
+      "path": "scripts/test_hardware.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3746,
+      "sha256": "959075f106485da2ccff2324d8f7d6e506e679417909ae5214da2188fcff02bb",
+      "lines": 104
+    },
+    {
+      "path": "scripts/validate_acquisition.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10123,
+      "sha256": "77e0a7f423b8ea11dc788869b18fe8bda6cb70b4a8a98cb520516bcfbbceeada",
+      "lines": 223
+    },
+    {
+      "path": "sensor_types.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6461,
+      "sha256": "170af045a905777a6b527eceff2f6a760cd5ad2614530dc6d70261f820ac3009",
+      "lines": 126
+    },
+    {
+      "path": "tests/check_cycle_edits.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9516,
+      "sha256": "21fc5776b44a7f05fdf21e9656ce8bd5fb01c7a59db8ae209a8f81fc2d932756",
+      "lines": 181
+    },
+    {
+      "path": "tests/check_cycle_review.mjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6065,
+      "sha256": "a102f7e97d4c950783e8a0fec4d1184c9a4de72e78d91bcc86f25f027554e2b9"
+    },
+    {
+      "path": "tests/check_daq_connection.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5419,
+      "sha256": "15975385ec52833a9d4e7b06ceaf0c86de36db195db404b175e905cabfca1049",
+      "lines": 106
+    },
+    {
+      "path": "tests/check_desktop_main.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 8988,
+      "sha256": "de108815612f96a0357f52fca8f4cd350362cc813d82a4a31c18e6ada02cb535",
+      "lines": 174
+    },
+    {
+      "path": "tests/check_history_api.mjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5068,
+      "sha256": "f23af816244ede2ca86af27b1386dde52a5f7ccbc7367fbfe31e6ffa3c64edd6"
+    },
+    {
+      "path": "tests/check_history_gui.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 12754,
+      "sha256": "ef4d421c25eef52178ba312357b998e53052ae5ba6e96417fdab04e8126ef395",
+      "lines": 239
+    },
+    {
+      "path": "tests/check_history_loading.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 9500,
+      "sha256": "4144b573a5181c1d670f8541d66f5d136c1bf954799e581cf4efefbfdda4516c",
+      "lines": 214
+    },
+    {
+      "path": "tests/check_ingestion.mjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 14611,
+      "sha256": "e97ce7a73ac188dee65f1a2947ce495853fab1088dbfc0c11d5acef578e239be"
+    },
+    {
+      "path": "tests/check_layout_previews.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 18934,
+      "sha256": "2ca7bc2399e51809fd3fe5818caa9e092470ace4adc63b8b53708f84476e9851",
+      "lines": 334
+    },
+    {
+      "path": "tests/check_metadata_gui.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 13100,
+      "sha256": "f42807441c1f2646deea1fdbfe6dc40d54aad5dea30e24beaf6fb348d3484613",
+      "lines": 238
+    },
+    {
+      "path": "tests/check_recovery.mjs",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7064,
+      "sha256": "1f1c4f038529c4378b01f050fb1a253f02cce112b5be176dcf0a50d90f0e0839"
+    },
+    {
+      "path": "tests/check_stack.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 10986,
+      "sha256": "e5a19aec92676942a5b94c81b7b705502c7523c88e5e7b658fb22c36f7c1819a",
+      "lines": 201
+    },
+    {
+      "path": "tests/test_acquisition_audit.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 7181,
+      "sha256": "12e014eceed8930a8b4def6838033c95727edcf50153e20c8dda9b85741c399c",
+      "lines": 153
+    },
+    {
+      "path": "tests/test_backfill_recovery.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 3078,
+      "sha256": "631cb5f264b5698e94853307f30f2a8d6e72f12cccd873940ef84640187dea17",
+      "lines": 73
+    },
+    {
+      "path": "tests/test_cycle_metadata.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6238,
+      "sha256": "9eb4346d00c1145b28555c14640f8c2e4e38822c169e47d0fbb4ec6ce592e8a4",
+      "lines": 124
+    },
+    {
+      "path": "tests/test_cycle_review.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 5732,
+      "sha256": "bf08daca6a65cba7602b842198dd9a328170383cdf1dc33586a66d9476ca2f1a",
+      "lines": 106
+    },
+    {
+      "path": "tests/test_deployment.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 42138,
+      "sha256": "2eaf72955c65eca3f4f4e9b2b7e587fbf842f52c83f27be9392c2d7a4db47628",
+      "lines": 705
+    },
+    {
+      "path": "tests/test_deployment_upload.py",
+      "scope": "repository",
+      "exists": true,
+      "bytes": 6156,
+      "sha256": "2029c51eed10539132dd6a26dcaa5288e53fa377e4acfc451af0c7ec3a370541",
+      "lines": 122
+    },
+    {
+      "path": "../daq_connectivity/daq_connectivity/__init__.py",
+      "scope": "external_boundary",
+      "exists": true,
+      "bytes": 56,
+      "sha256": "7161ad8f69ed981c8428923a84b5b93a63e917536638a69d3e492595b4e62ed3",
+      "lines": 3
+    },
+    {
+      "path": "../daq_connectivity/daq_connectivity/daq_serial.py",
+      "scope": "external_boundary",
+      "exists": true,
+      "bytes": 17356,
+      "sha256": "48c038dd7e2c68cf1e8f686283f7cd9fe1871b0efefc10f1560fc797b2054c8d",
+      "lines": 403
+    },
+    {
+      "path": "../daq_connectivity/pyproject.toml",
+      "scope": "external_boundary",
+      "exists": true,
+      "bytes": 822,
+      "sha256": "e7df18b7704833e655f6b9db58346a831fa9b05c2fbfd7b531c3f50190eb2245",
+      "lines": 33
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+file	symbol	kind	start_line	end_line	summary
+MainWindow.py	Ui_MainWindow	class	11	298	
+MainWindow.py	Ui_MainWindow.setupUi	function	12	266	
+MainWindow.py	Ui_MainWindow.retranslateUi	function	268	298	
+app_logging.py	setup_logging	function	18	46	Configure the root logger once: rotating file + console + excepthook.
+app_logging.py	setup_logging._log_uncaught	function	37	43	
+config.py	fixed_voltage_ranges	function	17	19	This application's physical-unit calibration requires +/-10 V inputs.
+config.py	load_config_defaults	function	22	76	Load configuration defaults from JSON file.
+config_window.py	DaqConfigWindow	class	20	638	
+config_window.py	DaqConfigWindow.__init__	function	39	64	
+config_window.py	DaqConfigWindow._combo	function	68	73	Build a QComboBox from (label, userData) pairs.
+config_window.py	DaqConfigWindow._select_data	function	76	79	
+config_window.py	DaqConfigWindow._normalize_type	function	81	84	
+config_window.py	DaqConfigWindow._combo_of_types	function	86	96	Sensor-type dropdown over `codes`, with per-item and live tooltips.
+config_window.py	DaqConfigWindow._make_type_combo	function	98	105	Per-channel dropdown for the analog table: measurement types only.
+config_window.py	DaqConfigWindow._make_digital_combo	function	107	109	Per-input dropdown for the digital table: 'none' or 'trigger'.
+config_window.py	DaqConfigWindow._style_table_headers	function	111	116	Make the active cell's row/column header render BOLD (no blue fill),
+config_window.py	DaqConfigWindow.setupUi	function	119	145	
+config_window.py	DaqConfigWindow._build_daq_tab	function	147	238	
+config_window.py	DaqConfigWindow._build_display_tab	function	240	349	
+config_window.py	DaqConfigWindow._refresh_plot_var_lists	function	351	385	Rebuild the Mold/Machine variable checklists from the DAQ tab's types.
+config_window.py	DaqConfigWindow._build_conversion_tab	function	387	467	
+config_window.py	DaqConfigWindow.loadDefaults	function	470	534	
+config_window.py	DaqConfigWindow._warn	function	537	538	
+config_window.py	DaqConfigWindow.accept_config	function	540	638	
+connection_settings.py	read_env_file	function	18	29	
+connection_settings.py	history_settings	function	32	37	
+cycle_metadata.py	optional_number	function	23	34	
+cycle_metadata.py	operator_settings	function	37	51	
+cycle_metadata.py	load_preferences	function	54	59	
+cycle_metadata.py	write_json	function	62	69	Atomic replacement for preferences and explicitly requested exports.
+cycle_metadata.py	identity	function	72	73	
+cycle_metadata.py	new_measurements	function	76	78	
+cycle_metadata.py	edit_measurements	function	81	86	
+cycle_metadata.py	new_review	function	89	91	
+cycle_metadata.py	validate_review	function	94	111	
+cycle_metadata.py	edit_review	function	114	124	
+cycle_metadata.py	effective_settings	function	127	128	
+cycle_metadata.py	review_message	function	131	135	
+cycle_metadata.py	save_pending_edits	function	138	141	Persist edited metadata only, before reporting success to the operator.
+cycle_metadata.py	load_pending_edits	function	144	146	
+cycle_metadata.py	samples_for	function	149	172	
+cycle_metadata.py	finish_capture	function	175	194	
+cycle_metadata.py	capture_message	function	197	200	
+cycle_metadata.py	measurement_message	function	203	207	
+cycle_metadata.py	export_metadata	function	210	212	
+cycle_metadata.py	export_cycle_summary	function	215	243	Write effective settings and measurements; preserve excluded rows with a flag.
+cycle_metadata.py	read_metadata	function	246	283	
+cycle_review.py	CycleReview	class	12	153	
+cycle_review.py	CycleReview.__init__	function	13	116	
+cycle_review.py	CycleReview._focus_cycle	function	118	130	
+cycle_review.py	CycleReview._update_review_visibility	function	132	137	
+cycle_review.py	CycleReview._on_hide_ghosts_toggled	function	139	142	
+cycle_review.py	CycleReview._viscosity_tooltip	function	144	147	
+cycle_review.py	CycleReview.showEvent	function	149	153	
+desktop_controller.py	DesktopController	class	11	219	
+desktop_controller.py	DesktopController.initialize_desktop_state	function	14	36	
+desktop_controller.py	DesktopController.install_desktop_layout	function	38	46	
+desktop_controller.py	DesktopController.desktop_busy	function	48	49	
+desktop_controller.py	DesktopController.refresh_desktop_controls	function	51	57	
+desktop_controller.py	DesktopController._stage_configuration	function	59	62	
+desktop_controller.py	DesktopController.apply_staged_configuration	function	64	67	
+desktop_controller.py	DesktopController.load_next_history	function	69	73	
+desktop_controller.py	DesktopController._receive_history_page	function	75	77	
+desktop_controller.py	DesktopController.edit_history_cell	function	79	90	
+desktop_controller.py	DesktopController.select_comparison_part	function	92	95	
+desktop_controller.py	DesktopController.part_drafts_path	function	97	98	
+desktop_controller.py	DesktopController._write_part_drafts	function	100	105	
+desktop_controller.py	DesktopController.part_measurements	function	107	110	
+desktop_controller.py	DesktopController.save_part_measurements	function	112	131	
+desktop_controller.py	DesktopController.follow_current_part	function	133	149	
+desktop_controller.py	DesktopController.resume_part_follow	function	151	153	
+desktop_controller.py	DesktopController.capture_started	function	155	165	
+desktop_controller.py	DesktopController.discard_part_draft	function	167	190	
+desktop_controller.py	DesktopController.capture_finished	function	192	209	
+desktop_controller.py	DesktopController.refresh_measurements	function	211	214	
+desktop_controller.py	DesktopController.save_session_export	function	216	219	
+desktop_widgets.py	configure_application	function	14	22	Keep native metrics and DPI rendering consistent in every launcher.
+desktop_widgets.py	action_icon	function	68	69	
+desktop_widgets.py	label	function	72	77	
+desktop_widgets.py	group	function	80	84	
+desktop_widgets.py	icon_button	function	87	96	
+desktop_widgets.py	AutoSavePartEditor	class	99	173	Autosave to a fixed cycle identity; never move an active text edit.
+desktop_widgets.py	AutoSavePartEditor.__init__	function	102	113	
+desktop_widgets.py	AutoSavePartEditor._edited	function	115	117	
+desktop_widgets.py	AutoSavePartEditor.editing	function	119	120	
+desktop_widgets.py	AutoSavePartEditor._finished	function	122	124	
+desktop_widgets.py	AutoSavePartEditor.can_leave	function	126	127	
+desktop_widgets.py	AutoSavePartEditor.set_entry	function	129	145	
+desktop_widgets.py	AutoSavePartEditor.apply	function	147	173	
+desktop_widgets.py	EditableHistoryPanel	class	176	336	
+desktop_widgets.py	EditableHistoryPanel.__init__	function	181	238	
+desktop_widgets.py	EditableHistoryPanel._update_actions	function	240	244	
+desktop_widgets.py	EditableHistoryPanel._checked	function	246	248	
+desktop_widgets.py	EditableHistoryPanel._cell_changed	function	250	256	
+desktop_widgets.py	EditableHistoryPanel._commit_cells	function	258	265	
+desktop_widgets.py	EditableHistoryPanel.flush_edits	function	267	273	
+desktop_widgets.py	EditableHistoryPanel._run_after_edit	function	275	277	
+desktop_widgets.py	EditableHistoryPanel._after_editor	function	279	281	
+desktop_widgets.py	EditableHistoryPanel.refresh	function	283	336	
+desktop_widgets.py	InspectorLayout	class	339	764	
+desktop_widgets.py	InspectorLayout.__init__	function	340	448	
+desktop_widgets.py	InspectorLayout._workspace_page	function	450	455	
+desktop_widgets.py	InspectorLayout._toolbar	function	457	498	
+desktop_widgets.py	InspectorLayout._setup_page	function	500	573	
+desktop_widgets.py	InspectorLayout._fit_configuration_tables	function	575	601	
+desktop_widgets.py	InspectorLayout._toggle_connection	function	603	607	
+desktop_widgets.py	InspectorLayout.refresh_device_control	function	609	614	
+desktop_widgets.py	InspectorLayout.reset_configuration	function	616	619	
+desktop_widgets.py	InspectorLayout._expand_forms	function	621	635	
+desktop_widgets.py	InspectorLayout._menus	function	637	649	
+desktop_widgets.py	InspectorLayout._detail_columns	function	651	653	
+desktop_widgets.py	InspectorLayout._sync_tabs	function	655	672	
+desktop_widgets.py	InspectorLayout.navigate	function	674	679	
+desktop_widgets.py	InspectorLayout._tab_changed	function	681	706	
+desktop_widgets.py	InspectorLayout._workspace_changed	function	708	713	
+desktop_widgets.py	InspectorLayout.close_tab	function	715	720	
+desktop_widgets.py	InspectorLayout._sidebar_visibility	function	722	731	
+desktop_widgets.py	InspectorLayout._select_part	function	733	738	
+desktop_widgets.py	InspectorLayout.refresh_selection	function	740	756	
+desktop_widgets.py	InspectorLayout.refresh_configuration	function	758	761	
+desktop_widgets.py	InspectorLayout.refresh_summary	function	763	764	
+edit_controller.py	EditController	class	9	133	
+edit_controller.py	EditController.restore_pending_edits	function	10	20	
+edit_controller.py	EditController.commit_metadata_edits	function	22	37	Write the whole proposal batch before changing any visible value.
+edit_controller.py	EditController.edit_history_settings	function	39	44	
+edit_controller.py	EditController.update_reviews	function	46	76	
+edit_controller.py	EditController.send_pending_edits	function	78	113	
+edit_controller.py	EditController.sync_metadata	function	115	133	
+graphswidget.py	GraphsWidget	class	5	15	
+graphswidget.py	GraphsWidget.__init__	function	7	15	
+gui_preview.py	PreviewWindow	class	18	306	Exercise the real UI with synthetic scans; never open a device or socket.
+gui_preview.py	PreviewWindow.__init__	function	23	63	
+gui_preview.py	PreviewWindow._seed_older_history	function	65	84	Older records exist only on the demo server until History loads them.
+gui_preview.py	PreviewWindow.demo_message	function	86	87	
+gui_preview.py	PreviewWindow._start_demo_session	function	89	98	
+gui_preview.py	PreviewWindow._signals	function	100	110	
+gui_preview.py	PreviewWindow._begin_demo_cycle	function	112	122	
+gui_preview.py	PreviewWindow._finish_demo_cycle	function	124	141	
+gui_preview.py	PreviewWindow.advance_demo	function	143	156	
+gui_preview.py	PreviewWindow._update_demo_controls	function	158	176	
+gui_preview.py	PreviewWindow.start_monitoring	function	178	195	
+gui_preview.py	PreviewWindow.next_Session	function	197	201	
+gui_preview.py	PreviewWindow.stopReading	function	203	209	
+gui_preview.py	PreviewWindow.stop_message	function	211	212	
+gui_preview.py	PreviewWindow.configure	function	214	215	
+gui_preview.py	PreviewWindow._stage_configuration	function	217	220	
+gui_preview.py	PreviewWindow.find_device	function	222	225	
+gui_preview.py	PreviewWindow.rem_devs	function	227	230	
+gui_preview.py	PreviewWindow._ensure_mqtt_publisher	function	232	233	
+gui_preview.py	PreviewWindow._client	function	235	236	
+gui_preview.py	PreviewWindow.get	function	238	249	
+gui_preview.py	PreviewWindow.send_pending_edits	function	251	268	
+gui_preview.py	PreviewWindow.send_Session_to_cloud	function	270	284	
+gui_preview.py	PreviewWindow.save_Session	function	286	293	
+gui_preview.py	PreviewWindow.closeEvent	function	295	306	
+history_client.py	HistoryClient	class	10	42	
+history_client.py	HistoryClient.__init__	function	11	15	
+history_client.py	HistoryClient.get	function	17	42	
+history_client.py	HistoryClient.get.NoRedirect	class	24	26	
+history_client.py	HistoryClient.get.NoRedirect.redirect_request	function	25	26	
+history_client.py	HistoryJob	class	45	106	
+history_client.py	HistoryJob.__init__	function	50	55	
+history_client.py	HistoryJob.run	function	57	106	
+history_controller.py	HistoryController	class	12	257	
+history_controller.py	HistoryController.initialize_browser	function	13	22	
+history_controller.py	HistoryController.remember_waveform	function	24	45	
+history_controller.py	HistoryController.set_connection_status	function	47	61	
+history_controller.py	HistoryController._client	function	63	70	
+history_controller.py	HistoryController._start_history_job	function	72	110	
+history_controller.py	HistoryController._start_history_job.received	function	87	89	
+history_controller.py	HistoryController._start_history_job.failed	function	90	93	
+history_controller.py	HistoryController._start_history_job.finish	function	96	106	
+history_controller.py	HistoryController.load_server_history	function	112	113	
+history_controller.py	HistoryController.load_more_server_history	function	115	117	
+history_controller.py	HistoryController._load_history_page	function	119	130	
+history_controller.py	HistoryController._receive_history_page	function	132	138	
+history_controller.py	HistoryController.merge_server_history	function	140	198	
+history_controller.py	HistoryController.select_latest_part	function	200	206	
+history_controller.py	HistoryController.plot_history_cycles	function	208	229	
+history_controller.py	HistoryController.plot_history_cycles.received	function	220	226	
+history_controller.py	HistoryController._open_comparison	function	231	248	
+history_controller.py	HistoryController.close_workspace_tab	function	250	257	
+main.py	load_cycle_id	function	44	49	Last retained cycle number for this installation (0 if none yet).
+main.py	save_cycle_id	function	52	60	Write atomically (tmp + replace) so a power cut cannot truncate the file.
+main.py	MainWindow	class	69	1022	Main window of the GUI:
+main.py	MainWindow.__init__	function	83	254	
+main.py	MainWindow.raw_to_volts	function	257	259	Convert a raw ADC count to the 0-10 V scale.
+main.py	MainWindow.convert_voltage_to_units	function	261	295	Convert raw ADC counts to physical units per channel type.
+main.py	MainWindow.trigger_input	function	297	302	Name of the digital input carrying the main relay contact, or None.
+main.py	MainWindow.trigger_bit_index	function	304	313	Bit position of the trigger inside the digital scan word.
+main.py	MainWindow.read_trigger_high	function	315	333	Return True/False (cycle active / idle) for the trigger, or None if there is none.
+main.py	MainWindow.record_trigger_transition	function	335	340	Record a LOW/HIGH edge for the arrow display (works for any trigger source).
+main.py	MainWindow.check_trigger_initial_state	function	342	365	Return False if the trigger is already active before starting.
+main.py	MainWindow.check_i_channel_initial_state	function	368	369	
+main.py	MainWindow.closeEvent	function	371	403	Action for when exitButton is clicked.
+main.py	MainWindow._shutdown_daq	function	405	428	Stop the monitoring threads, then send stop to the DAQ device and close
+main.py	MainWindow.save_Session	function	430	440	Manual waveform CSV, cycle-summary CSV and full metadata JSON export.
+main.py	MainWindow.stopReading	function	442	461	To emit the signal to stop reading and enable/disable the buttons accordingly.
+main.py	MainWindow.stop_message	function	463	467	Write the stop message in the message box.
+main.py	MainWindow.end_message	function	469	473	Write the end message in the message box.
+main.py	MainWindow.rem_devs	function	475	502	Release the worker before its serial handle or signal connections.
+main.py	MainWindow.next_Session	function	504	509	
+main.py	MainWindow.start_monitoring	function	511	591	Start monitoring:
+main.py	MainWindow.onCycleWaiting	function	594	600	Handle waiting for first cycle signal.
+main.py	MainWindow.onCycleStarted	function	602	610	Handle cycle started signal.
+main.py	MainWindow.onCycleEnded	function	612	628	Handle cycle ended: persist the counter, store data, draw the ghost.
+main.py	MainWindow.onCycleDiscarded	function	630	639	A trigger blip shorter than min_cycle_s was dropped (number is reused).
+main.py	MainWindow.receiveXYData	function	642	674	Receive DAQ collected data after monitoring stops (converted + raw).
+main.py	MainWindow._ensure_mqtt_publisher	function	677	705	Start the background MQTT publisher (once) when cloud upload is on.
+main.py	MainWindow._saved_indices	function	707	716	Indices into daq_channels that are written to the CSV / sent to the cloud.
+main.py	MainWindow._saved_values	function	718	720	Pick the saved/published subset out of one full row of channel values.
+main.py	MainWindow._channel_field_names	function	722	736	Per-channel column/payload keys, e.g. CH2_P_kistler.
+main.py	MainWindow._publish_records	function	738	741	Publish the frozen capture; base_epoch remains a compatibility argument.
+main.py	MainWindow.send_Session_to_cloud	function	743	788	Manually push the whole finished session to the cloud in one shot.
+main.py	MainWindow.find_device	function	793	808	What to do when findDeviceButton is clicked:
+main.py	MainWindow.daqThStart	function	810	831	Start a parallel thread to handle DAQ communication.
+main.py	MainWindow.HandleReadErrorSig	function	833	853	Handle DAQ read errors
+main.py	MainWindow.HandleDaqConnectSig	function	855	876	Handle DAQ connection status
+main.py	MainWindow.configure	function	878	879	
+main.py	MainWindow.cnfg_Sig_Received	function	881	940	Store DAQ configuration values from the config window (dict payload).
+main.py	MainWindow._run_mqtt_selftest	function	943	957	Fire the one-time cloud (MQTT) connectivity self-test, but only when
+main.py	MainWindow._on_mqtt_selftest_progress	function	959	964	One step of the cloud self-test: colour it like the DAQ status lines.
+main.py	MainWindow._on_mqtt_selftest_done	function	966	978	Final verdict of the cloud self-test.
+main.py	MainWindow.config_message	function	980	1022	Display configuration summary in the message box.
+main.py	MqttSelfTestThread	class	1027	1050	Runs the one-time cloud (MQTT) connectivity self-test off the GUI thread so
+main.py	MqttSelfTestThread.__init__	function	1036	1038	
+main.py	MqttSelfTestThread.run	function	1040	1050	
+main.py	DaqNotFoundError	class	1055	1056	A Connect attempt found no DATAQ USB device.
+main.py	DaqDevice	class	1059	1070	Use the shared driver's configuration with single-attempt discovery.
+main.py	DaqDevice.discovery	function	1067	1070	
+main.py	DaqThread	class	1073	1336	
+main.py	DaqThread.__init__	function	1078	1097	
+main.py	DaqThread.set_configuration	function	1099	1117	Update the scan description only after the previous read loop stops.
+main.py	DaqThread.ConnectDaq	function	1119	1160	Connect to DAQ device with improved error handling
+main.py	DaqThread.rearmDaq	function	1162	1196	Re-arm the DAQ for another session WITHOUT tearing down the serial
+main.py	DaqThread.run	function	1198	1265	
+main.py	DaqThread.stop_Thread	function	1268	1269	
+main.py	DaqThread.disconnectDaq	function	1272	1288	
+main.py	DaqThread.stopSignalRec	function	1291	1293	
+main.py	DaqThread.startSignalRec	function	1296	1301	
+main.py	DaqThread.Timer	function	1303	1305	
+main.py	DaqThread.Read_and_Process_DaqData	function	1307	1336	Read data from DAQ device with better error handling
+main.py	GraphThread	class	1341	1759	
+main.py	GraphThread.__init__	function	1353	1411	
+main.py	GraphThread.readQueue	function	1414	1415	
+main.py	GraphThread.stop_Thread	function	1418	1419	
+main.py	GraphThread.run	function	1421	1630	
+main.py	GraphThread.update_graph_data_only	function	1632	1698	Update internal data arrays without triggering plot update.
+main.py	GraphThread.update_graph_data_cycle_mode	function	1700	1759	Update internal data arrays for cycle mode.
+metadata_controller.py	MetadataController	class	23	397	
+metadata_controller.py	MetadataController.initialize_metadata	function	24	108	
+metadata_controller.py	MetadataController.initialize_metadata.workspace_changed	function	54	57	
+metadata_controller.py	MetadataController.initialize_metadata.toggle_parameters	function	88	93	
+metadata_controller.py	MetadataController.active_plot_view	function	110	114	
+metadata_controller.py	MetadataController.route_plot_tool	function	116	125	
+metadata_controller.py	MetadataController.sync_plot_toolbar	function	127	153	One stationary toolbar; inactive plots never overwrite its state.
+metadata_controller.py	MetadataController.active_configuration	function	155	165	
+metadata_controller.py	MetadataController.refresh_run_snapshot	function	167	177	
+metadata_controller.py	MetadataController.apply_run_settings	function	179	193	
+metadata_controller.py	MetadataController.prepare_run_setup	function	195	200	
+metadata_controller.py	MetadataController.begin_metadata_session	function	202	212	
+metadata_controller.py	MetadataController.start_acquisition_clock	function	214	224	Anchor wall time and DAQ elapsed time together, after UI/plot setup.
+metadata_controller.py	MetadataController.capture_started	function	226	227	
+metadata_controller.py	MetadataController.capture_finished	function	229	260	
+metadata_controller.py	MetadataController.publish_capture	function	262	273	
+metadata_controller.py	MetadataController.toggle_history	function	275	279	
+metadata_controller.py	MetadataController.show_measurements	function	281	283	
+metadata_controller.py	MetadataController.refresh_measurements	function	285	291	
+metadata_controller.py	MetadataController.update_measurements	function	293	316	
+metadata_controller.py	MetadataController.send_measurements	function	318	319	
+metadata_controller.py	MetadataController.export_measurements	function	321	327	
+metadata_controller.py	MetadataController.import_measurements	function	329	364	
+metadata_controller.py	MetadataController.save_session_export	function	366	397	Save waveform/cycle CSVs and the full metadata snapshot as a file set.
+metadata_widgets.py	compact_form	function	14	21	
+metadata_widgets.py	add_field	function	24	28	
+metadata_widgets.py	value_text	function	31	34	
+metadata_widgets.py	input_box	function	37	45	
+metadata_widgets.py	RunSetup	class	48	94	
+metadata_widgets.py	RunSetup.__init__	function	49	72	
+metadata_widgets.py	RunSetup.values	function	74	77	
+metadata_widgets.py	RunSetup.set_locked	function	79	82	
+metadata_widgets.py	RunSetup.set_values	function	84	94	
+metadata_widgets.py	PartEditor	class	97	172	
+metadata_widgets.py	PartEditor.__init__	function	98	123	
+metadata_widgets.py	PartEditor._edited	function	125	127	
+metadata_widgets.py	PartEditor.can_leave	function	129	141	
+metadata_widgets.py	PartEditor.set_entry	function	143	163	
+metadata_widgets.py	PartEditor.apply	function	165	172	
+metadata_widgets.py	SettingsCorrectionDialog	class	175	213	Checked fields are applied to every selected cycle; blank explicitly clears.
+metadata_widgets.py	SettingsCorrectionDialog.__init__	function	177	199	
+metadata_widgets.py	SettingsCorrectionDialog.changes	function	201	204	
+metadata_widgets.py	SettingsCorrectionDialog.accept	function	206	213	
+metadata_widgets.py	peak_text	function	216	222	
+metadata_widgets.py	HistoryPanel	class	225	438	
+metadata_widgets.py	HistoryPanel.__init__	function	226	306	
+metadata_widgets.py	HistoryPanel.set_status	function	308	310	
+metadata_widgets.py	HistoryPanel.selected_key	function	312	314	
+metadata_widgets.py	HistoryPanel.selected_cycles	function	316	318	
+metadata_widgets.py	HistoryPanel.action_keys	function	320	322	
+metadata_widgets.py	HistoryPanel._excluded_changed	function	324	327	
+metadata_widgets.py	HistoryPanel._update_actions	function	329	335	
+metadata_widgets.py	HistoryPanel.select_key	function	337	341	
+metadata_widgets.py	HistoryPanel._selected	function	343	349	
+metadata_widgets.py	HistoryPanel._checked	function	351	360	
+metadata_widgets.py	HistoryPanel.refresh	function	362	438	
+mqtt_publisher.py	data_topic	function	45	47	Topic a machine's cycle batches are published to: '<machine_id>/sensors'.
+mqtt_publisher.py	status_topic	function	50	52	Health-check topic for a machine: '<machine_id>/status'. Never carries data.
+mqtt_publisher.py	load_settings	function	55	74	Read broker settings from the shared commissioning .env file.
+mqtt_publisher.py	check_connectivity	function	77	178	One-shot cloud self-test, run once at startup after the config is applied.
+mqtt_publisher.py	check_connectivity._p	function	93	95	
+mqtt_publisher.py	check_connectivity._on_connect	function	121	123	
+mqtt_publisher.py	MqttPublisher	class	181	354	Background MQTT publisher with disk spill-over for offline periods.
+mqtt_publisher.py	MqttPublisher.__init__	function	191	218	
+mqtt_publisher.py	MqttPublisher._on_connect	function	221	227	
+mqtt_publisher.py	MqttPublisher._on_disconnect	function	229	231	
+mqtt_publisher.py	MqttPublisher.start	function	234	240	Connect asynchronously and start the worker thread. Non-blocking.
+mqtt_publisher.py	MqttPublisher.stop	function	242	252	Shut down; flush=False retains queued work without initiating more sends.
+mqtt_publisher.py	MqttPublisher.publish_records	function	255	258	Queue a legacy record list or a v1 message. Retry/ACK behavior is unchanged.
+mqtt_publisher.py	MqttPublisher._run	function	261	286	
+mqtt_publisher.py	MqttPublisher._describe	function	290	293	
+mqtt_publisher.py	MqttPublisher._publish	function	295	318	Returns True only if the broker has acknowledged the message.
+mqtt_publisher.py	MqttPublisher._spill_to_disk	function	320	328	Persist a batch we couldn't publish so it survives restarts.
+mqtt_publisher.py	MqttPublisher._drain_pending	function	330	354	Try to publish batches saved to disk from previous failures.
+plot_icons.py	_canvas	function	23	29	A transparent square pixmap plus an antialiased painter over it.
+plot_icons.py	_pen	function	32	39	Set a rounded black stroke whose width scales with the canvas size.
+plot_icons.py	_finish	function	42	44	
+plot_icons.py	_arrow_head	function	47	52	Draw a filled triangular arrowhead at ``tip`` pointing along (dirx, diry).
+plot_icons.py	home_icon	function	55	71	A simple house outline (matplotlib 'home' / reset view).
+plot_icons.py	zoom_icon	function	74	88	A magnifier with a '+' inside (matplotlib 'zoom to rectangle').
+plot_icons.py	pan_icon	function	91	105	Crossed four-way arrows (matplotlib 'pan/zoom' move tool).
+plot_icons.py	cloud_icon	function	108	124	A simple cloud outline in black edges (send the session to the cloud/MQTT).
+plot_icons.py	save_icon	function	127	147	A monochrome floppy-disk (save), black line art to match the cloud icon.
+plot_icons.py	history_icon	function	150	168	A clock with a return arrow, for cycle history.
+plot_icons.py	apply_icon	function	171	181	A compact check mark, using the toolbar's monochrome strokes.
+plot_icons.py	sidebar_icon	function	184	194	Window outline with a right-hand pane, matching desktop layout controls.
+plot_icons.py	refresh_icon	function	197	209	Circular reload arrow for fetching/updating history.
+plot_icons.py	curves_icon	function	212	226	Axes and two traces for opening selected cycles in a plot.
+plot_icons.py	eye_icon	function	229	245	An open eye (toggles visibility of the faint past-cycle ghost curves).
+plot_icons.py	measure_icon	function	248	263	Two vertical cursor lines with a horizontal measuring arrow between them.
+plot_tools.py	ToolViewBox	class	25	78	Main ViewBox of a plot: modal (pan/zoom/cursor) mouse interaction only.
+plot_tools.py	ToolViewBox.__init__	function	28	37	
+plot_tools.py	ToolViewBox.cancel_active_gesture	function	39	44	Hide a half-drawn zoom rectangle (tool cancelled mid-drag).
+plot_tools.py	ToolViewBox._map_y_to_buddies	function	46	57	Apply this view's fractional Y-range change to the buddy viewboxes.
+plot_tools.py	ToolViewBox.wheelEvent	function	59	60	
+plot_tools.py	ToolViewBox.mouseDragEvent	function	62	70	
+plot_tools.py	ToolViewBox.mouseClickEvent	function	72	78	
+plot_tools.py	PassThroughViewBox	class	81	99	ViewBox backing a secondary (side) Y axis: ignores the mouse entirely.
+plot_tools.py	PassThroughViewBox.__init__	function	88	90	
+plot_tools.py	PassThroughViewBox.wheelEvent	function	92	93	
+plot_tools.py	PassThroughViewBox.mouseDragEvent	function	95	96	
+plot_tools.py	PassThroughViewBox.mouseClickEvent	function	98	99	
+plot_view.py	PlotViewMixin	class	12	953	
+plot_view.py	PlotViewMixin._notify_plot_toolbar	function	13	16	
+plot_view.py	PlotViewMixin.get_channel_color	function	20	41	Colour for a channel based on its sensor category.
+plot_view.py	PlotViewMixin.get_channel_label	function	44	51	Legend label for a channel, e.g. 'CH2 - P_kistler'.
+plot_view.py	PlotViewMixin.get_y_label	function	54	61	Y-axis label for a channel, e.g. 'Screw position [mm]'.
+plot_view.py	PlotViewMixin._indices_of_category	function	64	66	
+plot_view.py	PlotViewMixin._plot_indices_of_category	function	69	73	Like _indices_of_category, but only channels ticked for plotting.
+plot_view.py	PlotViewMixin._has_trigger_display	function	76	80	True if a trigger exists worth drawing arrows for.
+plot_view.py	PlotViewMixin._grid_dims	function	83	88	
+plot_view.py	PlotViewMixin._add_side_viewbox	function	91	118	Attach an extra Y-axis (ViewBox linked to axisitem) sharing main_plot's X.
+plot_view.py	PlotViewMixin._add_side_viewbox._sync	function	105	107	
+plot_view.py	PlotViewMixin._add_placeholder	function	121	122	
+plot_view.py	PlotViewMixin._add_arrow_items	function	125	138	Create trigger arrow (vertical line + head) items on a plot.
+plot_view.py	PlotViewMixin.ploter	function	141	159	Push new data to every channel's line item. Each item already lives on the
+plot_view.py	PlotViewMixin._set_all_x_range	function	162	166	
+plot_view.py	PlotViewMixin._update_all_x_ranges	function	169	179	
+plot_view.py	PlotViewMixin.updateArrows	function	182	188	Draw trigger transition arrows on both the mold and machine tabs.
+plot_view.py	PlotViewMixin._draw_arrows_on_plot	function	191	219	
+plot_view.py	PlotViewMixin._set_plot_live	function	222	251	Enter/leave the live (auto-following) plot state.
+plot_view.py	PlotViewMixin._on_tool_toggled	function	254	262	Keep Zoom/Pan/Cursors mutually exclusive within this plot view.
+plot_view.py	PlotViewMixin._on_hide_ghosts_toggled	function	265	271	Eye toggle: show/hide every faint past-cycle ghost curve at once.
+plot_view.py	PlotViewMixin.resetPlotView	function	274	281	Home: restore the ranges the live auto-scaling last applied.
+plot_view.py	PlotViewMixin._snapshot_default_ranges	function	284	288	Record the initial axis ranges as the Home/default view.
+plot_view.py	PlotViewMixin._cursor_subplots	function	291	299	Subplots the time cursors live on: the Mold-sensors tab only.
+plot_view.py	PlotViewMixin._on_cursor_click	function	302	316	Place/move a time cursor: left -> t1, right -> t2, middle -> clear.
+plot_view.py	PlotViewMixin._place_cursor	function	319	342	Create the key's line on every Mold-tab subplot (first use) or move it.
+plot_view.py	PlotViewMixin._move_cursor_lines	function	345	353	
+plot_view.py	PlotViewMixin._on_cursor_dragged	function	356	359	One line was dragged: mirror its position to the other subplots.
+plot_view.py	PlotViewMixin._clear_cursor_lines	function	362	369	
+plot_view.py	PlotViewMixin._set_cursor_lines_shown	function	372	383	Show/hide the t1-t2 lines and refresh the readout to match.
+plot_view.py	PlotViewMixin._cursor_x	function	386	388	
+plot_view.py	PlotViewMixin._update_cursor_readout	function	391	419	Refresh the Δt / ΔP / η labels from the cursor lines and on-screen curves.
+plot_view.py	PlotViewMixin._viscosity_tooltip	function	422	434	Full breakdown behind the η reading: Q, τ, γ̇a and the geometry used.
+plot_view.py	PlotViewMixin._session_cycle	function	437	452	Session-relative cycle number: 1 for the first cycle of this session.
+plot_view.py	PlotViewMixin._cycle_label	function	455	460	'3 (#1487)' - session-relative number first, global cycle_id after it.
+plot_view.py	PlotViewMixin._set_cycle_readout	function	463	477	Show the cycle number in the toolbar readout box.
+plot_view.py	PlotViewMixin._coord_tag	function	480	482	Short axis tag for the coordinate readout (T / P / pos / vel).
+plot_view.py	PlotViewMixin._add_coord_readout	function	485	500	Register a matplotlib-style x/y readout at the bottom-right of a plot.
+plot_view.py	PlotViewMixin._hide_coord_readouts	function	503	509	Hide the x/y readouts of one tab, or of both when `which` is None.
+plot_view.py	PlotViewMixin._update_coord_readouts	function	512	540	Refresh the x/y readout under the cursor for one tab (mold/machine).
+plot_view.py	PlotViewMixin._pressure_drop_at	function	543	569	|Pmax - Pmin| between the plotted cavity-pressure curves at time t.
+plot_view.py	PlotViewMixin.createGhostPlots	function	572	591	Semi-transparent copy of a completed cycle, added to each channel's axis.
+plot_view.py	PlotViewMixin.updateXAxisRange	function	594	597	Update X-axis range on both tabs (used during waiting mode in cycle mode).
+plot_view.py	PlotViewMixin.updateYAxisRanges	function	600	608	Update every configured Y-axis from its channels' historical min/max.
+plot_view.py	PlotViewMixin.reset_Data_n_Plot_Vars	function	611	678	Reset data storage and tear down all plot items/viewboxes on both tabs.
+plot_view.py	PlotViewMixin._relayout_canvas	function	681	703	Force a GraphicsLayoutWidget to recompute its item geometry.
+plot_view.py	PlotViewMixin._resync_side_axes	function	706	719	Re-pin every extra Y-axis viewbox to its main plot's current geometry.
+plot_view.py	PlotViewMixin.SubplotSetup	function	722	734	Build the Mold and Machine plot tabs for the current configuration.
+plot_view.py	PlotViewMixin._add_tool_plot	function	737	743	addPlot wrapper: every user-facing plot gets a ToolViewBox and no
+plot_view.py	PlotViewMixin._setup_mold_plots	function	746	829	
+plot_view.py	PlotViewMixin._setup_machine_plots	function	832	939	
+plot_view.py	PlotViewMixin._add_cycle_labels	function	942	953	Initialise the cycle-number readout in the toolbar box.
+rheology.py	cross_section_mm2	function	39	45	Runner cross-section A = π Rc² [mm²].
+rheology.py	apparent_viscosity	function	48	72	Q, τ, γ̇a and η from the cursor Δt (s) and ΔP (bar).
+scripts/build_legacy_catalog.py	timestamp_ns	function	21	26	
+scripts/build_legacy_catalog.py	read_cycles	function	29	80	Reconcile a diagnostic with a server metadata export before importing.
+scripts/build_legacy_catalog.py	build_sql	function	83	90	
+scripts/build_legacy_catalog.py	main	function	93	107	
+scripts/daq_diagnose.py	looks_digital	function	44	46	High-byte-only value >= 0x1000: idle analog noise cannot produce this.
+scripts/daq_diagnose.py	ScanStats	class	49	126	Parses the raw byte stream scan-by-scan and accumulates diagnostics.
+scripts/daq_diagnose.py	ScanStats.__init__	function	52	68	
+scripts/daq_diagnose.py	ScanStats.feed	function	70	76	
+scripts/daq_diagnose.py	ScanStats._scan	function	78	111	
+scripts/daq_diagnose.py	ScanStats.report	function	113	126	
+scripts/daq_diagnose.py	run_variant	function	129	151	
+scripts/daq_diagnose.py	main	function	154	182	
+scripts/dashboard_metadata.py	selection_sql	function	6	16	
+scripts/dashboard_metadata.py	variables	function	19	32	
+scripts/debug_trigger.py	BitStats	class	50	110	Edge/duration bookkeeping for one digital input, updated on every scan.
+scripts/debug_trigger.py	BitStats.__init__	function	53	64	
+scripts/debug_trigger.py	BitStats.update	function	66	88	
+scripts/debug_trigger.py	BitStats.edges	function	91	92	
+scripts/debug_trigger.py	BitStats.totals	function	94	103	(t_high, t_low) including the state currently in progress.
+scripts/debug_trigger.py	BitStats.verdict	function	105	110	
+scripts/debug_trigger.py	fmt_ms	function	113	114	
+scripts/debug_trigger.py	main	function	117	266	
+scripts/deploy_server.py	DeployError	class	87	88	
+scripts/deploy_server.py	APIError	class	91	100	
+scripts/deploy_server.py	APIError.__init__	function	92	100	
+scripts/deploy_server.py	APIConnectionError	class	103	104	The HTTP exchange failed; a write may already have reached the service.
+scripts/deploy_server.py	NoRedirect	class	107	109	
+scripts/deploy_server.py	NoRedirect.redirect_request	function	108	109	
+scripts/deploy_server.py	API	class	112	164	
+scripts/deploy_server.py	API.__init__	function	113	122	
+scripts/deploy_server.py	API.request	function	124	141	
+scripts/deploy_server.py	API.read	function	143	164	Retry read-only requests while a restarting service becomes available.
+scripts/deploy_server.py	run	function	167	179	Secrets travel through stdin, never shell commands or exception messages.
+scripts/deploy_server.py	sql	function	182	184	
+scripts/deploy_server.py	load_json	function	187	188	
+scripts/deploy_server.py	save_private	function	191	206	
+scripts/deploy_server.py	merge_flows	function	209	255	Replace only the known application tab; retain shared config and credentials.
+scripts/deploy_server.py	mapped_dashboard	function	258	279	
+scripts/deploy_server.py	mapped_dashboard.visit	function	260	271	
+scripts/deploy_server.py	configure_postgres_datasource	function	282	308	Fetch the single-resource revision immediately before updating Grafana.
+scripts/deploy_server.py	Installer	class	311	792	
+scripts/deploy_server.py	Installer.__init__	function	312	320	
+scripts/deploy_server.py	Installer.step	function	322	324	
+scripts/deploy_server.py	Installer.preflight	function	326	420	
+scripts/deploy_server.py	Installer.mount	function	422	427	
+scripts/deploy_server.py	Installer.validate_stack	function	429	487	
+scripts/deploy_server.py	Installer.influx_count	function	489	498	
+scripts/deploy_server.py	Installer.backups	function	500	529	
+scripts/deploy_server.py	Installer.credentials	function	531	563	
+scripts/deploy_server.py	Installer.migrate	function	565	576	
+scripts/deploy_server.py	Installer.history	function	578	597	
+scripts/deploy_server.py	Installer.write_container	function	599	609	
+scripts/deploy_server.py	Installer.history_runtime_plan	function	611	636	
+scripts/deploy_server.py	Installer.wait_node_red	function	638	639	
+scripts/deploy_server.py	Installer.node_red	function	641	693	
+scripts/deploy_server.py	Installer.grafana	function	695	705	
+scripts/deploy_server.py	Installer.verify_history	function	707	713	
+scripts/deploy_server.py	Installer.verify	function	715	737	
+scripts/deploy_server.py	Installer.maintenance	function	739	769	
+scripts/deploy_server.py	Installer.execute	function	771	792	
+scripts/deploy_server.py	main	function	795	825	
+scripts/diagnose_influxdb.py	utc_now	function	51	52	
+scripts/diagnose_influxdb.py	utc_ns	function	55	59	
+scripts/diagnose_influxdb.py	ident	function	62	64	Quote an InfluxQL identifier; no user-supplied query fragments are used.
+scripts/diagnose_influxdb.py	finite_number	function	67	70	
+scripts/diagnose_influxdb.py	cycle_key	function	73	82	
+scripts/diagnose_influxdb.py	write_json	function	85	86	
+scripts/diagnose_influxdb.py	progress	function	89	90	
+scripts/diagnose_influxdb.py	Stats	class	93	132	Streaming numeric moments plus a fixed-size percentile reservoir.
+scripts/diagnose_influxdb.py	Stats.__init__	function	95	101	
+scripts/diagnose_influxdb.py	Stats.add	function	103	116	
+scripts/diagnose_influxdb.py	Stats.result	function	118	132	
+scripts/diagnose_influxdb.py	ColumnStats	class	135	162	
+scripts/diagnose_influxdb.py	ColumnStats.__init__	function	136	140	
+scripts/diagnose_influxdb.py	ColumnStats.add	function	142	156	
+scripts/diagnose_influxdb.py	ColumnStats.result	function	158	162	
+scripts/diagnose_influxdb.py	response_rows	function	165	199	Fail on errors even if a CLI returns exit code zero; accept chunk markers.
+scripts/diagnose_influxdb.py	DockerInflux	class	202	304	
+scripts/diagnose_influxdb.py	DockerInflux.__init__	function	203	205	
+scripts/diagnose_influxdb.py	DockerInflux.query	function	207	272	Stream one JSON document per CLI chunk; no shell interpolation.
+scripts/diagnose_influxdb.py	DockerInflux.query.expire	function	226	228	
+scripts/diagnose_influxdb.py	DockerInflux.rows	function	274	276	
+scripts/diagnose_influxdb.py	DockerInflux.metadata	function	278	279	
+scripts/diagnose_influxdb.py	DockerInflux.optional_command	function	281	288	
+scripts/diagnose_influxdb.py	DockerInflux.infrastructure	function	290	304	
+scripts/diagnose_influxdb.py	projection	function	307	315	Explicit aliases disambiguate a legacy cycle_id tag from a same-name field.
+scripts/diagnose_influxdb.py	Analysis	class	318	574	
+scripts/diagnose_influxdb.py	Analysis.__init__	function	319	333	
+scripts/diagnose_influxdb.py	Analysis.flush	function	335	338	
+scripts/diagnose_influxdb.py	Analysis.scan	function	340	436	
+scripts/diagnose_influxdb.py	Analysis.cycle_report	function	438	520	
+scripts/diagnose_influxdb.py	Analysis.table_report	function	522	527	
+scripts/diagnose_influxdb.py	Analysis.finish	function	529	574	
+scripts/diagnose_influxdb.py	summary	function	591	628	
+scripts/diagnose_influxdb.py	fmt	function	631	632	
+scripts/diagnose_influxdb.py	collect	function	635	683	
+scripts/diagnose_influxdb.py	parse_args	function	686	703	
+scripts/diagnose_influxdb.py	main	function	706	729	
+scripts/generate_grafana_dashboard.py	find_influx_datasource	function	30	52	Pull the InfluxDB datasource ref out of the existing dashboard.
+scripts/generate_grafana_dashboard.py	find_influx_datasource.walk	function	32	46	
+scripts/generate_grafana_dashboard.py	chart_panel	function	55	141	One 'cycles overlaid' xychart for a single channel.
+scripts/generate_grafana_dashboard.py	export_row	function	144	190	Collapsed row holding the raw-table panel used to export/inspect data.
+scripts/generate_grafana_dashboard.py	main	function	193	249	
+scripts/generate_grafana_dashboard.py	main.is_signal	function	215	216	
+scripts/generate_nodered_flow.py	function	function	11	15	
+scripts/generate_nodered_flow.py	postgres	function	18	21	
+scripts/generate_nodered_flow.py	main	function	24	83	
+scripts/plot_csv_raw.py	pick_csv	function	44	59	
+scripts/prepare_stack_test.py	main	function	8	47	
+scripts/preview_gui.py	main	function	9	14	
+scripts/preview_layouts.py	isolated_preview_state	function	18	38	Keep settings, metadata proposals and connection configuration disposable.
+scripts/preview_layouts.py	wait_history	function	41	47	
+scripts/preview_layouts.py	settle_ui	function	50	54	
+scripts/preview_layouts.py	render_previews	function	57	95	Inspect the native preview at desktop/laptop sizes and actual UI states.
+scripts/preview_layouts.py	main	function	98	124	
+scripts/test_hardware.py	fmt_analog	function	42	47	
+scripts/test_hardware.py	fmt_digital	function	50	54	
+scripts/test_hardware.py	main	function	57	100	
+scripts/validate_acquisition.py	AcquisitionAudit	class	25	132	Bounded counters per session; no waveform copies or I/O during a read.
+scripts/validate_acquisition.py	AcquisitionAudit.__init__	function	28	32	
+scripts/validate_acquisition.py	AcquisitionAudit.observe	function	34	64	
+scripts/validate_acquisition.py	AcquisitionAudit.observe.counted_read	function	40	45	
+scripts/validate_acquisition.py	AcquisitionAudit.record	function	66	103	
+scripts/validate_acquisition.py	AcquisitionAudit.report	function	105	132	
+scripts/validate_acquisition.py	instrument_acquisition	function	136	156	Limit observation to the DAQ worker; retain all original return values.
+scripts/validate_acquisition.py	instrument_acquisition.acquire	function	142	147	
+scripts/validate_acquisition.py	instrument_acquisition.collect	function	149	152	
+scripts/validate_acquisition.py	write_report	function	159	173	Replace a complete report atomically; periodic snapshots survive GUI failure.
+scripts/validate_acquisition.py	main	function	176	219	
+scripts/validate_acquisition.py	main.snapshot	function	195	199	
+sensor_types.py	normalize_trigger_type	function	77	81	Map any legacy trigger type onto the single 'trigger' type ('none' otherwise).
+sensor_types.py	normalize_trigger_mode	function	84	87	Map a stored trigger_mode onto a current one ('None' when unknown).
+sensor_types.py	trigger_is_inverted	function	90	92	True when the cycle runs while the trigger input reads LOW.
+sensor_types.py	digital_bit	function	95	101	Bit position of digital input 'Dn' in the digital scan word, or None.
+sensor_types.py	sensor_category	function	113	114	
+sensor_types.py	sensor_label	function	117	118	
+sensor_types.py	sensor_unit	function	121	122	
+sensor_types.py	sensor_tooltip	function	125	126	
+tests/check_cycle_edits.py	check	function	19	177	
+tests/check_cycle_edits.py	check.ensure	function	65	66	
+tests/check_daq_connection.py	wait_for_result	function	18	23	
+tests/check_daq_connection.py	check	function	26	102	
+tests/check_daq_connection.py	check.configuration_failure	function	73	75	
+tests/check_desktop_main.py	Device	class	19	42	
+tests/check_desktop_main.py	Device.__init__	function	22	29	
+tests/check_desktop_main.py	Device.voltage_range_to_config	function	31	33	
+tests/check_desktop_main.py	Device.config_daq	function	35	36	
+tests/check_desktop_main.py	Device.collect_data	function	38	39	
+tests/check_desktop_main.py	Device.close_serial	function	41	42	
+tests/check_desktop_main.py	check	function	45	170	
+tests/check_history_gui.py	check	function	20	235	
+tests/check_history_gui.py	check.capture_error	function	28	30	
+tests/check_history_gui.py	check.Reader	class	217	220	
+tests/check_history_gui.py	check.Reader.get	function	218	220	
+tests/check_history_loading.py	check	function	19	210	
+tests/check_history_loading.py	check.capture_error	function	23	25	
+tests/check_history_loading.py	check.Reader	class	55	86	
+tests/check_history_loading.py	check.Reader.__init__	function	56	59	
+tests/check_history_loading.py	check.Reader.get	function	61	86	
+tests/check_history_loading.py	check.wait_jobs	function	91	97	
+tests/check_layout_previews.py	check	function	18	330	
+tests/check_layout_previews.py	check.report_error	function	23	25	
+tests/check_layout_previews.py	check.cell	function	64	66	
+tests/check_metadata_gui.py	read_csv	function	22	24	
+tests/check_metadata_gui.py	check_export	function	27	49	
+tests/check_metadata_gui.py	check	function	52	234	
+tests/check_metadata_gui.py	check.record_exception	function	55	57	
+tests/check_metadata_gui.py	check.unexpected_warning	function	60	61	
+tests/check_stack.py	command	function	26	28	
+tests/check_stack.py	sql	function	31	33	
+tests/check_stack.py	influx	function	36	39	
+tests/check_stack.py	wait_for	function	42	52	
+tests/check_stack.py	publish	function	55	57	
+tests/check_stack.py	queue_empty	function	60	61	
+tests/check_stack.py	capture	function	64	74	
+tests/check_stack.py	check_grafana_updates	function	77	91	
+tests/check_stack.py	check_history_api	function	93	121	
+tests/check_stack.py	main	function	124	197	
+tests/test_acquisition_audit.py	SerialBytes	class	23	33	
+tests/test_acquisition_audit.py	SerialBytes.__init__	function	24	25	
+tests/test_acquisition_audit.py	SerialBytes.in_waiting	function	28	29	
+tests/test_acquisition_audit.py	SerialBytes.read	function	31	33	
+tests/test_acquisition_audit.py	AcquisitionAuditTests	class	37	126	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.setUp	function	38	48	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.read	function	50	52	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.stats	function	54	55	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_actual_driver_newest_scan_and_discard_count	function	57	67	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_single_scans_empty_reads_timing_and_session_separation	function	69	83	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_read_exception_preserved_and_serial_method_restored	function	85	94	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_read_exception_preserved_and_serial_method_restored.broken_read	function	87	88	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_partial_read_and_unsupported_flat_batch_require_review	function	96	104	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_only_worker_acquisition_is_observed_and_patches_are_restored	function	106	126	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_only_worker_acquisition_is_observed_and_patches_are_restored.Worker	class	107	109	
+tests/test_acquisition_audit.py	AcquisitionAuditTests.test_only_worker_acquisition_is_observed_and_patches_are_restored.Worker.Read_and_Process_DaqData	function	108	109	
+tests/test_acquisition_audit.py	ReportAndRangeTests	class	129	149	
+tests/test_acquisition_audit.py	ReportAndRangeTests.test_report_is_valid_json_before_acquisition_and_replaces_complete_snapshot	function	130	138	
+tests/test_acquisition_audit.py	ReportAndRangeTests.test_non_ten_volt_config_is_normalized_to_selected_channels_without_rewriting_file	function	140	149	
+tests/test_backfill_recovery.py	BackfillRecoveryTests	class	12	73	
+tests/test_backfill_recovery.py	BackfillRecoveryTests.setUp	function	13	23	
+tests/test_backfill_recovery.py	BackfillRecoveryTests.write	function	25	29	
+tests/test_backfill_recovery.py	BackfillRecoveryTests.test_repeat_with_fresh_catalog_skips_and_validates_bounds	function	31	41	
+tests/test_backfill_recovery.py	BackfillRecoveryTests.test_native_capture_requires_matching_catalog	function	43	52	
+tests/test_backfill_recovery.py	BackfillRecoveryTests.test_resets_and_mixed_formats_are_rejected	function	54	63	
+tests/test_backfill_recovery.py	BackfillRecoveryTests.test_server_export_provenance	function	65	73	
+tests/test_cycle_metadata.py	MetadataTests	class	18	120	
+tests/test_cycle_metadata.py	MetadataTests.setUp	function	19	23	
+tests/test_cycle_metadata.py	MetadataTests.test_exact_times_and_independent_snapshot	function	25	30	
+tests/test_cycle_metadata.py	MetadataTests.test_measurement_edit_clear_and_capture_retry	function	32	41	
+tests/test_cycle_metadata.py	MetadataTests.test_speed_and_peaks_are_capture_metadata_not_waveform_fields	function	43	53	
+tests/test_cycle_metadata.py	MetadataTests.test_reject_invalid_numbers_and_machine_topics	function	55	61	
+tests/test_cycle_metadata.py	MetadataTests.test_reject_duplicate_missing_and_reversed_samples	function	63	66	
+tests/test_cycle_metadata.py	MetadataTests.test_scoped_identity_and_explicit_export	function	68	81	
+tests/test_cycle_metadata.py	MetadataTests.test_legacy_precision_and_sql_literal_safety	function	83	87	
+tests/test_cycle_metadata.py	MetadataTests.test_dashboard_selection_scopes_and_escapes	function	89	103	
+tests/test_cycle_metadata.py	MetadataTests.test_existing_spool_accepts_both_formats_and_deletes_only_on_broker_ack	function	105	120	
+tests/test_cycle_review.py	CycleReviewTests	class	14	102	
+tests/test_cycle_review.py	CycleReviewTests.setUp	function	15	19	
+tests/test_cycle_review.py	CycleReviewTests.test_melt_preferences_bounds_and_old_settings	function	21	31	
+tests/test_cycle_review.py	CycleReviewTests.test_correction_does_not_change_capture_and_clears_explicitly	function	33	44	
+tests/test_cycle_review.py	CycleReviewTests.test_export_retains_excluded_rows_and_effective_values	function	46	56	
+tests/test_cycle_review.py	CycleReviewTests.test_pending_edits_survive_restart_without_waveforms	function	58	69	
+tests/test_cycle_review.py	CycleReviewTests.test_shared_env_and_no_process_user_collision	function	71	82	
+tests/test_cycle_review.py	CycleReviewTests.test_metadata_topics_and_upload_off_shutdown	function	84	102	
+tests/test_deployment.py	DeploymentTests	class	19	636	
+tests/test_deployment.py	DeploymentTests.setUp	function	20	35	
+tests/test_deployment.py	DeploymentTests.test_history_verification_uses_separate_read_key	function	37	45	
+tests/test_deployment.py	DeploymentTests.test_history_runtime_keeps_key_and_uses_reader_credentials	function	47	66	
+tests/test_deployment.py	DeploymentTests.test_history_credentials_are_written_privately_via_stdin	function	68	73	
+tests/test_deployment.py	DeploymentTests.test_flow_update_preserves_other_tabs_broker_identity_and_auth	function	75	93	
+tests/test_deployment.py	DeploymentTests.test_duplicate_subscriber_and_id_collision_are_rejected	function	95	102	
+tests/test_deployment.py	DeploymentTests.test_shared_broker_cannot_be_changed_to_persistent_implicitly	function	104	109	
+tests/test_deployment.py	DeploymentTests.test_dashboard_mapping_includes_nested_export_and_preserves_version	function	111	128	
+tests/test_deployment.py	DeploymentTests.test_dashboard_mapping_includes_nested_export_and_preserves_version.visit	function	114	123	
+tests/test_deployment.py	DeploymentTests.test_check_mode_does_not_create_state_or_run_mutations	function	130	138	
+tests/test_deployment.py	DeploymentTests.test_influx_cli_envelope_is_read_by_installer_and_stack_check	function	140	148	
+tests/test_deployment.py	DeploymentTests.test_empty_influx_measurement_is_valid_and_count_changes_remain_visible	function	150	156	
+tests/test_deployment.py	DeploymentTests.test_influx_errors_and_malformed_output_stop_both_consumers	function	158	178	
+tests/test_deployment.py	DeploymentTests.test_influx_diagnostic_retains_tags_and_chunk_rows	function	180	186	
+tests/test_deployment.py	DeploymentTests.test_influx_preflight_error_prevents_container_test_and_backups	function	188	196	
+tests/test_deployment.py	DeploymentTests.test_backup_failure_prevents_schema_and_app_changes	function	198	208	
+tests/test_deployment.py	DeploymentTests.test_password_creation_survives_interruption_without_rotating_existing_roles	function	210	226	
+tests/test_deployment.py	DeploymentTests.test_existing_role_passwords_are_never_reset	function	228	234	
+tests/test_deployment.py	DeploymentTests.test_settings_extension_preserves_original_settings	function	236	245	
+tests/test_deployment.py	DeploymentTests.test_admin_api_refuses_remote_plaintext_and_cross_host_redirects	function	247	251	
+tests/test_deployment.py	DeploymentTests.test_api_posts_node_red_revision_and_credentials_as_json	function	253	266	
+tests/test_deployment.py	DeploymentTests.test_api_read_recovers_from_reset_disconnect_and_truncated_response	function	268	282	
+tests/test_deployment.py	DeploymentTests.test_api_read_retries_startup_http_errors_but_not_access_errors	function	284	297	
+tests/test_deployment.py	DeploymentTests.test_api_read_stops_at_deadline_with_endpoint_in_error	function	299	307	
+tests/test_deployment.py	DeploymentTests.test_api_write_is_not_repeated_when_response_is_lost	function	309	314	
+tests/test_deployment.py	DeploymentTests.test_resume_after_restart_survives_real_http_disconnects	function	316	377	Actual localhost HTTP with closed connections; no Docker/server access.
+tests/test_deployment.py	DeploymentTests.test_resume_after_restart_survives_real_http_disconnects.Handler	class	319	351	
+tests/test_deployment.py	DeploymentTests.test_resume_after_restart_survives_real_http_disconnects.Handler.log_message	function	320	321	
+tests/test_deployment.py	DeploymentTests.test_resume_after_restart_survives_real_http_disconnects.Handler.do_GET	function	323	337	
+tests/test_deployment.py	DeploymentTests.test_resume_after_restart_survives_real_http_disconnects.Handler.do_POST	function	339	343	
+tests/test_deployment.py	DeploymentTests.test_resume_after_restart_survives_real_http_disconnects.Handler.respond	function	345	351	
+tests/test_deployment.py	DeploymentTests.test_failed_restart_retains_recovery_marker_and_does_not_deploy_flow	function	379	392	
+tests/test_deployment.py	DeploymentTests.test_health_failure_prevents_success_marker	function	394	403	
+tests/test_deployment.py	DeploymentTests.test_verification_runs_connection_probe_with_secret_on_stdin	function	405	422	
+tests/test_deployment.py	DeploymentTests.test_postgres_probe_failure_stops_verification_with_useful_code	function	424	434	
+tests/test_deployment.py	DeploymentTests.test_rerun_reuses_runtime_but_posts_revision_and_only_app_credentials	function	436	463	
+tests/test_deployment.py	DeploymentTests.test_rerun_reuses_runtime_but_posts_revision_and_only_app_credentials.api	function	442	450	
+tests/test_deployment.py	DeploymentTests.test_concurrent_flow_edit_stops_before_post	function	465	476	
+tests/test_deployment.py	DeploymentTests.test_grafana_posts_credentials_securely_and_preserves_folder_revision	function	478	494	
+tests/test_deployment.py	DeploymentTests.test_grafana_repeated_updates_use_latest_detail_version_not_list_summary	function	496	522	
+tests/test_deployment.py	DeploymentTests.test_grafana_repeated_updates_use_latest_detail_version_not_list_summary.request	function	503	516	
+tests/test_deployment.py	DeploymentTests.test_grafana_update_refuses_missing_version_or_foreign_datasource	function	524	534	
+tests/test_deployment.py	DeploymentTests.test_grafana_concurrent_update_stops_without_forced_retry_or_dashboard_write	function	536	546	
+tests/test_deployment.py	DeploymentTests.test_cron_reruns_preserve_other_jobs_and_replace_only_managed_block	function	548	561	
+tests/test_deployment.py	DeploymentTests.test_interrupted_runtime_update_forces_restart_even_when_files_match	function	563	578	
+tests/test_deployment.py	DeploymentTests.test_container_test_receipt_skips_only_the_same_release	function	580	592	
+tests/test_deployment.py	DeploymentTests.test_failed_container_validation_tears_down_only_test_project_and_blocks_deploy	function	594	622	
+tests/test_deployment.py	DeploymentTests.test_failed_container_validation_tears_down_only_test_project_and_blocks_deploy.runner	function	596	604	
+tests/test_deployment.py	DeploymentTests.test_diagnostic_and_cleanup_failures_preserve_original_test_error	function	624	636	
+tests/test_deployment.py	DeploymentTests.test_diagnostic_and_cleanup_failures_preserve_original_test_error.runner	function	625	630	
+tests/test_deployment.py	PostgresProbeTests	class	639	701	Run the actual Node program against packages with Node-RED's layout.
+tests/test_deployment.py	PostgresProbeTests.setUp	function	644	654	
+tests/test_deployment.py	PostgresProbeTests.run_probe	function	656	661	
+tests/test_deployment.py	PostgresProbeTests.test_manifest_lookup_supports_connector_without_main_and_hoisted_driver	function	663	675	
+tests/test_deployment.py	PostgresProbeTests.test_manifest_lookup_supports_nested_driver	function	677	679	
+tests/test_deployment.py	PostgresProbeTests.test_database_failures_report_phase_and_code_without_secret	function	681	693	
+tests/test_deployment.py	PostgresProbeTests.test_missing_driver_reports_module_error_without_stack	function	695	701	
+tests/test_deployment_upload.py	UploadTests	class	19	118	
+tests/test_deployment_upload.py	UploadTests.bootstrap	function	20	35	
+tests/test_deployment_upload.py	UploadTests.test_archive_omits_windows_flags_caches_and_local_data	function	37	48	
+tests/test_deployment_upload.py	UploadTests.test_linux_extraction_retry_failure_and_interactive_prompt	function	51	118	

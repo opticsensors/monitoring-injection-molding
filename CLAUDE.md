@@ -9,13 +9,14 @@ key conventions change.
 Do not add implementation details, release notes, deployment reminders or routine
 documentation updates to it. Keep those in the relevant guides or `TODO.md`.
 
-## Local reference notes
+## Reference notes
 
-When present, start with `docs/INDEX.md` for the detailed code map, behavior,
-data contracts, troubleshooting, and source-review caveats. These notes are
-local-only and Git-ignored; they are not available in a fresh clone. Run
-`py -3.11 docs/reference_index.py --check` to check their source snapshot,
-then read changed code and update the affected notes before refreshing it.
+Start with `docs/INDEX.md` for the detailed code map, behavior, data contracts,
+troubleshooting, and source-review caveats. These notes are versioned with the
+code. Run `py -3.11 docs/reference_index.py --check` to check their source
+snapshot, then read changed code and update the affected notes before refreshing
+it. Vendor datasheets/manuals for the DAQ, Futaba, Kistler and the inductive
+trigger input are in `docs/datasheets/` (see its README for relevant pages).
 
 ## What this is
 
@@ -82,6 +83,7 @@ mqtt_publisher.py, connection_settings.py, edit_controller.py,
 desktop_controller.py, desktop_widgets.py
                                     ← the GUI app; all import each other flatly,
                                       so they must stay together on sys.path
+docs/      engineering reference notes (INDEX.md) + datasheets/ (vendor PDFs)
 config/    daq_config_defaults.json ← hand-maintained channel layout (source of truth)
 scripts/   standalone tools (import the app only via sys.path shims)
 iot/       deploy.sh, two generated JSON files, short SERVER_SETUP.md

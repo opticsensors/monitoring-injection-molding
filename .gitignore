@@ -8,9 +8,9 @@ __pycache__/
 *.so
 *~
 
-# Dev notes / scratch (kept locally, not versioned)
+# Dev scratch (kept locally, not versioned). docs/ IS versioned: it is the
+# engineering reference and hardware datasheets for whoever clones the repo.
 PROMPT.md
-/docs/
 
 # Runtime output + state: logs, MQTT offline spool, saved sessions, cycle counter.
 # The new layout keeps these under data/; the old top-level names are retained
