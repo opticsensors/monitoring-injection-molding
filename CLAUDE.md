@@ -89,6 +89,8 @@ iot/       deploy.sh, two generated JSON files, short SERVER_SETUP.md
 inspection_cell/  planned spiral inspection cell: docs/, hardware/, software/,
                   validation/. Start at its README.md; source copies and design
                   hypotheses are documented, but no inspection runtime exists yet.
+prototypes/  temporary, unofficial bench tools; standalone, never imported by the
+             app, deletable. presion_engel/: guided Engel pressure → DAQ diagnosis.
 figures/   images / assets
 data/      (gitignored) logs/, pending/ (MQTT spool), results/, cycle_id.txt
 ```
